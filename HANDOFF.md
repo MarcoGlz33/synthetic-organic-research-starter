@@ -21,7 +21,7 @@ There is **no scientific result yet.** All work so far is groundwork, plus devel
 
 ## 3. Environment (Windows 11)
 
-- Repository: `F:\synthetic-organic-research-starter\synthetic-organic-research-starter`, branch `master`. Remote: the **private** GitHub repository `MarcoGlz33/synthetic-organic-research-starter` (`origin`), created 2026-12-15. Recordings in `data/` are not on GitHub (git-ignored); on a new machine, fetch them with `scripts/fetch_sample.py` and `scripts/fetch_cohort.py`, which check the hashes. Allen metadata in `evidence/` is under Allen Institute terms (NOTICE.md), so keep the repository private unless those terms are checked.
+- Repository: `F:\synthetic-organic-research-starter\synthetic-organic-research-starter`, branch `main`. Remote: the **private** GitHub repository `MarcoGlz33/synthetic-organic-research-starter` (`origin`), created 2026-12-15. Recordings in `data/` are not on GitHub (git-ignored); on a new machine, fetch them with `scripts/fetch_sample.py` and `scripts/fetch_cohort.py`, which check the hashes. Allen metadata in `evidence/` is under Allen Institute terms (NOTICE.md), so keep the repository private unless those terms are checked.
 - Python 3.12.6 virtual environment: `.venv-win\` (git-ignored). Pins are in `environments/requirements.txt` plus `environments/requirements-e0a.txt` (matplotlib, numba 0.68.1, llvmlite 0.50.0; numpy 2.3.5).
 - Run the tests (they must all pass before a commit):
 
