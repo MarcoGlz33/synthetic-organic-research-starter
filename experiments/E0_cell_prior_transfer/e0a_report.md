@@ -24,7 +24,7 @@ The scored stimulus interval is **2.02–21.02 s** (samples 404,000 to 4,204,000
 | Allen `num_spikes` | 38 | 23 | 18 | 16 | 16 | 14 | 9 |
 | This detector | 38 | 23 | 18 | 16 | 16 | 14 | 9 |
 
-Counts are identical at 10, 20 and 40 V/s, and every spike falls inside the stimulus interval. Spike threshold is stable at −32.7 to −33.8 mV (SD under about 1 mV within each sweep), with peaks near +42 mV. This is agreement on counts only; spike times have not been compared with an independent extractor such as IPFX.
+Counts are identical at 10, 20 and 40 V/s, and every spike falls inside the stimulus interval. Spike threshold is stable at −32.7 to −33.8 mV (SD under about 1 mV within each sweep), with peaks near +42 mV. Spike times have since been compared with Allen's own extracted times (section 7).
 
 ## 3. Repeat variability: the cell is not stationary
 
@@ -89,8 +89,51 @@ Adaptive LIF on the 19 s stimulus, with hand-set parameters that are **not fitte
 
 The cost is about 0.4 µs per step in pure Python, and spike count is identical at every step size. At 20 kHz, 10,000 simulations take about 25 minutes on one CPU core, so fitting cost is not a blocker for E0b. The input current is block-averaged to each step, which is an exact boxcar anti-alias filter for the step-wise constant input the integrator assumes. **Recommendation:** integrate at 20 kHz (shifts of 0.15 ms or less, well inside the 5 ms timing tolerance) and confirm at 50 kHz for final runs.
 
+## 6. Drift test: the bias current explains about a third of the decline
+
+`scripts/e0a_drift_fit.py`, output in `results/e0a/drift_fit.json` and `drift_fit.png`. A deterministic adaptive LIF was fitted twice in the same way. The only difference was the input: stimulus only (A), or stimulus + bias current (B).
+
+- **Passive stage.** τm, R and E_L are shared by all 7 sweeps. They are fitted by least squares to the voltage from 0.75 to 10.02 s, which is spike-free.
+- **Spiking stage.** Threshold height, adaptation increment and adaptation τ were set by grid search. The target was Poisson deviance of epoch spike counts in the 60 and 90 pA epochs of the four Noise 1 sweeps. The three Noise 2 sweeps were held out. No best value sits on the edge of the grid.
+
+| | A: stimulus only | B: stimulus + bias |
+|---|---|---|
+| Passive fit RMSE | 1.03 mV | 0.80 mV |
+| τm, R, E_L | 38 ms, 354 MΩ, −76.5 mV | 38 ms, 349 MΩ, −75.0 mV |
+| Predicted spikes, sweeps 55–61 | 20 21 20 21 20 21 20 | 27 25 20 21 20 25 18 |
+| Observed spikes | 38 23 18 16 16 14 9 | same |
+| Calibration deviance (Noise 1) | 33.8 | 18.4 |
+| Held-out deviance (Noise 2) | 10.4 | 16.0 |
+| Spearman, predicted vs observed totals | −0.39 | 0.64 |
+
+**What this shows**
+
+- **Model A is flat, as it must be.** Repeats of a noise family carry byte-identical stimulus, so without the bias the model cannot drift.
+- **Model B reproduces about a third of the decline.** Its first-to-last range is 9 spikes against the observed 29. It improves the passive fit and the calibration deviance.
+- **Model B does worse on the held-out sweeps.** Its bias-driven upturn at sweep 60 (−4.2 pA, 25 spikes) runs against the observed count of 14.
+- **The leftover error trends with recording order.** Observed minus model B is +11, −2, −2, −5, −4, −11, −9.
+- **Most of the 60 pA epoch decline is unexplained.** That epoch falls from 12 spikes to 0; model B predicts 6 to 3.
+
+**Why the bias cannot be the whole story.** Across the session the bias moved by −8.8 pA. At about 350 MΩ that should shift the baseline by about −3 mV. Instead, pre-stimulus Vm stayed within −75.8 to −77.4 mV with no trend in recording order (r = −0.14). Its slope against bias is only about 105 MΩ.
+
+Spike threshold voltage is also stable (section 2). So the cell became less excitable at an unchanged baseline and threshold. Bias, the current the amplifier held, tracks part of this change but is not its cause.
+
+**Conclusion (development cell only, deterministic model, one cell).** Keep stimulus + bias as the input (QC v1.0, Part 0); it is necessary and helps. It is not sufficient: a model fitted on early sweeps will over-predict later ones. This is an E0b design decision for the owner. The options are in `noise_process_draft.md`, section 4.
+
+## 7. Spike timing: agrees with Allen's extracted times on noise stimuli
+
+`scripts/e0a_spike_crosscheck.py`, output in `results/e0a/spike_crosscheck.json`. The NWB file stores Allen's own extracted spike times in `analysis/spike_times`. I compared against those instead of installing IPFX, whose pinned dependencies conflict with this environment.
+
+Detected times are matched to Allen's one-to-one, within 1 ms. This covers all 119 dev-cell sweeps that carry a bias current; 2 sweeps without one were skipped.
+
+- **Noise 1 and Noise 2:** 134 of 134 spikes match, with no extras or misses. The median offset is +20 µs; the largest is 150 µs.
+- **Long squares, 2 s suprathreshold squares, Ramp to Rheobase and the hold −60/−80 mV short squares:** 287 of 287 Allen spikes match.
+- **Ramp:** 14 of 14 match, plus one extra spike from this detector.
+- **Short Square:** 7 of 8 match. In sweep 28, this detector's one spike is more than 1 ms from Allen's.
+- **Short Square – Triple:** 1 of 69 match. These are 3 ms pulses of 840 pA. The pulse itself charges the membrane faster than 20 V/s, so this detector fires at pulse onset, about 1.9 ms before Allen's threshold. Allen's threshold sits at about −42 mV, where the upstroke starts.
+
+So the detector is valid for the E0 noise stimuli, which never drive dV/dt that high. It is not a general-purpose extractor for large brief pulses. It was not changed, so E0a results stand. Any use on other stimuli would need IPFX-style threshold refinement: walk back from the upstroke to a fraction of the maximum dV/dt.
+
 ## Still open in E0a
 
-- Compare detected spike times with an independent extractor (IPFX) to confirm timing, not just counts.
-- Test on this cell whether giving the model stimulus + bias current (now exposed by `src/nwb1.py`) accounts for the drift. This needs a simple fit.
-- Pick the noise process for the model; the protocol requires its units before fitting.
+- Pick the noise process for the model, and decide how to handle within-session drift. The protocol requires both before fitting. A draft is in `noise_process_draft.md`.
