@@ -20,7 +20,7 @@ Specimen **464212183** is an exposure-aware reference only: it occurs in the neu
 
 **E0a: engineering replication.** Run a basic LIF/GLIF against development-only stimuli with explicit observation conventions. Validate the adapter, units, stimulus alignment, reset/spike-cut behavior and numerical convergence. The included synthetic smoke example checks forward/inverse wiring only; it is not a successful organic decoder.
 
-**E0b: scientific transfer pilot.** After locking eligibility/splits, fit source hyperparameters and compare target-calibration curves. Do not reuse development-cell predictions as the final result.
+**E0b: scientific transfer pilot.** After locking eligibility/splits, fit source hyperparameters and compare target-calibration curves. Fitting is specified in `e0b_fitting_spec.md` v1.0 (adopted 2026-12-15). Do not reuse development-cell predictions as the final result.
 
 ## Proposed equations and parameterization
 

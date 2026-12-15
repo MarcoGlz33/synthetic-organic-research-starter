@@ -1,12 +1,12 @@
-# E0b fitting specification: DRAFT v0.1 (not adopted)
+# E0b fitting specification: v1.0 (adopted)
 
-Status: draft for the project owner, 2026-12-15. Nothing here is frozen, and no cohort response has been examined. It builds on the frozen pieces and does not change them:
+Status: **adopted by the project owner on 2026-12-15**, with the recommended answers to every open choice (section 9). No cohort response had been examined. It is recorded in DECISIONS.md. Changes are allowed only as section 7 permits (development-stage settings, each recorded before the freeze in step 4); any other change needs v1.1 and a recorded reason. It builds on the frozen pieces and does not change them:
 - QC rule v1.0 (`qc_rule.md`);
 - eligibility locks (`eligibility_lock.json`, `eligibility_lock_raw.json`);
 - noise process and drift v1.0 (`noise_process.md`);
 - baselines and metric (`protocol.md`).
 
-Where the protocol leaves a choice open, this draft proposes one and lists it in section 9.
+Where the protocol left a choice open, section 9 records how it was resolved.
 
 ## 1. Model and parameters
 
@@ -123,13 +123,13 @@ The other comparators in `protocol.md` (the GLMs and the reduced GBI/ACE) are ou
 
 The C2 and D1 sensitivity analyses add roughly 10–15 hours.
 
-## 9. Open choices for the owner
+## 9. Choices resolved at adoption (2026-12-15)
 
-1. **Fix reset at E_L** (7 free parameters), or free it within ±10 mV (8)?
-2. **Voltage in the likelihood** (section 3), or spikes only? Voltage strongly constrains τm, R and E_L, so the source prior matters less at budgets 1–2. Spikes only makes the transfer question sharper but leaves the passive parameters poorly identified.
-3. **Which source sweeps define B1.** The protocol fixes B1 as "mean count per stimulus segment over source cells" but doesn't name the sweeps. This draft uses source Noise 2, the predicted family.
-   - Stimulus amplitude is scaled per cell (30–165 pA in the first epoch), so B1 averages over different drives.
-   - This is a property of the frozen baseline, not a change to it.
-4. **Diagonal source covariance** (section 5), or a low-rank alternative?
-5. **β_max for D1**: set from development cells as drafted, or fixed now (for example 1 mV per minute)?
-6. **Compute budget**: about 9 hours primary and 10–15 hours sensitivity, as estimated in section 8.
+| # | Choice | Adopted |
+|---|---|---|
+| 1 | Reset | Fixed at E_L; 7 free parameters |
+| 2 | Voltage in the likelihood | Included: the AR(1) subthreshold block of section 3, alongside spikes |
+| 3 | Source sweeps defining B1 | Source cells' passing Noise 2 sweeps. The per-cell amplitude scaling (30–165 pA in the first epoch) is a declared property of B1 |
+| 4 | Source covariance | Diagonal |
+| 5 | β_max for D1 | Set from the development cells' calibration sweeps before any test cell is fitted, and recorded in DECISIONS.md (section 7, step 3) |
+| 6 | Compute | About 9 h for the primary runs and required conditions, plus about 10–15 h for the C2 and D1 sensitivity analyses, on this machine |
