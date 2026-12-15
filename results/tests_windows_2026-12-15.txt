@@ -31,8 +31,17 @@ test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_s
 test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+test_finds_every_spike_once_at_threshold (test_spikes.Detection.test_finds_every_spike_once_at_threshold) ... ok
+test_ignores_fast_subthreshold_events (test_spikes.Detection.test_ignores_fast_subthreshold_events) ... ok
+test_quiet_trace_has_no_spikes (test_spikes.Detection.test_quiet_trace_has_no_spikes) ... ok
+test_ragged_upstroke_counts_once (test_spikes.Detection.test_ragged_upstroke_counts_once) ... ok
+test_rejects_non_finite (test_spikes.Detection.test_rejects_non_finite) ... ok
+test_robust_to_recording_noise (test_spikes.Detection.test_robust_to_recording_noise) ... ok
+test_exact_on_a_ramp (test_spikes.SmoothedDerivative.test_exact_on_a_ramp) ... ok
+test_rejects_bad_input (test_spikes.SmoothedDerivative.test_rejects_bad_input) ... ok
+test_smoothing_reduces_noise (test_spikes.SmoothedDerivative.test_smoothing_reduces_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 33 tests in 0.587s
+Ran 42 tests in 0.652s
 
 OK

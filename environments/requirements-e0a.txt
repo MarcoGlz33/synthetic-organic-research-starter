@@ -1,0 +1,5 @@
+# E0a figures need matplotlib on top of the Phase-0 pins.
+# Executed on Windows 11, Python 3.12.6, 2026-12-15.
+# Download cost is recorded in evidence/e0a_download_ledger.json.
+-r requirements.txt
+matplotlib==3.11.2

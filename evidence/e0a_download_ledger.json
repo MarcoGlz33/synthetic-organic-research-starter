@@ -1,0 +1,32 @@
+{
+  "note": "Recreated 2026-12-15 on Windows. The original ledger from the macOS E0a pass was lost and its contents are unknown; nothing below is copied from it.",
+  "phase_cap": "500 MB cap lifted by the project owner on 2026-12-15 (see DECISIONS.md); downloads are still logged.",
+  "entries": [
+    {
+      "date": "2026-12-15",
+      "purpose": "Recreate the Python 3.12 environment from environments/requirements.txt on Windows",
+      "bytes": null,
+      "bytes_note": "Not measured: installed directly from PyPI before this ledger was recreated."
+    },
+    {
+      "date": "2026-12-15",
+      "purpose": "matplotlib for E0a figures (pip download, then offline install)",
+      "bytes": 33394496,
+      "files": {
+        "contourpy-1.4.0-cp312-cp312-win_amd64.whl": 234083,
+        "cycler-0.12.1-py3-none-any.whl": 8321,
+        "fonttools-4.69.1-cp312-cp312-win_amd64.whl": 2969315,
+        "kiwisolver-1.5.1-cp312-cp312-win_amd64.whl": 70748,
+        "matplotlib-3.11.2-cp312-cp312-win_amd64.whl": 9349409,
+        "numpy-2.3.5-cp312-cp312-win_amd64.whl": 12782922,
+        "packaging-26.4-py3-none-any.whl": 140049,
+        "pillow-13.0.0-cp312-cp312-win_amd64.whl": 7272166,
+        "pyparsing-3.3.3-py3-none-any.whl": 126420,
+        "python_dateutil-4.0.0-py3-none-any.whl": 92853,
+        "tzdata-2026.6-py2.py3-none-any.whl": 348210
+      },
+      "bytes_note": "numpy was downloaded again although already installed."
+    }
+  ],
+  "measured_total_bytes": 33394496
+}

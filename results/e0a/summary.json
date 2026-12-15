@@ -1,0 +1,819 @@
+{
+  "status": "E0a development-only engineering pass; not a scientific evaluation",
+  "created": "2026-12-15",
+  "specimen_id": 469803127,
+  "recording_sha256": "c366e6450723018e09e457f70d85bae10f7751140c91ad29b1d801d9b40e2eb8",
+  "environment": {
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5"
+  },
+  "timing": {
+    "sampling_rate_hz": 200000.0,
+    "test_pulse": [
+      {
+        "start_s": 0.005,
+        "stop_s": 0.015005,
+        "start_index": 1000,
+        "stop_index_exclusive": 3001,
+        "mean_pa": 50.0000006675716,
+        "sd_pa": 0.0
+      }
+    ],
+    "noise_epochs": [
+      {
+        "start_s": 2.02,
+        "stop_s": 5.02,
+        "start_index": 404000,
+        "stop_index_exclusive": 1004000,
+        "mean_pa": 30.00037246728669,
+        "sd_pa": 6.000393149186067
+      },
+      {
+        "start_s": 10.02,
+        "stop_s": 13.02,
+        "start_index": 2004000,
+        "stop_index_exclusive": 2604000,
+        "mean_pa": 60.000158061488534,
+        "sd_pa": 12.000184554103605
+      },
+      {
+        "start_s": 18.02,
+        "stop_s": 21.02,
+        "start_index": 3604000,
+        "stop_index_exclusive": 4204000,
+        "mean_pa": 90.00011727822167,
+        "sd_pa": 18.000222799154972
+      }
+    ],
+    "scored_stimulus_interval_s": [
+      2.02,
+      21.02
+    ],
+    "segment_layout_identical_across_sweeps": true,
+    "current_byte_identical_within_family": {
+      "Noise 1": true,
+      "Noise 2": true
+    },
+    "consistent_with_allen_metadata": true,
+    "per_sweep": {
+      "55": {
+        "stimulus_name": "Noise 1",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 30.00037246728669,
+            "sd_pa": 6.000393149186067
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.000158061488534,
+            "sd_pa": 12.000184554103605
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 90.00011727822167,
+            "sd_pa": 18.000222799154972
+          }
+        ],
+        "current_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "56": {
+        "stimulus_name": "Noise 2",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 29.999756196953314,
+            "sd_pa": 6.000162931878
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.00009120878461,
+            "sd_pa": 11.999909168010968
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 89.99988788392295,
+            "sd_pa": 18.00001331534184
+          }
+        ],
+        "current_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "57": {
+        "stimulus_name": "Noise 1",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 30.00037246728669,
+            "sd_pa": 6.000393149186067
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.000158061488534,
+            "sd_pa": 12.000184554103605
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 90.00011727822167,
+            "sd_pa": 18.000222799154972
+          }
+        ],
+        "current_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "58": {
+        "stimulus_name": "Noise 2",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 29.999756196953314,
+            "sd_pa": 6.000162931878
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.00009120878461,
+            "sd_pa": 11.999909168010968
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 89.99988788392295,
+            "sd_pa": 18.00001331534184
+          }
+        ],
+        "current_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "59": {
+        "stimulus_name": "Noise 1",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 30.00037246728669,
+            "sd_pa": 6.000393149186067
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.000158061488534,
+            "sd_pa": 12.000184554103605
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 90.00011727822167,
+            "sd_pa": 18.000222799154972
+          }
+        ],
+        "current_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "60": {
+        "stimulus_name": "Noise 2",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 29.999756196953314,
+            "sd_pa": 6.000162931878
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.00009120878461,
+            "sd_pa": 11.999909168010968
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 89.99988788392295,
+            "sd_pa": 18.00001331534184
+          }
+        ],
+        "current_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      },
+      "61": {
+        "stimulus_name": "Noise 1",
+        "samples": 5604001,
+        "duration_s": 28.020005,
+        "experiment_epoch_s": [
+          0.75,
+          28.020005
+        ],
+        "segments": [
+          {
+            "start_s": 0.005,
+            "stop_s": 0.015005,
+            "start_index": 1000,
+            "stop_index_exclusive": 3001,
+            "mean_pa": 50.0000006675716,
+            "sd_pa": 0.0
+          },
+          {
+            "start_s": 2.02,
+            "stop_s": 5.02,
+            "start_index": 404000,
+            "stop_index_exclusive": 1004000,
+            "mean_pa": 30.00037246728669,
+            "sd_pa": 6.000393149186067
+          },
+          {
+            "start_s": 10.02,
+            "stop_s": 13.02,
+            "start_index": 2004000,
+            "stop_index_exclusive": 2604000,
+            "mean_pa": 60.000158061488534,
+            "sd_pa": 12.000184554103605
+          },
+          {
+            "start_s": 18.02,
+            "stop_s": 21.02,
+            "start_index": 3604000,
+            "stop_index_exclusive": 4204000,
+            "mean_pa": 90.00011727822167,
+            "sd_pa": 18.000222799154972
+          }
+        ],
+        "current_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+        "allen_stimulus_start_s": 2.02,
+        "allen_stimulus_duration_s": 18.999995
+      }
+    }
+  },
+  "spike_detection": {
+    "rule": "smoothed (25 us) dV/dt upcrossing of 20 V/s, peak > -30 mV within 2 ms, re-arm below threshold voltage",
+    "agrees_with_allen_and_zero_volt_counts": true,
+    "per_sweep": {
+      "55": {
+        "allen_num_spikes": 38,
+        "zero_volt_upcrossings": 38,
+        "detected_by_threshold": {
+          "10_v_per_s": 38,
+          "20_v_per_s": 38,
+          "40_v_per_s": 38
+        },
+        "detected_inside_stimulus_interval": 38,
+        "threshold_mv_mean_sd": [
+          -32.66118594298238,
+          0.914198566374136
+        ],
+        "peak_mv_mean_sd": [
+          42.93010060332323,
+          1.0437447370702881
+        ],
+        "threshold_to_peak_ms_mean": 0.4035526315789473
+      },
+      "56": {
+        "allen_num_spikes": 23,
+        "zero_volt_upcrossings": 23,
+        "detected_by_threshold": {
+          "10_v_per_s": 23,
+          "20_v_per_s": 23,
+          "40_v_per_s": 23
+        },
+        "detected_inside_stimulus_interval": 23,
+        "threshold_mv_mean_sd": [
+          -33.705164556917936,
+          0.7994787074054309
+        ],
+        "peak_mv_mean_sd": [
+          42.39402387453163,
+          0.869925957895126
+        ],
+        "threshold_to_peak_ms_mean": 0.40782608695652184
+      },
+      "57": {
+        "allen_num_spikes": 18,
+        "zero_volt_upcrossings": 18,
+        "detected_by_threshold": {
+          "10_v_per_s": 18,
+          "20_v_per_s": 18,
+          "40_v_per_s": 18
+        },
+        "detected_inside_stimulus_interval": 18,
+        "threshold_mv_mean_sd": [
+          -32.69965408576859,
+          0.6766132302544124
+        ],
+        "peak_mv_mean_sd": [
+          43.03472427030405,
+          0.7084777320588601
+        ],
+        "threshold_to_peak_ms_mean": 0.4047222222222222
+      },
+      "58": {
+        "allen_num_spikes": 16,
+        "zero_volt_upcrossings": 16,
+        "detected_by_threshold": {
+          "10_v_per_s": 16,
+          "20_v_per_s": 16,
+          "40_v_per_s": 16
+        },
+        "detected_inside_stimulus_interval": 16,
+        "threshold_mv_mean_sd": [
+          -33.84179878048599,
+          0.7787041103707775
+        ],
+        "peak_mv_mean_sd": [
+          42.35937725752592,
+          0.5403623591911889
+        ],
+        "threshold_to_peak_ms_mean": 0.408125
+      },
+      "59": {
+        "allen_num_spikes": 16,
+        "zero_volt_upcrossings": 16,
+        "detected_by_threshold": {
+          "10_v_per_s": 16,
+          "20_v_per_s": 16,
+          "40_v_per_s": 16
+        },
+        "detected_inside_stimulus_interval": 16,
+        "threshold_mv_mean_sd": [
+          -33.22656382806599,
+          0.8956477926397557
+        ],
+        "peak_mv_mean_sd": [
+          42.07422072067857,
+          0.7838144974627662
+        ],
+        "threshold_to_peak_ms_mean": 0.406875
+      },
+      "60": {
+        "allen_num_spikes": 14,
+        "zero_volt_upcrossings": 14,
+        "detected_by_threshold": {
+          "10_v_per_s": 14,
+          "20_v_per_s": 14,
+          "40_v_per_s": 14
+        },
+        "detected_inside_stimulus_interval": 14,
+        "threshold_mv_mean_sd": [
+          -33.22098324341433,
+          1.1136245854775852
+        ],
+        "peak_mv_mean_sd": [
+          42.58928687444755,
+          0.6226356312605882
+        ],
+        "threshold_to_peak_ms_mean": 0.40928571428571425
+      },
+      "61": {
+        "allen_num_spikes": 9,
+        "zero_volt_upcrossings": 9,
+        "detected_by_threshold": {
+          "10_v_per_s": 9,
+          "20_v_per_s": 9,
+          "40_v_per_s": 9
+        },
+        "detected_inside_stimulus_interval": 9,
+        "threshold_mv_mean_sd": [
+          -33.69097370240423,
+          0.8835695593759363
+        ],
+        "peak_mv_mean_sd": [
+          41.989585591687096,
+          0.29278044948405985
+        ],
+        "threshold_to_peak_ms_mean": 0.40722222222222215
+      }
+    }
+  },
+  "repeat_variability": {
+    "per_sweep_state": {
+      "55": {
+        "recording_order": 0,
+        "stimulus_name": "Noise 1",
+        "spikes_per_epoch": [
+          0,
+          12,
+          26
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -75.76396681497415,
+          "gap_1": -75.25560242044197,
+          "gap_2": -74.76392316623777,
+          "post_stimulus": -75.02142214338252
+        },
+        "allen_pre_vm_mv": -75.6826782226562,
+        "allen_leak_pa": 0.804704427719116,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "56": {
+        "recording_order": 1,
+        "stimulus_name": "Noise 2",
+        "spikes_per_epoch": [
+          0,
+          5,
+          18
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -76.89508914026453,
+          "gap_1": -76.40735538191615,
+          "gap_2": -76.20944140197336,
+          "post_stimulus": -75.87740158701875
+        },
+        "allen_pre_vm_mv": -76.8494338989258,
+        "allen_leak_pa": -0.619003355503082,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "57": {
+        "recording_order": 2,
+        "stimulus_name": "Noise 1",
+        "spikes_per_epoch": [
+          0,
+          1,
+          17
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -76.99468600717702,
+          "gap_1": -76.93696237969927,
+          "gap_2": -76.45756893558055,
+          "post_stimulus": -76.3981708629221
+        },
+        "allen_pre_vm_mv": -77.0571517944336,
+        "allen_leak_pa": -5.75673151016235,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "58": {
+        "recording_order": 3,
+        "stimulus_name": "Noise 2",
+        "spikes_per_epoch": [
+          0,
+          1,
+          15
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -77.40233358309612,
+          "gap_1": -77.04063829340461,
+          "gap_2": -76.95030700116605,
+          "post_stimulus": -76.52377406030844
+        },
+        "allen_pre_vm_mv": -77.4094390869141,
+        "allen_leak_pa": -6.00433301925659,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "59": {
+        "recording_order": 4,
+        "stimulus_name": "Noise 1",
+        "spikes_per_epoch": [
+          0,
+          1,
+          15
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -76.80190742646498,
+          "gap_1": -76.56371235139281,
+          "gap_2": -76.43399495613203,
+          "post_stimulus": -76.56139491558086
+        },
+        "allen_pre_vm_mv": -76.9070510864258,
+        "allen_leak_pa": -5.1996283531189,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "60": {
+        "recording_order": 5,
+        "stimulus_name": "Noise 2",
+        "spikes_per_epoch": [
+          0,
+          0,
+          14
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -75.95189651940751,
+          "gap_1": -75.85405070037883,
+          "gap_2": -75.39005454537273,
+          "post_stimulus": -75.24431867623437
+        },
+        "allen_pre_vm_mv": -75.8651580810547,
+        "allen_leak_pa": -4.20922327041626,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      },
+      "61": {
+        "recording_order": 6,
+        "stimulus_name": "Noise 1",
+        "spikes_per_epoch": [
+          0,
+          0,
+          9
+        ],
+        "baseline_mv": {
+          "pre_stimulus": -76.80361940711737,
+          "gap_1": -76.73654954041292,
+          "gap_2": -77.05526694572717,
+          "post_stimulus": -77.14257619687058
+        },
+        "allen_pre_vm_mv": -76.8163757324219,
+        "allen_leak_pa": -7.98514366149902,
+        "allen_bridge_balance_mohm": 18.5592174530029
+      }
+    },
+    "spearman_total_spikes_vs_recording_order": -0.9642857142857145,
+    "per_family": {
+      "Noise 1": {
+        "spike_reliability_within_5ms": {
+          "55->57": 0.05263157894736842,
+          "55->59": 0.05263157894736842,
+          "55->61": 0.07894736842105263,
+          "57->55": 0.1111111111111111,
+          "57->59": 0.2222222222222222,
+          "57->61": 0.05555555555555555,
+          "59->55": 0.125,
+          "59->57": 0.25,
+          "59->61": 0.0625,
+          "61->55": 0.3333333333333333,
+          "61->57": 0.1111111111111111,
+          "61->59": 0.1111111111111111
+        },
+        "mean_reliability": 0.13051291423001948,
+        "leave_one_repeat_out_crps_20ms_bins": {
+          "55": {
+            "repeats_as_ensemble": 0.03847953216374269,
+            "poisson_per_bin_mean": 0.03750604736842106,
+            "poisson_constant_epoch_rate": 0.036314080263157904,
+            "always_zero": 0.04,
+            "target_spikes": 38,
+            "ensemble_mean_spikes": 14.333333333333334
+          },
+          "57": {
+            "repeats_as_ensemble": 0.01695906432748538,
+            "poisson_per_bin_mean": 0.01625776105263158,
+            "poisson_constant_epoch_rate": 0.01702108947368421,
+            "always_zero": 0.018947368421052633,
+            "target_spikes": 18,
+            "ensemble_mean_spikes": 21.0
+          },
+          "59": {
+            "repeats_as_ensemble": 0.01695906432748538,
+            "poisson_per_bin_mean": 0.015780628684210526,
+            "poisson_constant_epoch_rate": 0.01542071947368421,
+            "always_zero": 0.016842105263157894,
+            "target_spikes": 16,
+            "ensemble_mean_spikes": 21.666666666666668
+          },
+          "61": {
+            "repeats_as_ensemble": 0.015087719298245615,
+            "poisson_per_bin_mean": 0.011998111315789475,
+            "poisson_constant_epoch_rate": 0.009646599999999998,
+            "always_zero": 0.009473684210526316,
+            "target_spikes": 9,
+            "ensemble_mean_spikes": 24.0
+          }
+        }
+      },
+      "Noise 2": {
+        "spike_reliability_within_5ms": {
+          "56->58": 0.21739130434782608,
+          "56->60": 0.21739130434782608,
+          "58->56": 0.3125,
+          "58->60": 0.375,
+          "60->56": 0.35714285714285715,
+          "60->58": 0.42857142857142855
+        },
+        "mean_reliability": 0.3179994824016563,
+        "leave_one_repeat_out_crps_20ms_bins": {
+          "56": {
+            "repeats_as_ensemble": 0.019473684210526317,
+            "poisson_per_bin_mean": 0.019114601578947368,
+            "poisson_constant_epoch_rate": 0.022036926578947374,
+            "always_zero": 0.024210526315789474,
+            "target_spikes": 23,
+            "ensemble_mean_spikes": 15.0
+          },
+          "58": {
+            "repeats_as_ensemble": 0.015526315789473685,
+            "poisson_per_bin_mean": 0.014005612631578948,
+            "poisson_constant_epoch_rate": 0.015366717631578947,
+            "always_zero": 0.016842105263157894,
+            "target_spikes": 16,
+            "ensemble_mean_spikes": 18.5
+          },
+          "60": {
+            "repeats_as_ensemble": 0.015526315789473685,
+            "poisson_per_bin_mean": 0.013111444210526317,
+            "poisson_constant_epoch_rate": 0.013316886052631581,
+            "always_zero": 0.014736842105263158,
+            "target_spikes": 14,
+            "ensemble_mean_spikes": 19.5
+          }
+        }
+      }
+    },
+    "notes": [
+      "CRPS is in spikes per 20 ms bin, averaged over 950 bins in the 19 s interval; lower is better.",
+      "Leave-one-repeat-out ensembles mix earlier and later repeats, so drift inflates their error.",
+      "Poisson controls use 2000 samples from a fixed seed (20261215)."
+    ]
+  },
+  "simulator_cost": {
+    "parameters": {
+      "tau_m_s": 0.02,
+      "resistance_ohm": 300000000.0,
+      "rest_v": -0.076,
+      "threshold_v": -0.055,
+      "reset_v": -0.07,
+      "refractory_s": 0.002,
+      "tau_a_s": 0.1,
+      "adaptation_increment_a": 1e-11
+    },
+    "parameter_note": "Hand-set to produce spikes on this stimulus; NOT fitted to the cell.",
+    "input": "sweep 55 current over the 19 s interval, block-averaged to each integration step",
+    "rows": [
+      {
+        "integration_rate_khz": 200.0,
+        "dt_us": 5.0,
+        "steps": 3800000,
+        "seconds": 1.7171618000002127,
+        "us_per_step": 0.45188468421058225,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.0
+      },
+      {
+        "integration_rate_khz": 100.0,
+        "dt_us": 10.0,
+        "steps": 1900000,
+        "seconds": 0.8336670999997295,
+        "us_per_step": 0.43877215789459445,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.015000000001208491
+      },
+      {
+        "integration_rate_khz": 50.0,
+        "dt_us": 20.0,
+        "steps": 950000,
+        "seconds": 0.4049359999999069,
+        "us_per_step": 0.4262484210525336,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.04500000000007276
+      },
+      {
+        "integration_rate_khz": 20.0,
+        "dt_us": 50.0,
+        "steps": 380000,
+        "seconds": 0.15241859999969165,
+        "us_per_step": 0.40110157894655696,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.14999999999787406
+      },
+      {
+        "integration_rate_khz": 10.0,
+        "dt_us": 100.0,
+        "steps": 190000,
+        "seconds": 0.07949890000008963,
+        "us_per_step": 0.4184152631583665,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.31999999999854367
+      },
+      {
+        "integration_rate_khz": 5.0,
+        "dt_us": 200.0,
+        "steps": 95000,
+        "seconds": 0.04252589999987322,
+        "us_per_step": 0.4476410526302444,
+        "model_spikes": 64,
+        "max_abs_spike_shift_vs_200khz_ms": 0.920000000000698
+      }
+    ]
+  }
+}
