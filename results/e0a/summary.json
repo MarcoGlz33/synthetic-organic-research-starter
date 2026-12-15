@@ -670,33 +670,33 @@
         "leave_one_repeat_out_crps_20ms_bins": {
           "55": {
             "repeats_as_ensemble": 0.03847953216374269,
-            "poisson_per_bin_mean": 0.03750604736842106,
-            "poisson_constant_epoch_rate": 0.036314080263157904,
-            "always_zero": 0.04,
+            "poisson_per_bin_mean": 0.037443424322732115,
+            "poisson_segment_rate": 0.036324204197609705,
+            "always_silent": 0.04,
             "target_spikes": 38,
             "ensemble_mean_spikes": 14.333333333333334
           },
           "57": {
             "repeats_as_ensemble": 0.01695906432748538,
-            "poisson_per_bin_mean": 0.01625776105263158,
-            "poisson_constant_epoch_rate": 0.01702108947368421,
-            "always_zero": 0.018947368421052633,
+            "poisson_per_bin_mean": 0.016262547645132335,
+            "poisson_segment_rate": 0.017003151210607626,
+            "always_silent": 0.018947368421052633,
             "target_spikes": 18,
             "ensemble_mean_spikes": 21.0
           },
           "59": {
             "repeats_as_ensemble": 0.01695906432748538,
-            "poisson_per_bin_mean": 0.015780628684210526,
-            "poisson_constant_epoch_rate": 0.01542071947368421,
-            "always_zero": 0.016842105263157894,
+            "poisson_per_bin_mean": 0.015721688036220857,
+            "poisson_segment_rate": 0.015350471312626717,
+            "always_silent": 0.016842105263157894,
             "target_spikes": 16,
             "ensemble_mean_spikes": 21.666666666666668
           },
           "61": {
             "repeats_as_ensemble": 0.015087719298245615,
-            "poisson_per_bin_mean": 0.011998111315789475,
-            "poisson_constant_epoch_rate": 0.009646599999999998,
-            "always_zero": 0.009473684210526316,
+            "poisson_per_bin_mean": 0.011989370001034607,
+            "poisson_segment_rate": 0.009648801535806939,
+            "always_silent": 0.009473684210526316,
             "target_spikes": 9,
             "ensemble_mean_spikes": 24.0
           }
@@ -715,27 +715,74 @@
         "leave_one_repeat_out_crps_20ms_bins": {
           "56": {
             "repeats_as_ensemble": 0.019473684210526317,
-            "poisson_per_bin_mean": 0.019114601578947368,
-            "poisson_constant_epoch_rate": 0.022036926578947374,
-            "always_zero": 0.024210526315789474,
+            "poisson_per_bin_mean": 0.01918817777688696,
+            "poisson_segment_rate": 0.022029138146433844,
+            "always_silent": 0.024210526315789474,
             "target_spikes": 23,
             "ensemble_mean_spikes": 15.0
           },
           "58": {
             "repeats_as_ensemble": 0.015526315789473685,
-            "poisson_per_bin_mean": 0.014005612631578948,
-            "poisson_constant_epoch_rate": 0.015366717631578947,
-            "always_zero": 0.016842105263157894,
+            "poisson_per_bin_mean": 0.014008163052059331,
+            "poisson_segment_rate": 0.015276158456819285,
+            "always_silent": 0.016842105263157894,
             "target_spikes": 16,
             "ensemble_mean_spikes": 18.5
           },
           "60": {
             "repeats_as_ensemble": 0.015526315789473685,
-            "poisson_per_bin_mean": 0.013111444210526317,
-            "poisson_constant_epoch_rate": 0.013316886052631581,
-            "always_zero": 0.014736842105263158,
+            "poisson_per_bin_mean": 0.013232543124451041,
+            "poisson_segment_rate": 0.013446847868428152,
+            "always_silent": 0.014736842105263158,
             "target_spikes": 14,
             "ensemble_mean_spikes": 19.5
+          }
+        }
+      }
+    },
+    "baselines_as_in_e0b": {
+      "1_calibration_sweeps": {
+        "calibration_sweeps": [
+          55
+        ],
+        "targets": {
+          "56": {
+            "always_silent": 0.024210526315789474,
+            "target_segment_rate": 0.02233266375519785,
+            "skill_target_rate_vs_silent": 0.07756388837226269
+          },
+          "58": {
+            "always_silent": 0.016842105263157894,
+            "target_segment_rate": 0.01661679589700923,
+            "skill_target_rate_vs_silent": 0.013377743615076931
+          },
+          "60": {
+            "always_silent": 0.014736842105263158,
+            "target_segment_rate": 0.01500843036279663,
+            "skill_target_rate_vs_silent": -0.01842920318977126
+          }
+        }
+      },
+      "2_calibration_sweeps": {
+        "calibration_sweeps": [
+          55,
+          57
+        ],
+        "targets": {
+          "56": {
+            "always_silent": 0.024210526315789474,
+            "target_segment_rate": 0.021817271029078194,
+            "skill_target_rate_vs_silent": 0.09885184879894415
+          },
+          "58": {
+            "always_silent": 0.016842105263157894,
+            "target_segment_rate": 0.015649346492262513,
+            "skill_target_rate_vs_silent": 0.07082005202191322
+          },
+          "60": {
+            "always_silent": 0.014736842105263158,
+            "target_segment_rate": 0.01391448893752166,
+            "skill_target_rate_vs_silent": 0.0558025363824588
           }
         }
       }
@@ -743,7 +790,8 @@
     "notes": [
       "CRPS is in spikes per 20 ms bin, averaged over 950 bins in the 19 s interval; lower is better.",
       "Leave-one-repeat-out ensembles mix earlier and later repeats, so drift inflates their error.",
-      "Poisson controls use 2000 samples from a fixed seed (20261215)."
+      "Poisson baselines are scored exactly (src/scoring.poisson_crps); segments are the 3 noise epochs and 2 gaps.",
+      "Skill = 1 - mean CRPS / mean reference CRPS; positive beats the reference."
     ]
   },
   "simulator_cost": {
@@ -764,8 +812,8 @@
         "integration_rate_khz": 200.0,
         "dt_us": 5.0,
         "steps": 3800000,
-        "seconds": 1.7171618000002127,
-        "us_per_step": 0.45188468421058225,
+        "seconds": 1.6672192000000905,
+        "us_per_step": 0.43874189473686587,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.0
       },
@@ -773,8 +821,8 @@
         "integration_rate_khz": 100.0,
         "dt_us": 10.0,
         "steps": 1900000,
-        "seconds": 0.8336670999997295,
-        "us_per_step": 0.43877215789459445,
+        "seconds": 0.8067979000002197,
+        "us_per_step": 0.42463047368432616,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.015000000001208491
       },
@@ -782,8 +830,8 @@
         "integration_rate_khz": 50.0,
         "dt_us": 20.0,
         "steps": 950000,
-        "seconds": 0.4049359999999069,
-        "us_per_step": 0.4262484210525336,
+        "seconds": 0.3946122000002106,
+        "us_per_step": 0.4153812631581164,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.04500000000007276
       },
@@ -791,8 +839,8 @@
         "integration_rate_khz": 20.0,
         "dt_us": 50.0,
         "steps": 380000,
-        "seconds": 0.15241859999969165,
-        "us_per_step": 0.40110157894655696,
+        "seconds": 0.16128299999991214,
+        "us_per_step": 0.4244289473681898,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.14999999999787406
       },
@@ -800,8 +848,8 @@
         "integration_rate_khz": 10.0,
         "dt_us": 100.0,
         "steps": 190000,
-        "seconds": 0.07949890000008963,
-        "us_per_step": 0.4184152631583665,
+        "seconds": 0.09170870000025388,
+        "us_per_step": 0.4826773684223889,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.31999999999854367
       },
@@ -809,8 +857,8 @@
         "integration_rate_khz": 5.0,
         "dt_us": 200.0,
         "steps": 95000,
-        "seconds": 0.04252589999987322,
-        "us_per_step": 0.4476410526302444,
+        "seconds": 0.03943570000001273,
+        "us_per_step": 0.41511263157908135,
         "model_spikes": 64,
         "max_abs_spike_shift_vs_200khz_ms": 0.920000000000698
       }

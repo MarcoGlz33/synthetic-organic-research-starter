@@ -42,29 +42,38 @@ Spikes per epoch, in recording order:
 
 **Consequence for E0b.** Repeats of this cell cannot be treated as exchangeable draws from one fixed model. A model calibrated on an early sweep will over-predict later ones. The protocol already anticipates this ("use repeat-aware or state-aware prediction if stationarity is unsupported"), and this cell does not support stationarity. Cohort cells need the same check before their repeats are pooled.
 
-## 4. Primary metric problem (open decision)
+## 4. Primary metric: kept, with baselines
 
 The protocol's primary metric is spike-count CRPS in 20 ms bins over the 19 s interval. At this cell's firing rate (0.5–2 spikes/s, nothing in the 30 pA epoch) 96–99% of bins are empty, and the score barely separates predictors. Leave-one-repeat-out CRPS, in spikes per bin:
 
-| Target | Other repeats as ensemble | Poisson, per-bin mean | Poisson, epoch rate | Always zero |
+| Target | Other repeats as ensemble | Poisson, per-bin mean | Poisson, segment rate | Always silent |
 |---|---|---|---|---|
-| 55 | 0.0385 | 0.0375 | 0.0363 | 0.0400 |
+| 55 | 0.0385 | 0.0374 | 0.0363 | 0.0400 |
 | 57 | 0.0170 | 0.0163 | 0.0170 | 0.0189 |
-| 59 | 0.0170 | 0.0158 | 0.0154 | 0.0168 |
+| 59 | 0.0170 | 0.0157 | 0.0154 | 0.0168 |
 | 61 | 0.0151 | 0.0120 | 0.0096 | **0.0095** |
-| 56 | 0.0195 | 0.0191 | 0.0220 | 0.0242 |
-| 58 | 0.0155 | 0.0140 | 0.0154 | 0.0168 |
-| 60 | 0.0155 | 0.0131 | 0.0133 | 0.0147 |
+| 56 | 0.0195 | 0.0192 | 0.0220 | 0.0242 |
+| 58 | 0.0155 | 0.0140 | 0.0153 | 0.0168 |
+| 60 | 0.0155 | 0.0132 | 0.0134 | 0.0147 |
+
+Poisson columns are exact (`src/scoring.poisson_crps`). An earlier run of this table used 2,000 Poisson samples, and values differed by 0.0001 at most.
 
 Using the cell's own repeats is often no better than a constant rate, and for sweep 61 "never spikes" wins. Drift contributes, because the ensembles mix earlier and later repeats. Differences between predictors are a few thousandths, comparable to the proposed 5% improvement threshold. The protocol says the metric stays unless a development pilot shows a clear problem. This is evidence of one, but this cell is VISpm5 and the cohort is Scnn1a VISp4, so the cohort's firing rates may differ.
 
-Options to decide before E0b, without looking at cohort outcomes:
+**Decision (15 December 2026):** keep the metric and always report it against fixed baselines: B0 always silent, B1 population rate and B2 target rate. See `protocol.md` and `DECISIONS.md`. Baselines are judged by skill, 1 − CRPS/CRPS_ref.
 
-1. Keep the metric and report it alongside the always-zero and constant-rate controls, judged relative to them.
-2. Score only epochs that drive spiking, or use longer bins (for example 100 ms).
-3. Promote a timing or rate metric to primary, with CRPS secondary.
+Here are the baselines run the way E0b will run them on this cell: calibrate on the first k Noise 1 sweeps in recording order, then score the withheld Noise 2 sweeps. B1 needs source cells, so it cannot be computed here.
 
-Record the choice in `DECISIONS.md` before any cohort fitting.
+| Calibration | Target | B0 silent | B2 target rate | B2 skill vs B0 |
+|---|---|---|---|---|
+| sweep 55 | 56 | 0.0242 | 0.0223 | +7.8% |
+| sweep 55 | 58 | 0.0168 | 0.0166 | +1.3% |
+| sweep 55 | 60 | 0.0147 | 0.0150 | −1.8% |
+| sweeps 55, 57 | 56 | 0.0242 | 0.0218 | +9.9% |
+| sweeps 55, 57 | 58 | 0.0168 | 0.0156 | +7.1% |
+| sweeps 55, 57 | 60 | 0.0147 | 0.0139 | +5.6% |
+
+The target-rate baseline is only a few percent better than silence, and with one early calibration sweep it can be worse, because drift makes sweep 55 over-predict later sweeps. A mechanistic model has to clear B2, not just B0, to show stimulus-specific value.
 
 ## 5. Simulator cost and step-size convergence
 
@@ -83,6 +92,5 @@ The cost is about 0.4 µs per step in pure Python, and spike count is identical 
 ## Still open in E0a
 
 - Compare detected spike times with an independent extractor (IPFX) to confirm timing, not just counts.
-- Decide the primary metric (section 4).
 - Choose a state or drift model, or a QC rule that excludes unstable sweeps, and declare it without using cohort predictive performance.
 - Pick the noise process for the model; the protocol requires its units before fitting.

@@ -31,6 +31,18 @@ test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_s
 test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+test_broadcasting_and_minimum_near_truth (test_scoring.PoissonCRPS.test_broadcasting_and_minimum_near_truth) ... ok
+test_hand_computed_value (test_scoring.PoissonCRPS.test_hand_computed_value) ... ok
+test_matches_large_empirical_ensemble (test_scoring.PoissonCRPS.test_matches_large_empirical_ensemble) ... ok
+test_rate_zero_scores_the_count (test_scoring.PoissonCRPS.test_rate_zero_scores_the_count) ... ok
+test_rejects_invalid_input (test_scoring.PoissonCRPS.test_rejects_invalid_input) ... ok
+test_averages_within_segments_and_sweeps (test_scoring.SegmentRate.test_averages_within_segments_and_sweeps) ... ok
+test_rejects_unlabelled_bins (test_scoring.SegmentRate.test_rejects_unlabelled_bins) ... ok
+test_single_sweep (test_scoring.SegmentRate.test_single_sweep) ... ok
+test_perfect_reference_gives_nan (test_scoring.SkillScore.test_perfect_reference_gives_nan) ... ok
+test_rejects_mismatched_shapes (test_scoring.SkillScore.test_rejects_mismatched_shapes) ... ok
+test_uses_means_not_per_bin_ratios (test_scoring.SkillScore.test_uses_means_not_per_bin_ratios) ... ok
+test_values (test_scoring.SkillScore.test_values) ... ok
 test_finds_every_spike_once_at_threshold (test_spikes.Detection.test_finds_every_spike_once_at_threshold) ... ok
 test_ignores_fast_subthreshold_events (test_spikes.Detection.test_ignores_fast_subthreshold_events) ... ok
 test_quiet_trace_has_no_spikes (test_spikes.Detection.test_quiet_trace_has_no_spikes) ... ok
@@ -42,6 +54,6 @@ test_rejects_bad_input (test_spikes.SmoothedDerivative.test_rejects_bad_input) .
 test_smoothing_reduces_noise (test_spikes.SmoothedDerivative.test_smoothing_reduces_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 42 tests in 0.652s
+Ran 54 tests in 0.523s
 
 OK

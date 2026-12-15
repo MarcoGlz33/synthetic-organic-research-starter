@@ -69,6 +69,16 @@ Target budgets: zero, one and two Noise 1 sweeps initially, selected chronologic
 
 Primary proposed metric: predictive spike-count CRPS in 20 ms bins within the fixed stimulus interval, averaged within each cell and then across independent target cells. Report firing-rate and constant-rate controls. Preserve this choice unless a development-only pilot establishes a clear problem; record any change before final evaluation.
 
+**Baselines (fixed 2026-12-15, after E0a; see DECISIONS.md).** The E0a pilot found sparse firing: 96–99% of bins are empty, so raw CRPS differences are small. The metric is kept, and every method is reported alongside three reference forecasts, each scored exactly as a Poisson forecast (`src/scoring.poisson_crps`):
+
+| Baseline | Forecast per bin | Evidence it may use |
+|---|---|---|
+| B0 always silent | Point mass at zero | None |
+| B1 population rate | Poisson, mean count per stimulus segment over source cells | Source cells only; the zero-calibration reference |
+| B2 target rate | Poisson, mean count per stimulus segment over the target's calibration sweeps | Exactly the calibration sweeps the method receives at that budget (1 or 2 Noise 1 sweeps) |
+
+Stimulus segments are the three noise epochs and the two gaps between them. They are fixed by the stimulus layout, not by responses (`src/scoring.segment_constant_rate`). For each method and budget, report raw CRPS and the skill score 1 − CRPS/CRPS_ref (`src/scoring.crps_skill_score`) against every baseline available at that budget. The comparison that matters for each arm is the matched-evidence baseline: B1 at zero calibration, B2 otherwise. A method that does not beat it has shown no stimulus-specific predictive value. The primary transfer comparison (source prior against weak prior at equal target evidence) is unchanged and still uses raw CRPS. A skill score is undefined (NaN) when its reference is perfect, for example B0 on a target with no spikes; report such cells, never drop them.
+
 Secondary: timing distance at a fixed tolerance, masked subthreshold RMSE, predictive coverage/sharpness, error versus calibration seconds/trials, compute, and failure rates. Use repeat-aware or state-aware prediction if stationarity is unsupported. A broad interval does not compensate for poor proper scores.
 
 Evaluate ambiguity and calibration under synthetic known truth, plus an intentionally omitted mechanism. On organic data, parameters are unknown: evaluate predictions and prior sensitivity, not “true parameter recovery.”

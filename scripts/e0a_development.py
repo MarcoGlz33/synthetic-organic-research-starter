@@ -11,6 +11,9 @@ Checks, in order:
   4. Simulator cost and step-size convergence on the real stimulus, using a
      fixed hand-set parameter set that is NOT fitted to this cell.
 
+Also scores the always-silent and constant-rate baselines adopted on
+2026-12-15 (DECISIONS.md).
+
 Writes results/e0a/summary.json, results/e0a/spikes.json and figures.
 Usage: python scripts/e0a_development.py [--file data/dev_469803127.nwb]
 """
@@ -29,7 +32,9 @@ sys.path.insert(0, str(ROOT))
 
 from src.dynamics import AdaptiveLIFParameters, simulate_adaptive_lif  # noqa: E402
 from src.nwb1 import read_sweep  # noqa: E402
-from src.scoring import empirical_crps  # noqa: E402
+from src.scoring import (  # noqa: E402
+    crps_skill_score, empirical_crps, poisson_crps, segment_constant_rate,
+)
 from src.spikes import detect_spikes  # noqa: E402
 
 SPECIMEN = 469803127
@@ -72,10 +77,6 @@ def matched_fraction(a_s, b_s, tol_s):
     idx = np.clip(np.searchsorted(b_s, a_s), 1, b_s.size - 1) if b_s.size > 1 else np.zeros(a_s.size, int)
     nearest = np.minimum(np.abs(b_s[idx] - a_s), np.abs(b_s[np.maximum(idx - 1, 0)] - a_s))
     return float(np.mean(nearest <= tol_s))
-
-
-def poisson_samples(rate_per_bin, m, rng):
-    return rng.poisson(np.broadcast_to(rate_per_bin, (m,) + np.shape(rate_per_bin)))
 
 
 def spearman(x, y):
@@ -181,10 +182,10 @@ def main():
     n_bins = int(round(19.0 / BIN_S))
     edges = np.arange(n_bins + 1) * BIN_S
     binned = {n: np.histogram(rel_times[n], bins=edges)[0] for n in SWEEPS}
-    epoch_of_bin = np.full(n_bins, -1)
-    for k, (a, b) in enumerate(epochs):
-        epoch_of_bin[(edges[:-1] >= a - 1e-9) & (edges[:-1] < b - 1e-9)] = k
-    rng = np.random.default_rng(20261215)
+    # Stimulus segments: noise epochs and the quiet gaps between them, labelled
+    # 0..4 from the stimulus layout alone (DECISIONS.md, 2026-12-15).
+    boundaries = sorted({0.0, 19.0} | {x for e in epochs for x in e})
+    segment_of_bin = np.searchsorted(np.asarray(boundaries[1:-1]) - 1e-9, edges[:-1], side="right")
     variability = {}
     for fam, members in FAMILIES.items():
         pair_reliability = {}
@@ -197,15 +198,11 @@ def main():
             others = [m for m in members if m != target]
             ens = np.stack([binned[m] for m in others]).astype(float)
             y = binned[target].astype(float)
-            psth = ens.mean(0)
-            epoch_rate = np.zeros(n_bins)
-            for k in range(len(epochs)):
-                epoch_rate[epoch_of_bin == k] = psth[epoch_of_bin == k].mean()
             loo[str(target)] = {
                 "repeats_as_ensemble": float(empirical_crps(ens, y).mean()),
-                "poisson_per_bin_mean": float(empirical_crps(poisson_samples(psth, 2000, rng), y).mean()),
-                "poisson_constant_epoch_rate": float(empirical_crps(poisson_samples(epoch_rate, 2000, rng), y).mean()),
-                "always_zero": float(empirical_crps(np.zeros((1, n_bins)), y).mean()),
+                "poisson_per_bin_mean": float(poisson_crps(ens.mean(0), y).mean()),
+                "poisson_segment_rate": float(poisson_crps(segment_constant_rate(ens, segment_of_bin), y).mean()),
+                "always_silent": float(poisson_crps(0.0, y).mean()),
                 "target_spikes": int(y.sum()),
                 "ensemble_mean_spikes": float(ens.sum(1).mean()),
             }
@@ -214,6 +211,27 @@ def main():
             "mean_reliability": float(np.nanmean(list(pair_reliability.values()))),
             "leave_one_repeat_out_crps_20ms_bins": loo,
         }
+
+    # Baselines as E0b will use them: calibrate on the first k Noise 1 sweeps in
+    # recording order, score the withheld Noise 2 sweeps. Target-rate baseline
+    # uses exactly the calibration evidence the method gets. The population-rate
+    # baseline needs source cells and is not available for one development cell.
+    calibration_order = FAMILIES["Noise 1"]
+    baseline_demo = {}
+    for k in (1, 2):
+        calib = calibration_order[:k]
+        rate = segment_constant_rate(np.stack([binned[n] for n in calib]), segment_of_bin)
+        rows = {}
+        for target in FAMILIES["Noise 2"]:
+            y = binned[target].astype(float)
+            silent = poisson_crps(0.0, y)
+            target_rate = poisson_crps(rate, y)
+            rows[str(target)] = {
+                "always_silent": float(silent.mean()),
+                "target_segment_rate": float(target_rate.mean()),
+                "skill_target_rate_vs_silent": crps_skill_score(target_rate, silent),
+            }
+        baseline_demo[f"{k}_calibration_sweeps"] = {"calibration_sweeps": calib, "targets": rows}
 
     # 4. Simulator cost and convergence -------------------------------------
     stim_current = sweeps[55].current_a[stim_start_i:stim_stop_i]
@@ -260,10 +278,12 @@ def main():
             "per_sweep_state": state,
             "spearman_total_spikes_vs_recording_order": spearman(np.arange(len(SWEEPS)), total),
             "per_family": variability,
+            "baselines_as_in_e0b": baseline_demo,
             "notes": [
                 "CRPS is in spikes per 20 ms bin, averaged over 950 bins in the 19 s interval; lower is better.",
                 "Leave-one-repeat-out ensembles mix earlier and later repeats, so drift inflates their error.",
-                "Poisson controls use 2000 samples from a fixed seed (20261215).",
+                "Poisson baselines are scored exactly (src/scoring.poisson_crps); segments are the 3 noise epochs and 2 gaps.",
+                "Skill = 1 - mean CRPS / mean reference CRPS; positive beats the reference.",
             ],
         },
         "simulator_cost": {
