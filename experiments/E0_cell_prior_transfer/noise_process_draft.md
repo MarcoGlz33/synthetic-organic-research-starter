@@ -42,8 +42,25 @@ E0a measured three things a deterministic model cannot produce.
 **What this shows**
 
 1. **Both candidates beat both baselines on held-out sweeps.** C1 is slightly ahead. The difference between C1 and C2 is small next to the sweep-to-sweep spread (C1 skill against B2 ranges from +0.10 to +0.20 across the three sweeps), so this cell does not separate them.
-2. **CRPS-optimal settings under-predict the spike count by 30–50%.** With 96–99% of bins empty and timing that is hard to predict, CRPS rewards hedging toward silence: missing a spike costs less than a misplaced one. A model calibrated on CRPS alone will look biased on counts. **Recommendation:** report the predicted against observed spike count alongside CRPS for every method. Count calibration is already in the baselines' favour (B2 matches the rate by construction).
+2. **CRPS-optimal settings under-predict the spike count by 30–50% here, but partly because adaptation was held fixed (see the dry run below).** With 96–99% of bins empty and timing that is hard to predict, CRPS rewards hedging toward silence: missing a spike costs less than a misplaced one. A model calibrated on CRPS alone will look biased on counts. **Recommendation:** report the predicted against observed spike count alongside CRPS for every method. Count calibration is already in the baselines' favour (B2 matches the rate by construction).
 3. **Both models' spike timing is too unreliable.** It is 5–7% against the cell's 13–32%. A single noise term trades rate against timing, and here it is used mostly to hedge. Frozen-noise structure (stimulus-locked spikes) is under-modelled. A richer process, for example a smaller σ with a better-fitted adaptation, may do better, but that is an E0b fitting question, not a choice of noise family.
+
+**End-to-end dry run** (`scripts/e0b_dryrun_dev.py` → `results/e0b_dryrun_dev.json`).
+
+This is the weak-prior arm only, on the development cell. For each budget, the model is fitted only on the first k Noise 1 sweeps: the passive stage on their spike-free voltage, then a grid over threshold, adaptation increment (40 or 160 pA) and σ (0–80 pA) by calibration CRPS. It then predicts the three Noise 2 sweeps.
+
+| Budget k | Best setting | Held-out CRPS | Skill vs B2 (same k sweeps) | Predicted / observed spikes per sweep | Best deterministic (σ = 0): skill vs B2, spikes |
+|---|---|---|---|---|---|
+| 1 | θ = E_L + 28 mV, A = 160 pA, σ = 20 pA | 0.0177 | +0.02 | 23.3 / 17.7 | −0.16, 4.0 |
+| 2 | θ = E_L + 34 mV, A = 40 pA, σ = 40 pA | 0.0137 | +0.21 | 17.4 / 17.7 | +0.17, 6.0 |
+| 4 | θ = E_L + 30 mV, A = 40 pA, σ = 20 pA | 0.0137 | +0.19 | 16.7 / 17.7 | −0.09, 1.0 |
+
+**What the dry run shows**
+- **The whole path runs end to end:** sweep selection, passive fit, noise grid, held-out scoring and baselines.
+- **With adaptation fitted too, counts are well calibrated at k = 2 and 4.** So the under-prediction above is not a property of CRPS alone.
+- **At k = 1 the model over-predicts by about a third.** Its only calibration sweep is 55, the cell's most excitable sweep. This is the drift problem of section 4 in its starkest form.
+- **The deterministic model hedges by staying nearly silent.** It needs a noise process to be competitive with B2, which supports adopting one.
+- **No best value sits on the grid edge.** Each budget's grid had 110 settings, 12 realisations per calibration sweep and 60 per held-out sweep. Run time was 2.5 minutes on 24 cores.
 
 **Draft recommendation**
 - **Adopt C1, input-current OU noise, for E0b.**
