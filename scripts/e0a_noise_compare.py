@@ -11,6 +11,13 @@ and its repeat reliability is compared with the cell's.
 Development cell only; one cell; this informs the draft and decides nothing.
 Writes results/e0a/noise_compare.json.
 """
+import os
+
+# One maths-library thread per process. Each worker runs one simulation at a time, and
+# OpenBLAS otherwise reserves buffers for every core in every process: about 1.6 GB of
+# committed memory per process, about 40 GB for a 24-worker pool (2026-12-15 incident).
+for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
 import json
 import sys
 import time
@@ -115,7 +122,7 @@ def observed_trains(sweeps):
 def main():
     t_start = time.perf_counter()
     jobs = [(k, lv, g) for k in LEVELS for lv in LEVELS[k] for g in GAPS_MV]
-    with ProcessPoolExecutor() as ex:
+    with ProcessPoolExecutor(max_workers=min(20, (os.cpu_count() or 2) - 4)) as ex:
         grid = list(ex.map(calib_job, jobs))
     results = {"grid": [{"kind": k, "level": lv, "gap_mv": g, "calibration_crps": c} for k, lv, g, c in grid]}
 
@@ -128,7 +135,7 @@ def main():
         edge = {"level": top["level"] in (min(LEVELS[kind]), max(LEVELS[kind])),
                 "gap_mv": top["gap_mv"] in (min(GAPS_MV), max(GAPS_MV))}
         held, sims_n1_trains = {}, None
-        with ProcessPoolExecutor() as ex:
+        with ProcessPoolExecutor(max_workers=min(20, (os.cpu_count() or 2) - 4)) as ex:
             futs = {n: ex.submit(simulate, kind, top["level"], top["gap_mv"], n, EVAL_REPS, 1000 + n) for n in NOISE2}
             fut_n1 = ex.submit(simulate, kind, top["level"], top["gap_mv"], 57, 20, 7)
             for n, f in futs.items():

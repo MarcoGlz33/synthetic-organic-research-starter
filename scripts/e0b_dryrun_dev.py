@@ -16,6 +16,13 @@ tests plumbing and gives a feel for the numbers, and it decides nothing. This
 cell has been inspected throughout E0a, so nothing here is blind.
 Writes results/e0b_dryrun_dev.json.
 """
+import os
+
+# One maths-library thread per process. Each worker runs one simulation at a time, and
+# OpenBLAS otherwise reserves buffers for every core in every process: about 1.6 GB of
+# committed memory per process, about 40 GB for a 24-worker pool (2026-12-15 incident).
+for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
 import importlib.util
 import json
 import sys
@@ -98,7 +105,7 @@ def main():
                               "grid": {"gap_mv": GAPS_MV, "sigma_pa": SIGMAS_PA, "increment_pa": INCS_PA},
                               "cal_reps": CAL_REPS, "eval_reps": EVAL_REPS},
            "budgets": {}}
-    with ProcessPoolExecutor() as ex:
+    with ProcessPoolExecutor(max_workers=min(20, (os.cpu_count() or 2) - 4)) as ex:
         for k in BUDGETS:
             calib = NOISE1[:k]
             passive = drift_fit.fit_passive({n: raw[n] for n in calib}, "B")
