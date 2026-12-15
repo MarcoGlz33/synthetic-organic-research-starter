@@ -41,6 +41,9 @@ test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_s
 test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+test_audited_override_ignores_exact_audited_attributes_only (test_nwb_scaling.Scaling.test_audited_override_ignores_exact_audited_attributes_only) ... ok
+test_unaudited_scaling_is_refused (test_nwb_scaling.Scaling.test_unaudited_scaling_is_refused) ... ok
+test_unit_conversion_passes_for_any_specimen (test_nwb_scaling.Scaling.test_unit_conversion_passes_for_any_specimen) ... ok
 test_bias_current_read_from_recording (test_qc.AdapterBiasCurrent.test_bias_current_read_from_recording) ... ok
 test_settings_match_development_file (test_qc.AdapterSettings.test_settings_match_development_file) ... ok
 test_metadata_value_wins_over_fallback (test_qc.BiasFallback.test_metadata_value_wins_over_fallback) ... ok
@@ -90,6 +93,6 @@ test_sharp_escape_approaches_hard_threshold (test_stochastic.EscapeNoiseCandidat
 test_rejects_bad_noise (test_stochastic.Validation.test_rejects_bad_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 90 tests in 3.075s
+Ran 93 tests in 2.864s
 
 OK

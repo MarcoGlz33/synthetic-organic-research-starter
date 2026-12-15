@@ -1,13 +1,6 @@
 {
   "checked": 15,
-  "problems": [
-    "395785266 sweep 72: Sweep 72: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
-    "395785266 sweep 73: Sweep 73: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
-    "395785266 sweep 74: Sweep 74: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
-    "395785266 sweep 75: Sweep 75: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
-    "395785266 sweep 76: Sweep 76: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
-    "395785266 sweep 78: Sweep 78: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
-  ],
+  "problems": [],
   "cells": {
     "469800845": {
       "group": "source",
@@ -499,31 +492,172 @@
       "group": "source",
       "sweeps": {
         "72": {
-          "ok": false,
-          "error": "Sweep 72: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -95.01702202818763,
+          "stimulus_sha256": "82031df098f6240def81fb7cb58a473e09f20180042590c99055269de1553d35",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            165.00007303434788,
+            329.9999167105661,
+            495.00002900410016
+          ]
         },
         "73": {
-          "ok": false,
-          "error": "Sweep 73: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -84.98916848065363,
+          "stimulus_sha256": "63c86529379fc513eacfb979344add0cede5cbb6b7e4025125dbe44b53f19590",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            164.9998661201052,
+            329.999909786799,
+            494.99995018270624
+          ]
         },
         "74": {
-          "ok": false,
-          "error": "Sweep 74: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -90.00309525442063,
+          "stimulus_sha256": "82031df098f6240def81fb7cb58a473e09f20180042590c99055269de1553d35",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            165.00007303434788,
+            329.9999167105661,
+            495.00002900410016
+          ]
         },
         "75": {
-          "ok": false,
-          "error": "Sweep 75: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -84.98916848065363,
+          "stimulus_sha256": "63c86529379fc513eacfb979344add0cede5cbb6b7e4025125dbe44b53f19590",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            164.9998661201052,
+            329.999909786799,
+            494.99995018270624
+          ]
         },
         "76": {
-          "ok": false,
-          "error": "Sweep 76: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -91.9839066026995,
+          "stimulus_sha256": "82031df098f6240def81fb7cb58a473e09f20180042590c99055269de1553d35",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            165.00007303434788,
+            329.9999167105661,
+            495.00002900410016
+          ]
         },
         "78": {
-          "ok": false,
-          "error": "Sweep 78: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -90.00309525442063,
+          "stimulus_sha256": "82031df098f6240def81fb7cb58a473e09f20180042590c99055269de1553d35",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            165.00007303434788,
+            329.9999167105661,
+            495.00002900410016
+          ]
         }
       },
-      "family_stimulus_identical": {}
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
     },
     "500964358": {
       "group": "source",

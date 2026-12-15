@@ -24,14 +24,20 @@ class Sweep:
 def text(value):
     return value.decode() if isinstance(value,bytes) else str(value)
 
-def _check_scaling(dataset,sweep_number):
-    # Audited files store SI values with conversion 1 and offset 0. Specimen
-    # 395785266 stores amperes with conversion 1e-12 (Allen's stated amplitude
-    # matches the raw values), so applying the attribute would be wrong there.
-    # Refuse anything unaudited instead of guessing.
+# Specimens whose NWB scaling attributes were audited and found wrong. The
+# stored values are already SI, so the attributes are ignored, but only when
+# they are exactly the audited ones. Evidence: results/scaling_check_395785266.json
+# and DECISIONS.md (2026-12-15).
+AUDITED_SCALING_OVERRIDES={395785266:{'Amps':(1e-12,0.0),'Volts':(0.001,0.0)}}
+
+def _scaling(dataset,sweep_number,specimen_id):
+    """(conversion, offset) to apply. Audited files store SI values with conversion 1
+    and offset 0; anything else is refused unless it is an audited override."""
     conv=float(dataset.attrs.get('conversion',1.0));off=float(dataset.attrs.get('offset',0.0))
-    if conv!=1.0 or off!=0.0:
-        raise ValueError(f'Sweep {sweep_number}: unaudited scaling (conversion={conv}, offset={off}); inspect before use')
+    if conv==1.0 and off==0.0:return 1.0,0.0
+    unit=text(dataset.attrs.get('unit',b''))
+    if AUDITED_SCALING_OVERRIDES.get(specimen_id,{}).get(unit)==(conv,off):return 1.0,0.0
+    raise ValueError(f'Sweep {sweep_number}: unaudited scaling (conversion={conv}, offset={off}); inspect before use')
 
 def read_sweep(path,sweep_number,expected_specimen=None):
     with h5py.File(path,'r') as f:
@@ -52,9 +58,8 @@ def read_sweep(path,sweep_number,expected_specimen=None):
         lo=int(epoch['stimulus/idx_start'][()]);n=int(epoch['stimulus/count'][()])
         if lo!=int(epoch['response/idx_start'][()]) or n!=int(epoch['response/count'][()]):raise ValueError('Epoch mismatch')
         if not 0<=lo<lo+n<=a['data'].shape[0]:raise ValueError('Invalid epoch')
-        for g in (a,b):_check_scaling(g['data'],sweep_number)
         def convert(g):
-            d=g['data'];return np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
+            d=g['data'];conv,off=_scaling(d,sweep_number,sid);return np.asarray(d[:],dtype=np.float64)*conv+off
         current,voltage=convert(a),convert(b)
         if not np.isfinite(current).all() or not np.isfinite(voltage).all():raise ValueError('Nonfinite trace; define missing-data policy')
         if 'bias_current' not in b:raise ValueError(f'Sweep {sweep_number} has no bias_current; total current is undefined')
@@ -116,7 +121,7 @@ def read_stimulus(path,sweep_number,expected_specimen=None):
         bias=b['bias_current']
         if text(bias.attrs['unit'])!='Amps':raise ValueError('Unexpected bias-current unit')
         d=a['data']
-        _check_scaling(d,sweep_number)
-        stim=np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
+        conv,off=_scaling(d,sweep_number,sid)
+        stim=np.asarray(d[:],dtype=np.float64)*conv+off
         if not np.isfinite(stim).all():raise ValueError('Nonfinite stimulus')
         return stim,float(bias[()]),float(a['starting_time'].attrs['rate']),text(a['aibs_stimulus_name'][()])
