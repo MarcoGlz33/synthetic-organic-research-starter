@@ -57,7 +57,7 @@ python scripts/inspect_sample.py
 python -m unittest discover -s tests -v
 ```
 
-This acquires **97,107,384 bytes**, checks its hash and refuses to replace an existing recording. The NWB contract test otherwise reports a skip. The file remains development-only. The full 16-cell cohort would require **1,020,626,196 bytes** before derived data and is outside the current 500 MB phase envelope.
+This acquires **97,107,384 bytes**, checks its hash and refuses to replace an existing recording. The NWB contract test otherwise reports a skip. The file remains development-only. The full 16-cell cohort would require **1,020,626,196 bytes** before derived data and was outside the original 500 MB phase envelope. The cap was lifted on 15 December 2026 (DECISIONS.md). `scripts/fetch_cohort.py` fetched the 15 eligible cells into the git-ignored `data/cohort/`.
 
 ## What has actually run
 
@@ -66,6 +66,9 @@ This acquires **97,107,384 bytes**, checks its hash and refuses to replace an ex
 - Remote FNN ZIP directory and scan/unit metadata, without downloading model weights.
 - A small released synaptic event table.
 - A deterministic synthetic inverse/forward smoke example and seven meaningful tests in the original workspace.
+- E0a on the development cell (`experiments/E0_cell_prior_transfer/e0a_report.md`). This covers stimulus timing, spike detection checked against Allen's counts and times, repeat variability, baselines, simulator cost, a drift test with and without bias current, and a draft comparison of noise processes.
+- Frozen QC rule v1.0 with metadata- and raw-stage eligibility locks. The cohort's stimulus inputs (not responses) were checked for layout.
+- An E0b evaluation harness (`src/e0b.py`), tested on synthetic data and the development cell only.
 
 No cohort transfer model, pretrained neural network, SBI training, drift decoder, EEG classifier or cognitive decoder has been trained or evaluated. Test logs report software integrity, not a research success.
 
@@ -77,4 +80,9 @@ The collection scripts document the historical bounded audit. They include faile
 
 ## Immediate next work
 
-Complete E0a on the development cell: validate stimulus interval and spike extraction, profile simple fitting, and characterize repeat variability. Review the explicit cohort budget and freeze eligibility before E0b. Keep source, development and test donors disjoint. Never use historical target-fitted configurations as the source prior.
+Owner decisions before E0b:
+- the noise process;
+- how to handle within-session drift;
+- how to read source cell 395785266, whose NWB scaling attributes are inconsistent.
+
+The options are in `experiments/E0_cell_prior_transfer/noise_process_draft.md` and PROJECT_STATE.md. Once they are made, freeze the E0b protocol in DECISIONS.md, and only then open cohort responses (`src/e0b.load_cell(..., allow_cohort_responses=True)`). Keep source, development and test donors disjoint. Never use historical target-fitted configurations as the source prior.
