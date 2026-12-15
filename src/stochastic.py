@@ -1,9 +1,9 @@
-"""Stochastic adaptive LIF candidates for the E0 noise process. DRAFT (2026-12-15).
+"""Stochastic adaptive LIF for the E0 noise process.
 
-The protocol requires the noise process and its units to be fixed before any
-cohort fitting. Two standard candidates are implemented here for comparison on
-the development cell. Neither is adopted yet: see
-``experiments/E0_cell_prior_transfer/noise_process_draft.md``.
+Adopted 2026-12-15 (``experiments/E0_cell_prior_transfer/noise_process.md``,
+v1.0): candidate 1 (CurrentNoise) is the E0b primary noise process, with
+tau_n fixed at 5 ms and sigma in pA fitted per cell; candidate 2 (EscapeNoise)
+is a pre-registered sensitivity analysis only.
 
 Candidate 1, input-current noise (Ornstein-Uhlenbeck):
     I_eff(t) = I(t) + eta(t),  tau_n * d(eta) = -eta dt + sigma * sqrt(2 tau_n) dW

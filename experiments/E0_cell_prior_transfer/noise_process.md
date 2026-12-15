@@ -1,6 +1,34 @@
-# E0 noise process and drift handling: DRAFT v0.1 (not adopted)
+# E0 noise process and drift handling: v1.0 (adopted)
 
-Status: draft for the project owner, 2026-12-15. Nothing here is frozen. The protocol requires the noise process and its units to be specified before any cohort fitting (`protocol.md`, Noise parameter row). Evidence comes only from development cell 469803127 (`e0a_report.md`). No cohort response has been examined.
+Status: **adopted by the project owner on 2026-12-15**, before any cohort response was examined. It is recorded in DECISIONS.md. The adopted specification is section 0; sections 1–4 are the draft (v0.1) evidence and reasoning it rests on, kept unchanged. Evidence comes only from development cell 469803127 (`e0a_report.md`).
+
+A change after this point needs a new version, a recorded reason in DECISIONS.md and, if cohort responses have been opened, a statement of what was seen.
+
+## 0. Adopted specification (v1.0)
+
+**Noise process: C1, input-current Ornstein–Uhlenbeck noise** (`src/stochastic.CurrentNoise`).
+
+| Item | Specification |
+|---|---|
+| Process | τn dη = −η dt + σ √(2τn) dW, added to the model input (stimulus + bias current, QC rule v1.0, Part 0) |
+| Free parameter | σ, stationary SD of η, in **pA**; support 0–200 pA; fitted per cell with the other model parameters |
+| Fixed | τn = 5 ms |
+| Spiking | Hard threshold, reset, refractory period and adaptation as in `src/dynamics.simulate_adaptive_lif`; σ = 0 is exactly that model |
+| Randomness | Only from an explicitly seeded `numpy.random.Generator`; seeds are recorded with results |
+
+**Drift handling**
+
+- **Primary: D0, no drift term.** Model input is stimulus + bias only, as frozen in QC v1.0. Drift becomes model error, which is measured and reported.
+- **Pre-registered sensitivity: D1, linear excitability drift.**
+  - θ(t) = θ0 + β·t, where t is each sweep's start time on the recording clock and β is in mV per minute.
+  - β is fitted on calibration sweeps only and extrapolated to the prediction sweeps.
+  - D1 needs at least 2 calibration sweeps. At budget 1 it is reported as not applicable, never as a D0 result relabelled.
+  - β's support is set in the E0b protocol before fitting.
+- **Not adopted now: D2,** a source prior on β. Reconsider only after D0 results exist, as a new decision.
+
+**Pre-registered noise sensitivity: C2, escape noise** (`src/stochastic.EscapeNoise`). Δ is in mV, with ρ0 fixed at 1 kHz. It is reported alongside C1 as a sensitivity analysis, never as a second primary, and never chosen after seeing which does better.
+
+**Reporting requirement.** For every method and baseline, report mean predicted against observed spike counts per held-out sweep next to the CRPS and skill scores. This guards against CRPS rewarding a model that hedges by predicting near-silence (section 3).
 
 ## 1. What the noise process must do
 
@@ -62,7 +90,7 @@ This is the weak-prior arm only, on the development cell. For each budget, the m
 - **The deterministic model hedges by staying nearly silent.** It needs a noise process to be competitive with B2, which supports adopting one.
 - **No best value sits on the grid edge.** Each budget's grid had 110 settings, 12 realisations per calibration sweep and 60 per held-out sweep. Run time was 2.5 minutes on 24 cores.
 
-**Draft recommendation**
+**Draft recommendation (adopted as v1.0, section 0)**
 - **Adopt C1, input-current OU noise, for E0b.**
 - **Free parameter:** σ in pA, fitted per cell with the other parameters, support 0–200 pA.
 - **Fixed:** τn = 5 ms.
@@ -79,7 +107,7 @@ Section 6 of `e0a_report.md` shows that bias explains about a third of the decli
 | D1: linear excitability drift | Threshold shifts linearly in recording time, θ(t) = θ0 + β·t. β is fitted on calibration sweeps only and extrapolated to prediction sweeps. | Needs k ≥ 2 (k = 1 cannot identify β); budget 1 falls back to D0. Extrapolation can overshoot. |
 | D2: drift as a source-prior quantity | As D1, but β gets a prior learned from source cells. | Matches E0's question (does source information help?), but adds a parameter to the transfer comparison. |
 
-**Draft recommendation:** primary D0, pre-registered sensitivity D1.
+**Draft recommendation (adopted as v1.0, section 0):** primary D0, pre-registered sensitivity D1.
 
 D0 keeps the primary comparison as frozen and treats drift as a shared handicap. D1 shows how much of any gap drift explains. D2 is the scientifically interesting version but should wait until D0 results exist.
 

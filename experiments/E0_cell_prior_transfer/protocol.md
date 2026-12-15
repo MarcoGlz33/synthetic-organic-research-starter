@@ -43,7 +43,7 @@ Initial broad *engineering* search support, to be narrowed only using source/dev
 | Reset relative to rest | −10 to +10 mV | Require reset below threshold |
 | Adaptation time constant | 10–500 ms | Log scale; absent in basic model |
 | Adaptation increment | 0–300 pA | Nonnegative outward adaptation current |
-| Noise parameter | Specify units and stochastic process before fitting | Do not transplant a voltage-noise range into a diffusion coefficient |
+| Noise parameter | σ, SD of Ornstein–Uhlenbeck input-current noise (τn = 5 ms), 0–200 pA (adopted 2026-12-15, `noise_process.md` v1.0) | In amperes, not a voltage-noise SD or diffusion coefficient; drift D0 primary, D1 sensitivity |
 
 These ranges are proposals, not validated biological population distributions. Published target configurations cannot determine them. Begin with fewer varying parameters if sensitivity analysis shows an uninformative direction.
 

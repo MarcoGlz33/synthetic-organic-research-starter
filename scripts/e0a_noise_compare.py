@@ -148,7 +148,7 @@ def main():
                                            "Noise 2": reliability(observed_trains(NOISE2))}
     results["settings"] = {"cal_reps": CAL_REPS, "eval_reps": EVAL_REPS, "tau_n_s": TAU_N_S, "rate0_hz": RATE0_HZ,
                            "integration_hz": 10_000, "base_fit": "results/e0a/drift_fit.json condition B"}
-    results["status"] = "E0a development cell only; informs noise_process_draft.md; not an E0b result"
+    results["status"] = "E0a development cell only; informs noise_process.md; not an E0b result"
     results["elapsed_s"] = time.perf_counter() - t_start
     (ROOT / "results/e0a/noise_compare.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: {"setting": v["setting"], "edge": v["at_grid_edge"], "held_out_mean": v["held_out_mean"],

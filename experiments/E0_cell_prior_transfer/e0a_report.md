@@ -118,7 +118,7 @@ The cost is about 0.4 µs per step in pure Python, and spike count is identical 
 
 Spike threshold voltage is also stable (section 2). So the cell became less excitable at an unchanged baseline and threshold. Bias, the current the amplifier held, tracks part of this change but is not its cause.
 
-**Conclusion (development cell only, deterministic model, one cell).** Keep stimulus + bias as the input (QC v1.0, Part 0); it is necessary and helps. It is not sufficient: a model fitted on early sweeps will over-predict later ones. This is an E0b design decision for the owner. The options are in `noise_process_draft.md`, section 4.
+**Conclusion (development cell only, deterministic model, one cell).** Keep stimulus + bias as the input (QC v1.0, Part 0); it is necessary and helps. It is not sufficient: a model fitted on early sweeps will over-predict later ones. The owner adopted D0 (no drift term) as primary, with D1 (linear threshold drift) as a pre-registered sensitivity analysis (`noise_process.md`, v1.0).
 
 ## 7. Spike timing: agrees with Allen's extracted times on noise stimuli
 
@@ -136,4 +136,4 @@ So the detector is valid for the E0 noise stimuli, which never drive dV/dt that 
 
 ## Still open in E0a
 
-- Pick the noise process for the model, and decide how to handle within-session drift. The protocol requires both before fitting. A draft is in `noise_process_draft.md`.
+- None for the model specification. The noise process and drift handling are adopted in `noise_process.md` v1.0. E0a's remaining caveat is that it rests on one cell.
