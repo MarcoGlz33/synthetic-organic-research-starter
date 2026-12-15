@@ -12,6 +12,13 @@ class Sweep:
     experiment_start_index: int
     experiment_stop_index_exclusive: int
     stimulus_name: str
+    bias_current_a: float = 0.0
+    """Constant amplifier bias (holding) current in A. It is NOT in current_a;
+    the current the cell received is current_a + bias_current_a."""
+
+    @property
+    def total_current_a(self) -> np.ndarray:
+        return self.current_a + self.bias_current_a
 
 def text(value):
     return value.decode() if isinstance(value,bytes) else str(value)
@@ -39,4 +46,8 @@ def read_sweep(path,sweep_number,expected_specimen=None):
             d=g['data'];return np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
         current,voltage=convert(a),convert(b)
         if not np.isfinite(current).all() or not np.isfinite(voltage).all():raise ValueError('Nonfinite trace; define missing-data policy')
-        return Sweep(current,voltage,rate,int(sweep_number),sid,lo,lo+n,text(a['aibs_stimulus_name'][()]))
+        bias=b['bias_current']
+        if text(bias.attrs['unit'])!='Amps':raise ValueError('Unexpected bias-current unit')
+        bias_a=float(bias[()])
+        if not np.isfinite(bias_a):raise ValueError('Nonfinite bias current')
+        return Sweep(current,voltage,rate,int(sweep_number),sid,lo,lo+n,text(a['aibs_stimulus_name'][()]),bias_a)

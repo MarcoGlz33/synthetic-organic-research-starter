@@ -92,5 +92,6 @@ The cost is about 0.4 µs per step in pure Python, and spike count is identical 
 ## Still open in E0a
 
 - Compare detected spike times with an independent extractor (IPFX) to confirm timing, not just counts.
-- Choose a state or drift model, or a QC rule that excludes unstable sweeps, and declare it without using cohort predictive performance.
+- Freeze the QC and drift rule: draft v0.1 is in `qc_rule.md`, with five owner decisions listed there.
+- Test on this cell whether giving the model stimulus + bias current (now exposed by `src/nwb1.py`) accounts for the drift. This needs a simple fit.
 - Pick the noise process for the model; the protocol requires its units before fitting.

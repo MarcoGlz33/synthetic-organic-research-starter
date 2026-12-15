@@ -31,6 +31,21 @@ test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_s
 test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+test_bias_current_read_from_recording (test_qc.AdapterBiasCurrent.test_bias_current_read_from_recording) ... ok
+test_clear_difference_flags (test_qc.CalibrationConsistency.test_clear_difference_flags) ... ok
+test_development_cell_first_two_noise1_sweeps (test_qc.CalibrationConsistency.test_development_cell_first_two_noise1_sweeps) ... ok
+test_rejects_negative_counts (test_qc.CalibrationConsistency.test_rejects_negative_counts) ... ok
+test_similar_counts_pass (test_qc.CalibrationConsistency.test_similar_counts_pass) ... ok
+test_zero_spikes_pass (test_qc.CalibrationConsistency.test_zero_spikes_pass) ... ok
+test_checks_refuse_unstripped_metadata (test_qc.ResponseFields.test_checks_refuse_unstripped_metadata) ... ok
+test_strip_removes_outcomes_only (test_qc.ResponseFields.test_strip_removes_outcomes_only) ... ok
+test_large_shifts_flag (test_qc.StateFlags.test_large_shifts_flag) ... ok
+test_no_calibration_means_no_comparison (test_qc.StateFlags.test_no_calibration_means_no_comparison) ... ok
+test_stable_state_raises_no_flag (test_qc.StateFlags.test_stable_state_raises_no_flag) ... ok
+test_boundaries_are_inclusive (test_qc.SweepQC.test_boundaries_are_inclusive) ... ok
+test_each_criterion_can_fail (test_qc.SweepQC.test_each_criterion_can_fail) ... ok
+test_good_sweep_passes (test_qc.SweepQC.test_good_sweep_passes) ... ok
+test_missing_values_fail (test_qc.SweepQC.test_missing_values_fail) ... ok
 test_broadcasting_and_minimum_near_truth (test_scoring.PoissonCRPS.test_broadcasting_and_minimum_near_truth) ... ok
 test_hand_computed_value (test_scoring.PoissonCRPS.test_hand_computed_value) ... ok
 test_matches_large_empirical_ensemble (test_scoring.PoissonCRPS.test_matches_large_empirical_ensemble) ... ok
@@ -54,6 +69,6 @@ test_rejects_bad_input (test_spikes.SmoothedDerivative.test_rejects_bad_input) .
 test_smoothing_reduces_noise (test_spikes.SmoothedDerivative.test_smoothing_reduces_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 54 tests in 0.523s
+Ran 69 tests in 0.668s
 
 OK

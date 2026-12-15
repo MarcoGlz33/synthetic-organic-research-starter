@@ -1,0 +1,1619 @@
+{
+  "rule_version": "DRAFT v0.1",
+  "status": "dry run; nothing excluded or locked",
+  "state_flag_thresholds": {
+    "pre_vm_shift_mv": 2.0,
+    "bias_shift_pa": 10.0,
+    "calibration_consistency_alpha": 0.01
+  },
+  "development_cell_469803127": {
+    "sweep_qc": {
+      "55": {
+        "passed": true,
+        "failures": []
+      },
+      "57": {
+        "passed": true,
+        "failures": []
+      },
+      "59": {
+        "passed": true,
+        "failures": []
+      },
+      "61": {
+        "passed": true,
+        "failures": []
+      },
+      "56": {
+        "passed": true,
+        "failures": []
+      },
+      "58": {
+        "passed": true,
+        "failures": []
+      },
+      "60": {
+        "passed": true,
+        "failures": []
+      }
+    },
+    "state_flags": {
+      "1_calibration_sweeps": {
+        "calibration": [
+          55
+        ],
+        "targets": {
+          "56": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": -1.1667556762696023,
+            "bias_shift_pa": -1.423707783222198
+          },
+          "58": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": -1.726760864257912,
+            "bias_shift_pa": -6.809037446975706
+          },
+          "60": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": -0.18247985839850855,
+            "bias_shift_pa": -5.013927698135376
+          }
+        }
+      },
+      "2_calibration_sweeps": {
+        "calibration": [
+          55,
+          57
+        ],
+        "targets": {
+          "56": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": -0.479518890380902,
+            "bias_shift_pa": 1.8570101857185348
+          },
+          "58": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": -1.0395240783692117,
+            "bias_shift_pa": -3.528319478034973
+          },
+          "60": {
+            "flagged": false,
+            "flags": [],
+            "pre_vm_shift_mv": 0.5047569274901917,
+            "bias_shift_pa": -1.733209729194643
+          }
+        }
+      }
+    },
+    "calibration_consistency_2_sweeps": {
+      "sweeps": [
+        55,
+        57
+      ],
+      "flagged": false,
+      "p_value": 0.01045481832189218,
+      "count_a": 38,
+      "count_b": 18
+    }
+  },
+  "cohort": {
+    "469800845": {
+      "sweep_qc": {
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        },
+        "54": {
+          "passed": true,
+          "failures": []
+        },
+        "56": {
+          "passed": true,
+          "failures": []
+        },
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "57": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            50
+          ],
+          "targets": {
+            "51": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -17.93 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": 0.2964172363280966,
+              "bias_shift_pa": -17.93017578125
+            },
+            "55": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift -3.33 mV exceeds 2.0 mV",
+                "leak_pa shift -17.93 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -3.334754943847699,
+              "bias_shift_pa": -17.93017578125
+            },
+            "57": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift -2.66 mV exceeds 2.0 mV",
+                "leak_pa shift -17.93 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -2.660392761230497,
+              "bias_shift_pa": -17.93017578125
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            50,
+            52
+          ],
+          "targets": {
+            "51": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.6683464050292969,
+              "bias_shift_pa": -8.965087890625
+            },
+            "55": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift -2.96 mV exceeds 2.0 mV"
+              ],
+              "pre_vm_shift_mv": -2.9628257751464986,
+              "bias_shift_pa": -8.965087890625
+            },
+            "57": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift -2.29 mV exceeds 2.0 mV"
+              ],
+              "pre_vm_shift_mv": -2.288463592529297,
+              "bias_shift_pa": -8.965087890625
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "486893033": {
+      "sweep_qc": {
+        "47": {
+          "passed": true,
+          "failures": []
+        },
+        "49": {
+          "passed": true,
+          "failures": []
+        },
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "46": {
+          "passed": true,
+          "failures": []
+        },
+        "48": {
+          "passed": true,
+          "failures": []
+        },
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            47
+          ],
+          "targets": {
+            "46": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.8839263916016051,
+              "bias_shift_pa": 6.9708490371703995
+            },
+            "48": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.3015518188476989,
+              "bias_shift_pa": 0.6337127685546982
+            },
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.5862579345702983,
+              "bias_shift_pa": 0.6337127685546982
+            },
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.38047027587890625,
+              "bias_shift_pa": -0.19011306762689983
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            47,
+            49
+          ],
+          "targets": {
+            "46": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 1.0400009155274148,
+              "bias_shift_pa": 6.653992652893049
+            },
+            "48": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.45762634277350855,
+              "bias_shift_pa": 0.3168563842773473
+            },
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.4301834106444886,
+              "bias_shift_pa": 0.3168563842773473
+            },
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.22439575195309658,
+              "bias_shift_pa": -0.5069694519042507
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "476266853": {
+      "sweep_qc": {
+        "49": {
+          "passed": true,
+          "failures": []
+        },
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "53": {
+          "passed": true,
+          "failures": []
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        },
+        "54": {
+          "passed": true,
+          "failures": []
+        },
+        "56": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            49
+          ],
+          "targets": {
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.45408630371089487,
+              "bias_shift_pa": 0.0
+            },
+            "52": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -10.44 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.06742858886720171,
+              "bias_shift_pa": -10.44353628158573
+            },
+            "54": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -10.44 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": 0.2095489501952983,
+              "bias_shift_pa": -10.44353628158573
+            },
+            "56": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -13.97 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.6854858398438068,
+              "bias_shift_pa": -13.966656208038328
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            49,
+            51
+          ],
+          "targets": {
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.3396835327148011,
+              "bias_shift_pa": 3.3343818187713596
+            },
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.18183135986329546,
+              "bias_shift_pa": -7.109154462814371
+            },
+            "54": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.09514617919920454,
+              "bias_shift_pa": -7.109154462814371
+            },
+            "56": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -10.63 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.7998886108399006,
+              "bias_shift_pa": -10.632274389266968
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "395785266": {
+      "sweep_qc": {
+        "71": {
+          "passed": false,
+          "failures": [
+            "leak_pa: -105 < -100.0"
+          ]
+        },
+        "73": {
+          "passed": true,
+          "failures": []
+        },
+        "75": {
+          "passed": true,
+          "failures": []
+        },
+        "77": {
+          "passed": true,
+          "failures": []
+        },
+        "72": {
+          "passed": true,
+          "failures": []
+        },
+        "74": {
+          "passed": true,
+          "failures": []
+        },
+        "76": {
+          "passed": true,
+          "failures": []
+        },
+        "78": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            71
+          ],
+          "targets": {
+            "72": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.0157470703125,
+              "bias_shift_pa": 9.96595764160179
+            },
+            "74": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +14.98 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": 0.1875,
+              "bias_shift_pa": 14.979881286621293
+            },
+            "76": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +13.00 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.3831939697265909,
+              "bias_shift_pa": 12.9990692138674
+            },
+            "78": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +14.98 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.05483245849609375,
+              "bias_shift_pa": 14.979881286621293
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            71,
+            73
+          ],
+          "targets": {
+            "72": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.11291885375975141,
+              "bias_shift_pa": -0.03094863891591615
+            },
+            "74": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.058834075927748586,
+              "bias_shift_pa": 4.982975006103587
+            },
+            "76": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.5118598937988423,
+              "bias_shift_pa": 3.0021629333496946
+            },
+            "78": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.18349838256834516,
+              "bias_shift_pa": 4.982975006103587
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "500964358": {
+      "sweep_qc": {
+        "56": {
+          "passed": true,
+          "failures": []
+        },
+        "58": {
+          "passed": true,
+          "failures": []
+        },
+        "60": {
+          "passed": true,
+          "failures": []
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "57": {
+          "passed": true,
+          "failures": []
+        },
+        "59": {
+          "passed": true,
+          "failures": []
+        },
+        "61": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            56
+          ],
+          "targets": {
+            "55": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.30194854736330967,
+              "bias_shift_pa": -2.091255187988301
+            },
+            "57": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.013610839843693157,
+              "bias_shift_pa": -2.091255187988301
+            },
+            "59": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.6645965576172017,
+              "bias_shift_pa": -4.562737464904799
+            },
+            "61": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.8973007202149006,
+              "bias_shift_pa": -7.351078033447301
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            56,
+            58
+          ],
+          "targets": {
+            "55": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.4181060791015483,
+              "bias_shift_pa": 0.1901135444640989
+            },
+            "57": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.10254669189454546,
+              "bias_shift_pa": 0.1901135444640989
+            },
+            "59": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.7807540893554403,
+              "bias_shift_pa": -2.2813687324523997
+            },
+            "61": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 1.0134582519531392,
+              "bias_shift_pa": -5.0697093009949015
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "314900022": {
+      "sweep_qc": {
+        "45": {
+          "passed": true,
+          "failures": []
+        },
+        "47": {
+          "passed": true,
+          "failures": []
+        },
+        "44": {
+          "passed": true,
+          "failures": []
+        },
+        "46": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.56| > 1.0"
+          ]
+        },
+        "48": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            45
+          ],
+          "targets": {
+            "44": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -1.0294342041016051,
+              "bias_shift_pa": 0.0
+            },
+            "46": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.8182830810547017,
+              "bias_shift_pa": -4.99040341377258
+            },
+            "48": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -1.5146408081054972,
+              "bias_shift_pa": -9.980806589126601
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            45,
+            47
+          ],
+          "targets": {
+            "44": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.16387939453119316,
+              "bias_shift_pa": 5.9820863008498995
+            },
+            "46": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift +2.01 mV exceeds 2.0 mV"
+              ],
+              "pre_vm_shift_mv": 2.0115966796875,
+              "bias_shift_pa": 0.9916828870773191
+            },
+            "48": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.3213272094726989,
+              "bias_shift_pa": -3.998720288276701
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "476557750": {
+      "sweep_qc": {
+        "46": {
+          "passed": true,
+          "failures": []
+        },
+        "48": {
+          "passed": true,
+          "failures": []
+        },
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        },
+        "49": {
+          "passed": true,
+          "failures": []
+        },
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "53": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            46
+          ],
+          "targets": {
+            "49": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.5289993286133097,
+              "bias_shift_pa": 9.949303150177
+            },
+            "51": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.17096710205079546,
+              "bias_shift_pa": 6.90747785568237
+            },
+            "53": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +10.65 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.09578704833980112,
+              "bias_shift_pa": 10.646387577056881
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            46,
+            48
+          ],
+          "targets": {
+            "49": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.6774597167969034,
+              "bias_shift_pa": 7.034220740199087
+            },
+            "51": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.02250671386720171,
+              "bias_shift_pa": 3.9923954457044575
+            },
+            "53": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.05267333984379263,
+              "bias_shift_pa": 7.731305167078968
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "323838579": {
+      "sweep_qc": {
+        "57": {
+          "passed": true,
+          "failures": []
+        },
+        "59": {
+          "passed": true,
+          "failures": []
+        },
+        "61": {
+          "passed": true,
+          "failures": []
+        },
+        "58": {
+          "passed": true,
+          "failures": []
+        },
+        "60": {
+          "passed": true,
+          "failures": []
+        },
+        "62": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            57
+          ],
+          "targets": {
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.8406448364257955,
+              "bias_shift_pa": 4.990402221679695
+            },
+            "60": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +10.04 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.905128479003892,
+              "bias_shift_pa": 10.044784545898395
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +15.04 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.5606231689452983,
+              "bias_shift_pa": 15.035186767578097
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            57,
+            59
+          ],
+          "targets": {
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.7111320495605469,
+              "bias_shift_pa": -0.03199005126950283
+            },
+            "60": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.7756156921386435,
+              "bias_shift_pa": 5.022392272949197
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +10.01 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.4311103820800497,
+              "bias_shift_pa": 10.0127944946289
+            }
+          }
+        }
+      },
+      "group": "source",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "501023852": {
+      "sweep_qc": {
+        "66": {
+          "passed": true,
+          "failures": []
+        },
+        "68": {
+          "passed": true,
+          "failures": []
+        },
+        "67": {
+          "passed": true,
+          "failures": []
+        },
+        "69": {
+          "passed": true,
+          "failures": []
+        },
+        "73": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            66
+          ],
+          "targets": {
+            "67": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.8741531372070028,
+              "bias_shift_pa": 0.0
+            },
+            "69": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.1776885986327983,
+              "bias_shift_pa": 0.0
+            },
+            "73": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -34.10 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -1.6530227661133097,
+              "bias_shift_pa": -34.098772048950195
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            66,
+            68
+          ],
+          "targets": {
+            "67": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.9954643249511435,
+              "bias_shift_pa": 0.0
+            },
+            "69": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.2989997863769389,
+              "bias_shift_pa": 0.0
+            },
+            "73": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -34.10 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -1.7743339538574503,
+              "bias_shift_pa": -34.098772048950195
+            }
+          }
+        }
+      },
+      "group": "development",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "476218657": {
+      "sweep_qc": {
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "57": {
+          "passed": true,
+          "failures": []
+        },
+        "59": {
+          "passed": true,
+          "failures": []
+        },
+        "58": {
+          "passed": true,
+          "failures": []
+        },
+        "62": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            55
+          ],
+          "targets": {
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.33062744140630684,
+              "bias_shift_pa": 9.3740186691284
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +16.48 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.09086608886720171,
+              "bias_shift_pa": 16.48317217826846
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            55,
+            57
+          ],
+          "targets": {
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.26208877563480826,
+              "bias_shift_pa": 4.6870093345642
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +11.80 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.022327423095703125,
+              "bias_shift_pa": 11.79616284370426
+            }
+          }
+        }
+      },
+      "group": "development",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "513832252": {
+      "sweep_qc": {
+        "59": {
+          "passed": true,
+          "failures": []
+        },
+        "63": {
+          "passed": true,
+          "failures": []
+        },
+        "65": {
+          "passed": true,
+          "failures": []
+        },
+        "60": {
+          "passed": true,
+          "failures": []
+        },
+        "62": {
+          "passed": true,
+          "failures": []
+        },
+        "66": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            59
+          ],
+          "targets": {
+            "60": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.2069854736327983,
+              "bias_shift_pa": -9.84215366840358
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -21.97 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.9913024902344034,
+              "bias_shift_pa": -21.97462093830108
+            },
+            "66": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -26.18 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.6324691772460938,
+              "bias_shift_pa": -26.183845639228778
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            59,
+            63
+          ],
+          "targets": {
+            "60": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.019672393798842336,
+              "bias_shift_pa": -1.1761055588721891
+            },
+            "62": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -13.31 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.7646446228027628,
+              "bias_shift_pa": -13.30857282876969
+            },
+            "66": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift -17.52 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.4058113098144531,
+              "bias_shift_pa": -17.51779752969739
+            }
+          }
+        }
+      },
+      "group": "development",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "313861828": {
+      "sweep_qc": {
+        "38": {
+          "passed": false,
+          "failures": [
+            "leak_pa: missing"
+          ]
+        },
+        "40": {
+          "passed": false,
+          "failures": [
+            "leak_pa: missing"
+          ]
+        },
+        "42": {
+          "passed": true,
+          "failures": []
+        },
+        "39": {
+          "passed": true,
+          "failures": []
+        },
+        "41": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            38
+          ],
+          "targets": {
+            "39": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift +3.85 mV exceeds 2.0 mV",
+                "leak_pa: missing"
+              ],
+              "pre_vm_shift_mv": 3.846427917480497,
+              "bias_shift_pa": null
+            },
+            "41": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift +2.44 mV exceeds 2.0 mV",
+                "leak_pa: missing"
+              ],
+              "pre_vm_shift_mv": 2.440048217773395,
+              "bias_shift_pa": null
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            38,
+            40
+          ],
+          "targets": {
+            "39": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift +3.62 mV exceeds 2.0 mV",
+                "leak_pa: missing"
+              ],
+              "pre_vm_shift_mv": 3.619544982910199,
+              "bias_shift_pa": null
+            },
+            "41": {
+              "flagged": true,
+              "flags": [
+                "pre_vm_mv shift +2.21 mV exceeds 2.0 mV",
+                "leak_pa: missing"
+              ],
+              "pre_vm_shift_mv": 2.2131652832030966,
+              "bias_shift_pa": null
+            }
+          }
+        }
+      },
+      "group": "development",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "470098860": {
+      "sweep_qc": {
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        },
+        "54": {
+          "passed": true,
+          "failures": []
+        },
+        "56": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            51
+          ],
+          "targets": {
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.604591369628892,
+              "bias_shift_pa": -3.071018218994201
+            },
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -1.231246948242088,
+              "bias_shift_pa": 4.0946903228759
+            },
+            "54": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.6406555175780966,
+              "bias_shift_pa": 6.142033576965289
+            },
+            "56": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.7449798583983949,
+              "bias_shift_pa": 2.7511196136474005
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            51,
+            55
+          ],
+          "targets": {
+            "50": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.41400146484375,
+              "bias_shift_pa": -4.190659999847451
+            },
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -1.040657043456946,
+              "bias_shift_pa": 2.97504854202265
+            },
+            "54": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.45006561279295454,
+              "bias_shift_pa": 5.022391796112039
+            },
+            "56": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.5543899536132528,
+              "bias_shift_pa": 1.6314778327941504
+            }
+          }
+        }
+      },
+      "group": "pilot_test",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "476129135": {
+      "sweep_qc": {
+        "57": {
+          "passed": true,
+          "failures": []
+        },
+        "59": {
+          "passed": true,
+          "failures": []
+        },
+        "61": {
+          "passed": true,
+          "failures": []
+        },
+        "56": {
+          "passed": true,
+          "failures": []
+        },
+        "58": {
+          "passed": true,
+          "failures": []
+        },
+        "60": {
+          "passed": true,
+          "failures": []
+        },
+        "62": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            57
+          ],
+          "targets": {
+            "56": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.7442321777342897,
+              "bias_shift_pa": 3.648946762085002
+            },
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 1.1248168945311932,
+              "bias_shift_pa": 0.0
+            },
+            "60": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 1.1857299804686932,
+              "bias_shift_pa": 0.0
+            },
+            "62": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.5344085693360086,
+              "bias_shift_pa": -9.37401676177977
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            57,
+            59
+          ],
+          "targets": {
+            "56": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.019454956054644867,
+              "bias_shift_pa": 3.648946762085002
+            },
+            "58": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.4000396728515483,
+              "bias_shift_pa": 0.0
+            },
+            "60": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.4609527587890483,
+              "bias_shift_pa": 0.0
+            },
+            "62": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -1.2591857910156534,
+              "bias_shift_pa": -9.37401676177977
+            }
+          }
+        }
+      },
+      "group": "pilot_test",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "515202564": {
+      "sweep_qc": {
+        "50": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": true,
+          "failures": []
+        },
+        "54": {
+          "passed": true,
+          "failures": []
+        },
+        "56": {
+          "passed": true,
+          "failures": []
+        },
+        "51": {
+          "passed": true,
+          "failures": []
+        },
+        "53": {
+          "passed": true,
+          "failures": []
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "57": {
+          "passed": true,
+          "failures": []
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            50
+          ],
+          "targets": {
+            "51": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.1553955078125,
+              "bias_shift_pa": 2.768165588378901
+            },
+            "53": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.12863159179690342,
+              "bias_shift_pa": 2.768165588378901
+            },
+            "55": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.10446929931639204,
+              "bias_shift_pa": 5.2217674255371005
+            },
+            "57": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.7869262695311932,
+              "bias_shift_pa": 2.3277750015259002
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            50,
+            52
+          ],
+          "targets": {
+            "51": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.0496406555175497,
+              "bias_shift_pa": 1.3840827941894496
+            },
+            "53": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.022876739501953125,
+              "bias_shift_pa": 1.3840827941894496
+            },
+            "55": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.21022415161134234,
+              "bias_shift_pa": 3.837684631347649
+            },
+            "57": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.8926811218261435,
+              "bias_shift_pa": 0.9436922073364489
+            }
+          }
+        }
+      },
+      "group": "pilot_test",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    },
+    "320207387": {
+      "sweep_qc": {
+        "51": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.71| > 1.0"
+          ]
+        },
+        "53": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.79| > 1.0"
+          ]
+        },
+        "55": {
+          "passed": true,
+          "failures": []
+        },
+        "52": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.28| > 1.0"
+          ]
+        },
+        "54": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.78| > 1.0"
+          ]
+        },
+        "56": {
+          "passed": false,
+          "failures": [
+            "vm_delta_mv: |1.68| > 1.0"
+          ]
+        }
+      },
+      "state_flags": {
+        "1_calibration_sweeps": {
+          "calibration": [
+            51
+          ],
+          "targets": {
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.2699813842774006,
+              "bias_shift_pa": 7.997440338134702
+            },
+            "54": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +12.99 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": -0.008308410644502828,
+              "bias_shift_pa": 12.987842559814403
+            },
+            "56": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +23.03 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": 0.39019775390629263,
+              "bias_shift_pa": 23.032629013061495
+            }
+          }
+        },
+        "2_calibration_sweeps": {
+          "calibration": [
+            51,
+            53
+          ],
+          "targets": {
+            "52": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.23971557617190342,
+              "bias_shift_pa": 3.998720169067351
+            },
+            "54": {
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.03857421875,
+              "bias_shift_pa": 8.989122390747053
+            },
+            "56": {
+              "flagged": true,
+              "flags": [
+                "leak_pa shift +19.03 pA exceeds 10.0 pA"
+              ],
+              "pre_vm_shift_mv": 0.35993194580079546,
+              "bias_shift_pa": 19.03390884399414
+            }
+          }
+        }
+      },
+      "group": "pilot_test",
+      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+    }
+  },
+  "cohort_tally": {
+    "cells": 16,
+    "sweeps_checked": 103,
+    "sweeps_failed": 9,
+    "cells_with_failed_sweep": 4,
+    "target_flags_1_sweep": 20,
+    "target_flags_2_sweeps": 12,
+    "targets": 53
+  }
+}

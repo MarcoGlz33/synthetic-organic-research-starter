@@ -26,7 +26,15 @@
         "tzdata-2026.6-py2.py3-none-any.whl": 348210
       },
       "bytes_note": "numpy was downloaded again although already installed."
+    },
+    {
+      "date": "2026-12-15",
+      "purpose": "Allen IPFX default QC criteria for the draft QC rule (evidence/ipfx_qc_criteria_v1_1.json)",
+      "bytes": 577,
+      "files": {
+        "ipfx/defaults/qc_criteria.json": 577
+      }
     }
   ],
-  "measured_total_bytes": 33394496
+  "measured_total_bytes": 33395073
 }

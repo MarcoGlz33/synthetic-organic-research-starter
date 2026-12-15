@@ -1,0 +1,26 @@
+{
+  "source_url": "https://raw.githubusercontent.com/AllenInstitute/ipfx/master/ipfx/defaults/qc_criteria.json",
+  "retrieved": "2026-12-15",
+  "bytes": 577,
+  "sha256": "4031cbbcc0f00227f2a08a166ef2e0c94c1ed789066958971a4368aeccf23ccd",
+  "note": "Factual threshold values from the Allen Institute IPFX default QC criteria (mutable master branch). The upstream file itself is not redistributed; refetch it and check the hash.",
+  "name": "Ephys QC Criteria v1.1",
+  "sweep_level": {
+    "pre_noise_rms_mv_max": 0.07,
+    "post_noise_rms_mv_max": 0.07,
+    "slow_noise_rms_mv_max": 0.5,
+    "vm_delta_mv_max": 1.0,
+    "leak_pa_min": -100.0,
+    "leak_pa_max": 100.0
+  },
+  "cell_level": {
+    "access_resistance_mohm_min": 1.0,
+    "access_resistance_mohm_max": 20.0,
+    "input_vs_access_resistance_max": 0.15,
+    "seal_gohm_min": 1.0,
+    "blowout_mv_min": -10.0,
+    "blowout_mv_max": 10.0,
+    "electrode_0_pa_min": -200.0,
+    "electrode_0_pa_max": 200.0
+  }
+}
