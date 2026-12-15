@@ -34,7 +34,14 @@
       "files": {
         "ipfx/defaults/qc_criteria.json": 577
       }
+    },
+    {
+      "date": "2026-12-15",
+      "purpose": "E0 cohort raw NWB files: 15 cells eligible at the metadata stage (320207387 skipped as ineligible)",
+      "bytes": 918684762,
+      "files_manifest": "evidence/cohort_raw_downloads.json",
+      "bytes_note": "Every file matched its expected size exactly; no failed or partial transfers."
     }
   ],
-  "measured_total_bytes": 33395073
+  "measured_total_bytes": 952079835
 }

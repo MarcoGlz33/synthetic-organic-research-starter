@@ -1,5 +1,6 @@
 """Read-only adapter for the inspected Allen NWB-1.0.5 layout; SI units."""
 from dataclasses import dataclass
+from typing import Optional
 import h5py
 import numpy as np
 @dataclass
@@ -46,8 +47,43 @@ def read_sweep(path,sweep_number,expected_specimen=None):
             d=g['data'];return np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
         current,voltage=convert(a),convert(b)
         if not np.isfinite(current).all() or not np.isfinite(voltage).all():raise ValueError('Nonfinite trace; define missing-data policy')
+        if 'bias_current' not in b:raise ValueError(f'Sweep {sweep_number} has no bias_current; total current is undefined')
         bias=b['bias_current']
         if text(bias.attrs['unit'])!='Amps':raise ValueError('Unexpected bias-current unit')
         bias_a=float(bias[()])
         if not np.isfinite(bias_a):raise ValueError('Nonfinite bias current')
         return Sweep(current,voltage,rate,int(sweep_number),sid,lo,lo+n,text(a['aibs_stimulus_name'][()]),bias_a)
+
+@dataclass
+class SweepSettings:
+    """Acquisition settings of one sweep, read without touching any trace data."""
+    sweep_number: int
+    specimen_id: int
+    bias_current_a: Optional[float]
+    """None when the file has no bias_current for this sweep."""
+    initial_access_resistance_mohm: float
+    seal_gohm: float
+    bridge_balance_ohm: float
+    starting_time_s: float
+
+def read_sweep_settings(path,sweep_number,expected_specimen=None):
+    """Read bias, access, seal and timing for a sweep. Never reads 'data'.
+
+    Units: Allen NWB-1.0.5 stores initial_access_resistance in MOhm and seal in
+    GOhm as unitless custom fields (development file: 19.2 and 2.01)."""
+    with h5py.File(path,'r') as f:
+        version=text(f['nwb_version'][()])
+        if version!='NWB-1.0.5':
+            raise ValueError(f'Unaudited NWB version {version}; inspect before adapting')
+        sid=int(text(f['general/aibs_specimen_id'][()]))
+        if expected_specimen is not None and sid!=expected_specimen:raise ValueError('Specimen mismatch')
+        b=f[f'acquisition/timeseries/Sweep_{sweep_number}']
+        bias_a=None
+        if 'bias_current' in b:
+            bias=b['bias_current']
+            if text(bias.attrs['unit'])!='Amps':raise ValueError('Unexpected bias-current unit')
+            bias_a=float(bias[()])
+        bridge=b['bridge_balance']
+        if text(bridge.attrs['unit'])!='Ohms':raise ValueError('Unexpected bridge-balance unit')
+        return SweepSettings(int(sweep_number),sid,bias_a,float(b['initial_access_resistance'][()]),
+                             float(b['seal'][()]),float(bridge[()]),float(b['starting_time'][()]))

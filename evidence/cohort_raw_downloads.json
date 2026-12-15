@@ -1,0 +1,171 @@
+{
+  "note": "First-acquisition SHA256 values; Allen publishes sizes, not hashes.",
+  "files": {
+    "469800845": {
+      "specimen_id": 469800845,
+      "file_id": 491201229,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201229",
+      "bytes": 52063256,
+      "bytes_transferred": 52063256,
+      "sha256": "2fbbb9f235ce486e3194ccbb943e375145aab24a4df856c79b99963cd1c441cd",
+      "path": "data/cohort/469800845.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 5.1
+    },
+    "486893033": {
+      "specimen_id": 486893033,
+      "file_id": 496453720,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/496453720",
+      "bytes": 87029002,
+      "bytes_transferred": 87029002,
+      "sha256": "4e0a76c5cc62d3eccd4836b078f1a7b6090825f7d9e1661405b83fc18072fea5",
+      "path": "data/cohort/486893033.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 8.1
+    },
+    "476266853": {
+      "specimen_id": 476266853,
+      "file_id": 491202097,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491202097",
+      "bytes": 103143311,
+      "bytes_transferred": 103143311,
+      "sha256": "d8dd149fb26681be2b352b8253cb6742c1ecf2270825ab5cbf7cc80f2b40fbb7",
+      "path": "data/cohort/476266853.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 7.9
+    },
+    "395785266": {
+      "specimen_id": 395785266,
+      "file_id": 496895057,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/496895057",
+      "bytes": 97327649,
+      "bytes_transferred": 97327649,
+      "sha256": "51feddb9b06872a3d3384c277f766c80a0a74d41db7aa536368ca3aa338379cd",
+      "path": "data/cohort/395785266.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 8.1
+    },
+    "500964358": {
+      "specimen_id": 500964358,
+      "file_id": 515458654,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/515458654",
+      "bytes": 17714911,
+      "bytes_transferred": 17714911,
+      "sha256": "c31e2378df928fd833efe09f21600ee72c81b778a7a53514990ca13b18871a1f",
+      "path": "data/cohort/500964358.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 1.9
+    },
+    "314900022": {
+      "specimen_id": 314900022,
+      "file_id": 491200781,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491200781",
+      "bytes": 35978748,
+      "bytes_transferred": 35978748,
+      "sha256": "61e029dae7d4624936e46ffafac33771c337c1b5e46e83443fce46072df6ef2c",
+      "path": "data/cohort/314900022.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 3.2
+    },
+    "476557750": {
+      "specimen_id": 476557750,
+      "file_id": 491201663,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201663",
+      "bytes": 92273034,
+      "bytes_transferred": 92273034,
+      "sha256": "19ca093f94ace39ed70a7bbd1e77547504d28ecd335f1c6e80ed9166313db276",
+      "path": "data/cohort/476557750.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 7.3
+    },
+    "323838579": {
+      "specimen_id": 323838579,
+      "file_id": 496894973,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/496894973",
+      "bytes": 86763113,
+      "bytes_transferred": 86763113,
+      "sha256": "0642926eb64391ba646d4dd1fdfb65eaa6685fbfffbcecf0c536c0d5c1366cb6",
+      "path": "data/cohort/323838579.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 8.1
+    },
+    "501023852": {
+      "specimen_id": 501023852,
+      "file_id": 515405869,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/515405869",
+      "bytes": 16309995,
+      "bytes_transferred": 16309995,
+      "sha256": "395da782b5160ad55efca9027a5d25c920e9235dbb9ede1a8a59ebf74be65193",
+      "path": "data/cohort/501023852.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 2.9
+    },
+    "476218657": {
+      "specimen_id": 476218657,
+      "file_id": 491201429,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201429",
+      "bytes": 90409319,
+      "bytes_transferred": 90409319,
+      "sha256": "d399a1ee2a20510be8e432994446e9c0320cb73ec78538b815c6bb7b7ab11bd8",
+      "path": "data/cohort/476218657.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 6.6
+    },
+    "513832252": {
+      "specimen_id": 513832252,
+      "file_id": 566094186,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/566094186",
+      "bytes": 33305467,
+      "bytes_transferred": 33305467,
+      "sha256": "70bf22d7b0eac230546c18c9cac8a46d89aab3fce8193b6285b54b1424134f99",
+      "path": "data/cohort/513832252.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 2.8
+    },
+    "313861828": {
+      "specimen_id": 313861828,
+      "file_id": 496894906,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/496894906",
+      "bytes": 28714583,
+      "bytes_transferred": 28714583,
+      "sha256": "1747afb3a6e2d4922bea8a35aba53bdb751ddc60e80adfb6ee5587e52a306e01",
+      "path": "data/cohort/313861828.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 3.7
+    },
+    "470098860": {
+      "specimen_id": 470098860,
+      "file_id": 491201459,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201459",
+      "bytes": 93020057,
+      "bytes_transferred": 93020057,
+      "sha256": "80839d2d3560e5880ad934775f234837ae5a7498d67b1f7b2feb0790f381d662",
+      "path": "data/cohort/470098860.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 7.3
+    },
+    "476129135": {
+      "specimen_id": 476129135,
+      "file_id": 491201438,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201438",
+      "bytes": 64814103,
+      "bytes_transferred": 64814103,
+      "sha256": "93b310ec14335cd64160b061a6ddedbbbda0a37ef0118f6f6c4eebdd7dc17b52",
+      "path": "data/cohort/476129135.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 4.9
+    },
+    "515202564": {
+      "specimen_id": 515202564,
+      "file_id": 567445731,
+      "url": "https://api.brain-map.org/api/v2/well_known_file_download/567445731",
+      "bytes": 19818214,
+      "bytes_transferred": 19818214,
+      "sha256": "4675a8008f993a5125b94e6232f02996d99ba6a913712080d7a2c4e0ecede8cb",
+      "path": "data/cohort/515202564.nwb",
+      "downloaded": "2026-12-15",
+      "elapsed_seconds": 2.4
+    }
+  },
+  "total_bytes_downloaded": 918684762
+}

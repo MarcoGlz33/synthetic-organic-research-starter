@@ -145,5 +145,22 @@ class AdapterBiasCurrent(unittest.TestCase):
         self.assertAlmostEqual(s.total_current_a[0], s.bias_current_a)
 
 
+
+
+class AdapterSettings(unittest.TestCase):
+    def test_settings_match_development_file(self):
+        f = ROOT / "data/dev_469803127.nwb"
+        if not f.exists():
+            self.skipTest("Raw recording excluded from distributable; run fetch_sample.py first")
+        from src.nwb1 import read_sweep_settings
+        s = read_sweep_settings(f, 55, 469803127)
+        self.assertAlmostEqual(s.bias_current_a * 1e12, 0.8047, places=3)
+        self.assertAlmostEqual(s.initial_access_resistance_mohm, 19.2175, places=3)
+        self.assertAlmostEqual(s.seal_gohm, 2.0112, places=3)
+        self.assertAlmostEqual(s.starting_time_s, 1024.0)
+        with self.assertRaisesRegex(ValueError, "Specimen mismatch"):
+            read_sweep_settings(f, 55, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

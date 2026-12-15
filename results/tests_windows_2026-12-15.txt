@@ -32,6 +32,7 @@ test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
 test_bias_current_read_from_recording (test_qc.AdapterBiasCurrent.test_bias_current_read_from_recording) ... ok
+test_settings_match_development_file (test_qc.AdapterSettings.test_settings_match_development_file) ... ok
 test_metadata_value_wins_over_fallback (test_qc.BiasFallback.test_metadata_value_wins_over_fallback) ... ok
 test_missing_leak_uses_nwb_bias (test_qc.BiasFallback.test_missing_leak_uses_nwb_bias) ... ok
 test_development_cell_first_two_noise1_sweeps_flag (test_qc.CalibrationConsistency.test_development_cell_first_two_noise1_sweeps_flag) ... ok
@@ -72,6 +73,6 @@ test_rejects_bad_input (test_spikes.SmoothedDerivative.test_rejects_bad_input) .
 test_smoothing_reduces_noise (test_spikes.SmoothedDerivative.test_smoothing_reduces_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 72 tests in 0.666s
+Ran 73 tests in 0.669s
 
 OK
