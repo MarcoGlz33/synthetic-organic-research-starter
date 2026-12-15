@@ -1,48 +1,62 @@
 {
-  "rule_version": "DRAFT v0.1",
-  "status": "dry run; nothing excluded or locked",
+  "rule_version": "1.0",
   "state_flag_thresholds": {
     "pre_vm_shift_mv": 2.0,
-    "bias_shift_pa": 10.0,
     "calibration_consistency_alpha": 0.01
   },
   "development_cell_469803127": {
-    "sweep_qc": {
+    "sweeps": {
       "55": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "57": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "59": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "61": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "56": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "58": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       },
       "60": {
-        "passed": true,
+        "status": "pass",
         "failures": []
       }
     },
-    "state_flags": {
-      "1_calibration_sweeps": {
-        "calibration": [
+    "budgets": {
+      "0": {
+        "status": "eligible",
+        "calibration_sweeps": [],
+        "prediction_sweeps": [
+          56,
+          58,
+          60
+        ],
+        "part_b": {}
+      },
+      "1": {
+        "status": "eligible",
+        "calibration_sweeps": [
           55
         ],
-        "targets": {
+        "prediction_sweeps": [
+          56,
+          58,
+          60
+        ],
+        "part_b": {
           "56": {
             "flagged": false,
             "flags": [],
@@ -63,12 +77,18 @@
           }
         }
       },
-      "2_calibration_sweeps": {
-        "calibration": [
+      "2": {
+        "status": "eligible",
+        "calibration_sweeps": [
           55,
           57
         ],
-        "targets": {
+        "prediction_sweeps": [
+          56,
+          58,
+          60
+        ],
+        "part_b": {
           "56": {
             "flagged": false,
             "flags": [],
@@ -90,68 +110,97 @@
         }
       }
     },
-    "calibration_consistency_2_sweeps": {
+    "part_c_2_sweeps": {
       "sweeps": [
         55,
         57
       ],
-      "flagged": false,
-      "p_value": 0.01045481832189218,
-      "count_a": 38,
-      "count_b": 18
+      "flagged": true,
+      "flags": [
+        "epoch 1: 12 vs 1 spikes (p=0.0034 < 0.005)"
+      ],
+      "tests": [
+        {
+          "epoch": 1,
+          "count_a": 12,
+          "count_b": 1,
+          "p_value": 0.00341796875
+        },
+        {
+          "epoch": 2,
+          "count_a": 26,
+          "count_b": 17,
+          "p_value": 0.2220528201560228
+        }
+      ],
+      "tests_performed": 2,
+      "bonferroni_threshold": 0.005
     }
   },
   "cohort": {
     "469800845": {
-      "sweep_qc": {
+      "sweeps": {
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "54": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             50
           ],
-          "targets": {
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b": {
             "51": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -17.93 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": 0.2964172363280966,
               "bias_shift_pa": -17.93017578125
             },
             "55": {
               "flagged": true,
               "flags": [
-                "pre_vm_mv shift -3.33 mV exceeds 2.0 mV",
-                "leak_pa shift -17.93 pA exceeds 10.0 pA"
+                "pre_vm_mv shift -3.33 mV exceeds 2.0 mV"
               ],
               "pre_vm_shift_mv": -3.334754943847699,
               "bias_shift_pa": -17.93017578125
@@ -159,20 +208,25 @@
             "57": {
               "flagged": true,
               "flags": [
-                "pre_vm_mv shift -2.66 mV exceeds 2.0 mV",
-                "leak_pa shift -17.93 pA exceeds 10.0 pA"
+                "pre_vm_mv shift -2.66 mV exceeds 2.0 mV"
               ],
               "pre_vm_shift_mv": -2.660392761230497,
               "bias_shift_pa": -17.93017578125
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             50,
             52
           ],
-          "targets": {
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b": {
             "51": {
               "flagged": false,
               "flags": [],
@@ -198,46 +252,63 @@
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "486893033": {
-      "sweep_qc": {
+      "sweeps": {
         "47": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "49": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "46": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "48": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             47
           ],
-          "targets": {
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b": {
             "46": {
               "flagged": false,
               "flags": [],
@@ -264,12 +335,19 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             47,
             49
           ],
-          "targets": {
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b": {
             "46": {
               "flagged": false,
               "flags": [],
@@ -297,50 +375,67 @@
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "476266853": {
-      "sweep_qc": {
+      "sweeps": {
         "49": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "53": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "54": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             49
           ],
-          "targets": {
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {
             "50": {
               "flagged": false,
               "flags": [],
@@ -348,37 +443,38 @@
               "bias_shift_pa": 0.0
             },
             "52": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -10.44 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.06742858886720171,
               "bias_shift_pa": -10.44353628158573
             },
             "54": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -10.44 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": 0.2095489501952983,
               "bias_shift_pa": -10.44353628158573
             },
             "56": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -13.97 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.6854858398438068,
               "bias_shift_pa": -13.966656208038328
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             49,
             51
           ],
-          "targets": {
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {
             "50": {
               "flagged": false,
               "flags": [],
@@ -398,167 +494,200 @@
               "bias_shift_pa": -7.109154462814371
             },
             "56": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -10.63 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.7998886108399006,
               "bias_shift_pa": -10.632274389266968
             }
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "395785266": {
-      "sweep_qc": {
+      "sweeps": {
         "71": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "leak_pa: -105 < -100.0"
           ]
         },
         "73": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "75": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "77": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "72": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "74": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "76": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "78": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
-            71
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
           ],
-          "targets": {
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            73
+          ],
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
+          ],
+          "part_b": {
             "72": {
               "flagged": false,
               "flags": [],
-              "pre_vm_shift_mv": 0.0157470703125,
-              "bias_shift_pa": 9.96595764160179
+              "pre_vm_shift_mv": -0.24158477783200283,
+              "bias_shift_pa": -10.027854919433608
             },
             "74": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +14.98 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": 0.1875,
-              "bias_shift_pa": 14.979881286621293
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.06983184814450283,
+              "bias_shift_pa": -5.013931274414105
             },
             "76": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +13.00 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": -0.3831939697265909,
-              "bias_shift_pa": 12.9990692138674
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.6405258178710938,
+              "bias_shift_pa": -6.994743347167997
             },
             "78": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +14.98 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": -0.05483245849609375,
-              "bias_shift_pa": 14.979881286621293
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": -0.3121643066405966,
+              "bias_shift_pa": -5.013931274414105
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
-            71,
-            73
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            73,
+            75
           ],
-          "targets": {
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
+          ],
+          "part_b": {
             "72": {
               "flagged": false,
               "flags": [],
-              "pre_vm_shift_mv": -0.11291885375975141,
-              "bias_shift_pa": -0.03094863891591615
+              "pre_vm_shift_mv": -0.08615875244140625,
+              "bias_shift_pa": -10.027854919433608
             },
             "74": {
               "flagged": false,
               "flags": [],
-              "pre_vm_shift_mv": 0.058834075927748586,
-              "bias_shift_pa": 4.982975006103587
+              "pre_vm_shift_mv": 0.08559417724609375,
+              "bias_shift_pa": -5.013931274414105
             },
             "76": {
               "flagged": false,
               "flags": [],
-              "pre_vm_shift_mv": -0.5118598937988423,
-              "bias_shift_pa": 3.0021629333496946
+              "pre_vm_shift_mv": -0.48509979248049717,
+              "bias_shift_pa": -6.994743347167997
             },
             "78": {
               "flagged": false,
               "flags": [],
-              "pre_vm_shift_mv": -0.18349838256834516,
-              "bias_shift_pa": 4.982975006103587
+              "pre_vm_shift_mv": -0.15673828125,
+              "bias_shift_pa": -5.013931274414105
             }
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "500964358": {
-      "sweep_qc": {
+      "sweeps": {
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "58": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "60": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "59": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "61": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             56
           ],
-          "targets": {
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b": {
             "55": {
               "flagged": false,
               "flags": [],
@@ -585,12 +714,19 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             56,
             58
           ],
-          "targets": {
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b": {
             "55": {
               "flagged": false,
               "flags": [],
@@ -618,51 +754,58 @@
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "314900022": {
-      "sweep_qc": {
+      "sweeps": {
         "45": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "47": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "44": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "46": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.56| > 1.0"
           ]
         },
         "48": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             45
           ],
-          "targets": {
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b": {
             "44": {
               "flagged": false,
               "flags": [],
               "pre_vm_shift_mv": -1.0294342041016051,
               "bias_shift_pa": 0.0
-            },
-            "46": {
-              "flagged": false,
-              "flags": [],
-              "pre_vm_shift_mv": 0.8182830810547017,
-              "bias_shift_pa": -4.99040341377258
             },
             "48": {
               "flagged": false,
@@ -672,25 +815,22 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             45,
             47
           ],
-          "targets": {
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b": {
             "44": {
               "flagged": false,
               "flags": [],
               "pre_vm_shift_mv": 0.16387939453119316,
               "bias_shift_pa": 5.9820863008498995
-            },
-            "46": {
-              "flagged": true,
-              "flags": [
-                "pre_vm_mv shift +2.01 mV exceeds 2.0 mV"
-              ],
-              "pre_vm_shift_mv": 2.0115966796875,
-              "bias_shift_pa": 0.9916828870773191
             },
             "48": {
               "flagged": false,
@@ -701,46 +841,61 @@
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "476557750": {
-      "sweep_qc": {
+      "sweeps": {
         "46": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "48": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "49": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "53": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             46
           ],
-          "targets": {
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b": {
             "49": {
               "flagged": false,
               "flags": [],
@@ -754,21 +909,25 @@
               "bias_shift_pa": 6.90747785568237
             },
             "53": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +10.65 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.09578704833980112,
               "bias_shift_pa": 10.646387577056881
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             46,
             48
           ],
-          "targets": {
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b": {
             "49": {
               "flagged": false,
               "flags": [],
@@ -790,42 +949,57 @@
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "323838579": {
-      "sweep_qc": {
+      "sweeps": {
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "59": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "61": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "58": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "60": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "62": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             57
           ],
-          "targets": {
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b": {
             "58": {
               "flagged": false,
               "flags": [],
@@ -833,29 +1007,31 @@
               "bias_shift_pa": 4.990402221679695
             },
             "60": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +10.04 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.905128479003892,
               "bias_shift_pa": 10.044784545898395
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +15.04 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.5606231689452983,
               "bias_shift_pa": 15.035186767578097
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             57,
             59
           ],
-          "targets": {
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b": {
             "58": {
               "flagged": false,
               "flags": [],
@@ -869,48 +1045,61 @@
               "bias_shift_pa": 5.022392272949197
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +10.01 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.4311103820800497,
               "bias_shift_pa": 10.0127944946289
             }
           }
         }
       },
-      "group": "source",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "source"
     },
     "501023852": {
-      "sweep_qc": {
+      "sweeps": {
         "66": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "68": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "67": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "69": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "73": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             66
           ],
-          "targets": {
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b": {
             "67": {
               "flagged": false,
               "flags": [],
@@ -924,21 +1113,25 @@
               "bias_shift_pa": 0.0
             },
             "73": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -34.10 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -1.6530227661133097,
               "bias_shift_pa": -34.098772048950195
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             66,
             68
           ],
-          "targets": {
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b": {
             "67": {
               "flagged": false,
               "flags": [],
@@ -952,48 +1145,59 @@
               "bias_shift_pa": 0.0
             },
             "73": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -34.10 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -1.7743339538574503,
               "bias_shift_pa": -34.098772048950195
             }
           }
         }
       },
-      "group": "development",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "development"
     },
     "476218657": {
-      "sweep_qc": {
+      "sweeps": {
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "59": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "58": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "62": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             55
           ],
-          "targets": {
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b": {
             "58": {
               "flagged": false,
               "flags": [],
@@ -1001,21 +1205,24 @@
               "bias_shift_pa": 9.3740186691284
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +16.48 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.09086608886720171,
               "bias_shift_pa": 16.48317217826846
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             55,
             57
           ],
-          "targets": {
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b": {
             "58": {
               "flagged": false,
               "flags": [],
@@ -1023,52 +1230,65 @@
               "bias_shift_pa": 4.6870093345642
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +11.80 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.022327423095703125,
               "bias_shift_pa": 11.79616284370426
             }
           }
         }
       },
-      "group": "development",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "development"
     },
     "513832252": {
-      "sweep_qc": {
+      "sweeps": {
         "59": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "63": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "65": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "60": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "62": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "66": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             59
           ],
-          "targets": {
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b": {
             "60": {
               "flagged": false,
               "flags": [],
@@ -1076,29 +1296,31 @@
               "bias_shift_pa": -9.84215366840358
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -21.97 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.9913024902344034,
               "bias_shift_pa": -21.97462093830108
             },
             "66": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -26.18 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.6324691772460938,
               "bias_shift_pa": -26.183845639228778
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             59,
             63
           ],
-          "targets": {
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b": {
             "60": {
               "flagged": false,
               "flags": [],
@@ -1106,143 +1328,148 @@
               "bias_shift_pa": -1.1761055588721891
             },
             "62": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -13.31 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.7646446228027628,
               "bias_shift_pa": -13.30857282876969
             },
             "66": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift -17.52 pA exceeds 10.0 pA"
-              ],
+              "flagged": false,
+              "flags": [],
               "pre_vm_shift_mv": -0.4058113098144531,
               "bias_shift_pa": -17.51779752969739
             }
           }
         }
       },
-      "group": "development",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "development"
     },
     "313861828": {
-      "sweep_qc": {
+      "sweeps": {
         "38": {
-          "passed": false,
+          "status": "pending_nwb_bias",
           "failures": [
             "leak_pa: missing"
           ]
         },
         "40": {
-          "passed": false,
+          "status": "pending_nwb_bias",
           "failures": [
             "leak_pa: missing"
           ]
         },
         "42": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "39": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "41": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
-            38
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            39,
+            41
           ],
-          "targets": {
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            42
+          ],
+          "prediction_sweeps": [
+            39,
+            41
+          ],
+          "part_b": {
             "39": {
-              "flagged": true,
-              "flags": [
-                "pre_vm_mv shift +3.85 mV exceeds 2.0 mV",
-                "leak_pa: missing"
-              ],
-              "pre_vm_shift_mv": 3.846427917480497,
-              "bias_shift_pa": null
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 1.7734222412110086,
+              "bias_shift_pa": 5.0139274597168
             },
             "41": {
-              "flagged": true,
-              "flags": [
-                "pre_vm_mv shift +2.44 mV exceeds 2.0 mV",
-                "leak_pa: missing"
-              ],
-              "pre_vm_shift_mv": 2.440048217773395,
-              "bias_shift_pa": null
+              "flagged": false,
+              "flags": [],
+              "pre_vm_shift_mv": 0.36704254150390625,
+              "bias_shift_pa": 0.0
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
-            38,
-            40
+        "2": {
+          "status": "pending_nwb_bias",
+          "calibration_sweeps": [
+            42
           ],
-          "targets": {
-            "39": {
-              "flagged": true,
-              "flags": [
-                "pre_vm_mv shift +3.62 mV exceeds 2.0 mV",
-                "leak_pa: missing"
-              ],
-              "pre_vm_shift_mv": 3.619544982910199,
-              "bias_shift_pa": null
-            },
-            "41": {
-              "flagged": true,
-              "flags": [
-                "pre_vm_mv shift +2.21 mV exceeds 2.0 mV",
-                "leak_pa: missing"
-              ],
-              "pre_vm_shift_mv": 2.2131652832030966,
-              "bias_shift_pa": null
-            }
-          }
+          "prediction_sweeps": [
+            39,
+            41
+          ],
+          "part_b": {}
         }
       },
-      "group": "development",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "development"
     },
     "470098860": {
-      "sweep_qc": {
+      "sweeps": {
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "54": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             51
           ],
-          "targets": {
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {
             "50": {
               "flagged": false,
               "flags": [],
@@ -1269,12 +1496,19 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             51,
             55
           ],
-          "targets": {
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b": {
             "50": {
               "flagged": false,
               "flags": [],
@@ -1302,46 +1536,63 @@
           }
         }
       },
-      "group": "pilot_test",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "pilot_test"
     },
     "476129135": {
-      "sweep_qc": {
+      "sweeps": {
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "59": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "61": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "58": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "60": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "62": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             57
           ],
-          "targets": {
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b": {
             "56": {
               "flagged": false,
               "flags": [],
@@ -1368,12 +1619,19 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             57,
             59
           ],
-          "targets": {
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b": {
             "56": {
               "flagged": false,
               "flags": [],
@@ -1401,50 +1659,67 @@
           }
         }
       },
-      "group": "pilot_test",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "pilot_test"
     },
     "515202564": {
-      "sweep_qc": {
+      "sweeps": {
         "50": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "54": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "56": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "51": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "53": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "57": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b": {}
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
             50
           ],
-          "targets": {
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b": {
             "51": {
               "flagged": false,
               "flags": [],
@@ -1471,12 +1746,19 @@
             }
           }
         },
-        "2_calibration_sweeps": {
-          "calibration": [
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
             50,
             52
           ],
-          "targets": {
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b": {
             "51": {
               "flagged": false,
               "flags": [],
@@ -1504,116 +1786,70 @@
           }
         }
       },
-      "group": "pilot_test",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "pilot_test"
     },
     "320207387": {
-      "sweep_qc": {
+      "sweeps": {
         "51": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.71| > 1.0"
           ]
         },
         "53": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.79| > 1.0"
           ]
         },
         "55": {
-          "passed": true,
+          "status": "pass",
           "failures": []
         },
         "52": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.28| > 1.0"
           ]
         },
         "54": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.78| > 1.0"
           ]
         },
         "56": {
-          "passed": false,
+          "status": "fail",
           "failures": [
             "vm_delta_mv: |1.68| > 1.0"
           ]
         }
       },
-      "state_flags": {
-        "1_calibration_sweeps": {
-          "calibration": [
-            51
-          ],
-          "targets": {
-            "52": {
-              "flagged": false,
-              "flags": [],
-              "pre_vm_shift_mv": 0.2699813842774006,
-              "bias_shift_pa": 7.997440338134702
-            },
-            "54": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +12.99 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": -0.008308410644502828,
-              "bias_shift_pa": 12.987842559814403
-            },
-            "56": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +23.03 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": 0.39019775390629263,
-              "bias_shift_pa": 23.032629013061495
-            }
-          }
+      "budgets": {
+        "0": {
+          "status": "ineligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [],
+          "part_b": {}
         },
-        "2_calibration_sweeps": {
-          "calibration": [
-            51,
-            53
+        "1": {
+          "status": "ineligible",
+          "calibration_sweeps": [
+            55
           ],
-          "targets": {
-            "52": {
-              "flagged": false,
-              "flags": [],
-              "pre_vm_shift_mv": 0.23971557617190342,
-              "bias_shift_pa": 3.998720169067351
-            },
-            "54": {
-              "flagged": false,
-              "flags": [],
-              "pre_vm_shift_mv": -0.03857421875,
-              "bias_shift_pa": 8.989122390747053
-            },
-            "56": {
-              "flagged": true,
-              "flags": [
-                "leak_pa shift +19.03 pA exceeds 10.0 pA"
-              ],
-              "pre_vm_shift_mv": 0.35993194580079546,
-              "bias_shift_pa": 19.03390884399414
-            }
-          }
+          "prediction_sweeps": [],
+          "part_b": {}
+        },
+        "2": {
+          "status": "ineligible",
+          "calibration_sweeps": [
+            55
+          ],
+          "prediction_sweeps": [],
+          "part_b": {}
         }
       },
-      "group": "pilot_test",
-      "calibration_consistency_2_sweeps": "pending: needs cohort responses after the rule is frozen"
+      "group": "pilot_test"
     }
-  },
-  "cohort_tally": {
-    "cells": 16,
-    "sweeps_checked": 103,
-    "sweeps_failed": 9,
-    "cells_with_failed_sweep": 4,
-    "target_flags_1_sweep": 20,
-    "target_flags_2_sweeps": 12,
-    "targets": 53
   }
 }

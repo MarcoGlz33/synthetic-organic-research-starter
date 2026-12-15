@@ -63,6 +63,22 @@ class SweepQC(unittest.TestCase):
         self.assertEqual(len(r.failures), 2)
 
 
+class BiasFallback(unittest.TestCase):
+    def test_missing_leak_uses_nwb_bias(self):
+        meta = dict(GOOD)
+        meta["leak_pa"] = None
+        self.assertFalse(sweep_qc(meta).passed)
+        r = sweep_qc(meta, nwb_bias_current_pa=-3.0)
+        self.assertTrue(r.passed)
+        self.assertEqual(r.values["leak_pa_source"], "nwb_bias_current")
+        self.assertFalse(sweep_qc(meta, nwb_bias_current_pa=-120.0).passed)
+
+    def test_metadata_value_wins_over_fallback(self):
+        r = sweep_qc(GOOD, nwb_bias_current_pa=500.0)
+        self.assertTrue(r.passed)
+        self.assertEqual(r.values["leak_pa_source"], "metadata")
+
+
 class StateFlags(unittest.TestCase):
     def test_stable_state_raises_no_flag(self):
         r = state_flags([GOOD, dict(GOOD, pre_vm_mv=-76.5)], dict(GOOD, pre_vm_mv=-77.0, leak_pa=-6.0))
@@ -70,10 +86,20 @@ class StateFlags(unittest.TestCase):
         self.assertAlmostEqual(r.values["pre_vm_mv_shift"], -0.75)
         self.assertAlmostEqual(r.values["leak_pa_shift"], -7.0)
 
-    def test_large_shifts_flag(self):
-        r = state_flags([GOOD], dict(GOOD, pre_vm_mv=-73.0, leak_pa=15.0))
+    def test_vm_shift_flags(self):
+        r = state_flags([GOOD], dict(GOOD, pre_vm_mv=-73.0))
         self.assertFalse(r.passed)
-        self.assertEqual(len(r.failures), 2)
+        self.assertEqual(len(r.failures), 1)
+
+    def test_bias_shift_is_reported_but_never_flags(self):
+        r = state_flags([GOOD], dict(GOOD, leak_pa=60.0))
+        self.assertTrue(r.passed)
+        self.assertAlmostEqual(r.values["leak_pa_shift"], 59.0)
+
+    def test_missing_vm_flags(self):
+        meta = dict(GOOD)
+        meta["pre_vm_mv"] = None
+        self.assertFalse(state_flags([GOOD], meta).passed)
 
     def test_no_calibration_means_no_comparison(self):
         self.assertTrue(state_flags([], GOOD).passed)
@@ -81,27 +107,29 @@ class StateFlags(unittest.TestCase):
 
 class CalibrationConsistency(unittest.TestCase):
     def test_similar_counts_pass(self):
-        self.assertTrue(calibration_consistency(16, 18).passed)
+        self.assertTrue(calibration_consistency([0, 3, 16], [0, 2, 18]).passed)
 
-    def test_development_cell_first_two_noise1_sweeps(self):
-        # Sweeps 55 and 57 of specimen 469803127: 38 vs 18 spikes. Exact
-        # two-sided p = 0.0105, just above alpha = 0.01, so it does not flag.
-        # Recorded as a known weakness of Part C at low counts (qc_rule.md).
-        r = calibration_consistency(38, 18)
-        self.assertTrue(r.passed)
-        self.assertAlmostEqual(r.values["p_value"], 0.01045, places=4)
-
-    def test_clear_difference_flags(self):
-        r = calibration_consistency(40, 10)
+    def test_development_cell_first_two_noise1_sweeps_flag(self):
+        # Sweeps 55 and 57 of specimen 469803127, per epoch: [0, 12, 26] vs
+        # [0, 1, 17]. The silent 30 pA epoch is not a test, so m = 2 and the
+        # threshold is 0.005; the 60 pA epoch (12 vs 1, p = 0.0034) flags.
+        r = calibration_consistency([0, 12, 26], [0, 1, 17])
         self.assertFalse(r.passed)
-        self.assertLess(r.values["p_value"], 0.01)
+        self.assertEqual(r.values["tests_performed"], 2)
+        self.assertAlmostEqual(r.values["bonferroni_threshold"], 0.005)
+        self.assertEqual(len(r.failures), 1)
+        self.assertTrue(r.failures[0].startswith("epoch 1"))
 
-    def test_zero_spikes_pass(self):
-        self.assertTrue(calibration_consistency(0, 0).passed)
+    def test_silent_epochs_are_not_tests(self):
+        r = calibration_consistency([0, 0, 0], [0, 0, 0])
+        self.assertTrue(r.passed)
+        self.assertEqual(r.values["tests_performed"], 0)
 
-    def test_rejects_negative_counts(self):
+    def test_rejects_bad_input(self):
         with self.assertRaises(ValueError):
-            calibration_consistency(-1, 3)
+            calibration_consistency([1, 2], [1])
+        with self.assertRaises(ValueError):
+            calibration_consistency([-1], [3])
 
 
 class AdapterBiasCurrent(unittest.TestCase):

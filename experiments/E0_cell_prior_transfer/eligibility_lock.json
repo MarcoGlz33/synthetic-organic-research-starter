@@ -1,0 +1,767 @@
+{
+  "rule_version": "1.0",
+  "stage": "metadata",
+  "locked_on": "2026-12-15",
+  "status": "Metadata-stage eligibility locked. Cell-level Allen criteria, NWB bias fallback and Part C are applied when each cohort NWB file is downloaded, before any response is examined.",
+  "inputs_sha256_lf": {
+    "src/qc.py": "4b60273495b5cf70c655d0b3d91a47c09e2083beb3ce4635f64ef00013e5f9d0",
+    "experiments/E0_cell_prior_transfer/qc_rule.md": "da452750e5e96288142d8b838ef34a485e4db8a6458fa40b7ce3f146d2b42b1b",
+    "experiments/E0_cell_prior_transfer/split_manifest.json": "a996e99e3315e0f0678121aa8101b7522b16bd7c35c69e5a96b28f433074ce5d",
+    "evidence/ipfx_qc_criteria_v1_1.json": "0564637b9a8dc785656acc94dd91e26d96a4a500f645fadf00fffa8d70bcf2bd"
+  },
+  "budget_status_counts": {
+    "0": {
+      "eligible": 15,
+      "pending_nwb_bias": 0,
+      "ineligible": 1
+    },
+    "1": {
+      "eligible": 15,
+      "pending_nwb_bias": 0,
+      "ineligible": 1
+    },
+    "2": {
+      "eligible": 14,
+      "pending_nwb_bias": 1,
+      "ineligible": 1
+    }
+  },
+  "eligible_by_group": {
+    "source": {
+      "0": 8,
+      "1": 8,
+      "2": 8
+    },
+    "development": {
+      "0": 4,
+      "1": 4,
+      "2": 3
+    },
+    "pilot_test": {
+      "0": 3,
+      "1": 3,
+      "2": 3
+    }
+  },
+  "cells": {
+    "469800845": {
+      "group": "source",
+      "donor_id": 418778101,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            50
+          ],
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": [
+            "55",
+            "57"
+          ]
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            50,
+            52
+          ],
+          "prediction_sweeps": [
+            51,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": [
+            "55",
+            "57"
+          ]
+        }
+      }
+    },
+    "486893033": {
+      "group": "source",
+      "donor_id": 486739772,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            47
+          ],
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            47,
+            49
+          ],
+          "prediction_sweeps": [
+            46,
+            48,
+            50,
+            52
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "476266853": {
+      "group": "source",
+      "donor_id": 475849760,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            49
+          ],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            49,
+            51
+          ],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "395785266": {
+      "group": "source",
+      "donor_id": 339692419,
+      "failed_sweeps": {
+        "71": [
+          "leak_pa: -105 < -100.0"
+        ]
+      },
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            73
+          ],
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            73,
+            75
+          ],
+          "prediction_sweeps": [
+            72,
+            74,
+            76,
+            78
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "500964358": {
+      "group": "source",
+      "donor_id": 500829886,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            56
+          ],
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            56,
+            58
+          ],
+          "prediction_sweeps": [
+            55,
+            57,
+            59,
+            61
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "314900022": {
+      "group": "source",
+      "donor_id": 313403638,
+      "failed_sweeps": {
+        "46": [
+          "vm_delta_mv: |1.56| > 1.0"
+        ]
+      },
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            45
+          ],
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            45,
+            47
+          ],
+          "prediction_sweeps": [
+            44,
+            48
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "476557750": {
+      "group": "source",
+      "donor_id": 475849784,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            46
+          ],
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            46,
+            48
+          ],
+          "prediction_sweeps": [
+            49,
+            51,
+            53
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "323838579": {
+      "group": "source",
+      "donor_id": 322489588,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            57
+          ],
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            57,
+            59
+          ],
+          "prediction_sweeps": [
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "501023852": {
+      "group": "development",
+      "donor_id": 500829902,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            66
+          ],
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            66,
+            68
+          ],
+          "prediction_sweeps": [
+            67,
+            69,
+            73
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "476218657": {
+      "group": "development",
+      "donor_id": 475849756,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            55
+          ],
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            55,
+            57
+          ],
+          "prediction_sweeps": [
+            58,
+            62
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "513832252": {
+      "group": "development",
+      "donor_id": 512321708,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            59
+          ],
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            59,
+            63
+          ],
+          "prediction_sweeps": [
+            60,
+            62,
+            66
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "313861828": {
+      "group": "development",
+      "donor_id": 313401484,
+      "failed_sweeps": {},
+      "pending_sweeps": [
+        "38",
+        "40"
+      ],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            39,
+            41
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            42
+          ],
+          "prediction_sweeps": [
+            39,
+            41
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "pending_nwb_bias",
+          "calibration_sweeps": [
+            42
+          ],
+          "prediction_sweeps": [
+            39,
+            41
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "470098860": {
+      "group": "pilot_test",
+      "donor_id": 418778127,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            51
+          ],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            51,
+            55
+          ],
+          "prediction_sweeps": [
+            50,
+            52,
+            54,
+            56
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "476129135": {
+      "group": "pilot_test",
+      "donor_id": 475849748,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            57
+          ],
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            57,
+            59
+          ],
+          "prediction_sweeps": [
+            56,
+            58,
+            60,
+            62
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "515202564": {
+      "group": "pilot_test",
+      "donor_id": 514342086,
+      "failed_sweeps": {},
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "eligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            50
+          ],
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "eligible",
+          "calibration_sweeps": [
+            50,
+            52
+          ],
+          "prediction_sweeps": [
+            51,
+            53,
+            55,
+            57
+          ],
+          "part_b_flagged_targets": []
+        }
+      }
+    },
+    "320207387": {
+      "group": "pilot_test",
+      "donor_id": 318293781,
+      "failed_sweeps": {
+        "51": [
+          "vm_delta_mv: |1.71| > 1.0"
+        ],
+        "53": [
+          "vm_delta_mv: |1.79| > 1.0"
+        ],
+        "52": [
+          "vm_delta_mv: |1.28| > 1.0"
+        ],
+        "54": [
+          "vm_delta_mv: |1.78| > 1.0"
+        ],
+        "56": [
+          "vm_delta_mv: |1.68| > 1.0"
+        ]
+      },
+      "pending_sweeps": [],
+      "budgets": {
+        "0": {
+          "status": "ineligible",
+          "calibration_sweeps": [],
+          "prediction_sweeps": [],
+          "part_b_flagged_targets": []
+        },
+        "1": {
+          "status": "ineligible",
+          "calibration_sweeps": [
+            55
+          ],
+          "prediction_sweeps": [],
+          "part_b_flagged_targets": []
+        },
+        "2": {
+          "status": "ineligible",
+          "calibration_sweeps": [
+            55
+          ],
+          "prediction_sweeps": [],
+          "part_b_flagged_targets": []
+        }
+      }
+    }
+  }
+}

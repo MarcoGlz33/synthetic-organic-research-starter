@@ -32,16 +32,19 @@ test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_
 test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
 test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
 test_bias_current_read_from_recording (test_qc.AdapterBiasCurrent.test_bias_current_read_from_recording) ... ok
-test_clear_difference_flags (test_qc.CalibrationConsistency.test_clear_difference_flags) ... ok
-test_development_cell_first_two_noise1_sweeps (test_qc.CalibrationConsistency.test_development_cell_first_two_noise1_sweeps) ... ok
-test_rejects_negative_counts (test_qc.CalibrationConsistency.test_rejects_negative_counts) ... ok
+test_metadata_value_wins_over_fallback (test_qc.BiasFallback.test_metadata_value_wins_over_fallback) ... ok
+test_missing_leak_uses_nwb_bias (test_qc.BiasFallback.test_missing_leak_uses_nwb_bias) ... ok
+test_development_cell_first_two_noise1_sweeps_flag (test_qc.CalibrationConsistency.test_development_cell_first_two_noise1_sweeps_flag) ... ok
+test_rejects_bad_input (test_qc.CalibrationConsistency.test_rejects_bad_input) ... ok
+test_silent_epochs_are_not_tests (test_qc.CalibrationConsistency.test_silent_epochs_are_not_tests) ... ok
 test_similar_counts_pass (test_qc.CalibrationConsistency.test_similar_counts_pass) ... ok
-test_zero_spikes_pass (test_qc.CalibrationConsistency.test_zero_spikes_pass) ... ok
 test_checks_refuse_unstripped_metadata (test_qc.ResponseFields.test_checks_refuse_unstripped_metadata) ... ok
 test_strip_removes_outcomes_only (test_qc.ResponseFields.test_strip_removes_outcomes_only) ... ok
-test_large_shifts_flag (test_qc.StateFlags.test_large_shifts_flag) ... ok
+test_bias_shift_is_reported_but_never_flags (test_qc.StateFlags.test_bias_shift_is_reported_but_never_flags) ... ok
+test_missing_vm_flags (test_qc.StateFlags.test_missing_vm_flags) ... ok
 test_no_calibration_means_no_comparison (test_qc.StateFlags.test_no_calibration_means_no_comparison) ... ok
 test_stable_state_raises_no_flag (test_qc.StateFlags.test_stable_state_raises_no_flag) ... ok
+test_vm_shift_flags (test_qc.StateFlags.test_vm_shift_flags) ... ok
 test_boundaries_are_inclusive (test_qc.SweepQC.test_boundaries_are_inclusive) ... ok
 test_each_criterion_can_fail (test_qc.SweepQC.test_each_criterion_can_fail) ... ok
 test_good_sweep_passes (test_qc.SweepQC.test_good_sweep_passes) ... ok
@@ -69,6 +72,6 @@ test_rejects_bad_input (test_spikes.SmoothedDerivative.test_rejects_bad_input) .
 test_smoothing_reduces_noise (test_spikes.SmoothedDerivative.test_smoothing_reduces_noise) ... ok
 
 ----------------------------------------------------------------------
-Ran 69 tests in 0.668s
+Ran 72 tests in 0.666s
 
 OK
