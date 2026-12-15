@@ -1,0 +1,130 @@
+[
+  {
+    "specimen_id": 320207387,
+    "ephys_result_id": 320207381,
+    "file_id": 491201195,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201195",
+    "bytes": 101941434,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 476218657,
+    "ephys_result_id": 476218654,
+    "file_id": 491201429,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201429",
+    "bytes": 90409319,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 501023852,
+    "ephys_result_id": 501023850,
+    "file_id": 515405869,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/515405869",
+    "bytes": 16309995,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 476129135,
+    "ephys_result_id": 476129133,
+    "file_id": 491201438,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201438",
+    "bytes": 64814103,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 513832252,
+    "ephys_result_id": 513831958,
+    "file_id": 566094186,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/566094186",
+    "bytes": 33305467,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 486893033,
+    "ephys_result_id": 486893031,
+    "file_id": 496453720,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/496453720",
+    "bytes": 87029002,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 476266853,
+    "ephys_result_id": 476266851,
+    "file_id": 491202097,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491202097",
+    "bytes": 103143311,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 314900022,
+    "ephys_result_id": 314899993,
+    "file_id": 491200781,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491200781",
+    "bytes": 35978748,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 469800845,
+    "ephys_result_id": 469800843,
+    "file_id": 491201229,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201229",
+    "bytes": 52063256,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 395785266,
+    "ephys_result_id": 395785261,
+    "file_id": 496895057,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/496895057",
+    "bytes": 97327649,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 476557750,
+    "ephys_result_id": 476557748,
+    "file_id": 491201663,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201663",
+    "bytes": 92273034,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 500964358,
+    "ephys_result_id": 500964356,
+    "file_id": 515458654,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/515458654",
+    "bytes": 17714911,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 470098860,
+    "ephys_result_id": 470098854,
+    "file_id": 491201459,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201459",
+    "bytes": 93020057,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 323838579,
+    "ephys_result_id": 323838577,
+    "file_id": 496894973,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/496894973",
+    "bytes": 86763113,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 515202564,
+    "ephys_result_id": 515202547,
+    "file_id": 567445731,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/567445731",
+    "bytes": 19818214,
+    "http_status": 200
+  },
+  {
+    "specimen_id": 313861828,
+    "ephys_result_id": 313861826,
+    "file_id": 496894906,
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/496894906",
+    "bytes": 28714583,
+    "http_status": 200
+  }
+]

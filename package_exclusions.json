@@ -1,0 +1,32 @@
+{
+  "excluded_evidence": [
+    "evidence/fnn_download_demo.txt",
+    "evidence/fnn_microns_init.txt",
+    "evidence/fnn_microns_load.txt",
+    "evidence/esbbal_analysis.txt",
+    "evidence/reve_page.txt",
+    "evidence/labram_license.txt",
+    "evidence/allen_cell_api_source.txt",
+    "evidence/fnn_use_demo.txt",
+    "evidence/gbi_hh_readme.txt",
+    "evidence/gbi_allen_extractor.txt",
+    "evidence/allen_glif_api_source.txt",
+    "evidence/labram_readme.txt",
+    "evidence/esbbal_loader.txt",
+    "evidence/esbbal_cell01.txt",
+    "evidence/reve_readme.txt",
+    "evidence/cbramod_readme.txt",
+    "evidence/reve_license.txt",
+    "evidence/fnn_correction.txt",
+    "evidence/fnn_assets_readme.txt",
+    "evidence/cbramod_license.txt",
+    "evidence/fnn_scans.csv",
+    "evidence/fnn_units.csv"
+  ],
+  "always_exclude": [
+    "data",
+    "__pycache__",
+    ".venv"
+  ],
+  "reason": "Do not redistribute full third-party texts, source snapshots or raw recordings; retain exact provenance."
+}

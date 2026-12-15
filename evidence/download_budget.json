@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-10-08",
+  "phase_cap_bytes": 500000000,
+  "recorded_metadata_payload_bytes": 6199633,
+  "development_nwb_bytes": 97107384,
+  "fnn_range_payload_bytes": 496347,
+  "dependency_wheels_bytes": 6025463,
+  "known_aborted_payload_bytes": 10000002,
+  "metering_limit": "Not packet-level accounting; headers, package-index responses and search-service traffic are not measured. Known aborted reads included.",
+  "planning_allowance_bytes": 150000000,
+  "cohort_additional_bytes": 1020626196,
+  "spending_usd": 0,
+  "accounted_payload_bytes": 119828829
+}

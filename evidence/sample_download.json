@@ -1,0 +1,10 @@
+{
+  "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201641",
+  "specimen_id": 469803127,
+  "well_known_file_id": 491201641,
+  "bytes": 97107384,
+  "sha256": "c366e6450723018e09e457f70d85bae10f7751140c91ad29b1d801d9b40e2eb8",
+  "elapsed_seconds": 7.7,
+  "purpose": "development-only raw recording inspection",
+  "checked_at": "2026-10-08"
+}

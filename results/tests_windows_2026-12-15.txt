@@ -1,0 +1,38 @@
+test_adaptation_is_inhibitory (test_forward_models.Adaptation.test_adaptation_is_inhibitory) ... ok
+test_adaptation_keeps_decaying_during_refractory (test_forward_models.Adaptation.test_adaptation_keeps_decaying_during_refractory) ... ok
+test_adaptation_state_bookkeeping (test_forward_models.Adaptation.test_adaptation_state_bookkeeping) ... ok
+test_larger_increment_means_fewer_spikes (test_forward_models.Adaptation.test_larger_increment_means_fewer_spikes) ... ok
+test_spike_frequency_adaptation (test_forward_models.Adaptation.test_spike_frequency_adaptation) ... ok
+test_step_size_convergence (test_forward_models.Adaptation.test_step_size_convergence) ... ok
+test_accepts_plain_lists (test_forward_models.InputValidation.test_accepts_plain_lists) ... ok
+test_rejects_bad_current_and_step (test_forward_models.InputValidation.test_rejects_bad_current_and_step) ... ok
+test_first_spike_matches_analytic_crossing (test_forward_models.OutputConventions.test_first_spike_matches_analytic_crossing) ... ok
+test_passive_solution_is_exact_for_large_steps (test_forward_models.OutputConventions.test_passive_solution_is_exact_for_large_steps) ... ok
+test_reset_and_refractory_clamp (test_forward_models.OutputConventions.test_reset_and_refractory_clamp) ... ok
+test_rest_is_a_fixed_point (test_forward_models.OutputConventions.test_rest_is_a_fixed_point) ... ok
+test_shapes_and_initial_conditions (test_forward_models.OutputConventions.test_shapes_and_initial_conditions) ... ok
+test_spikes_lie_on_step_endpoints (test_forward_models.OutputConventions.test_spikes_lie_on_step_endpoints) ... ok
+test_subthreshold_steady_state_never_spikes (test_forward_models.OutputConventions.test_subthreshold_steady_state_never_spikes) ... ok
+test_voltage_never_reported_above_threshold (test_forward_models.OutputConventions.test_voltage_never_reported_above_threshold) ... ok
+test_capacitance_is_tau_over_resistance (test_forward_models.ParameterValidation.test_capacitance_is_tau_over_resistance) ... ok
+test_defaults_are_valid (test_forward_models.ParameterValidation.test_defaults_are_valid) ... ok
+test_parameters_are_frozen (test_forward_models.ParameterValidation.test_parameters_are_frozen) ... ok
+test_rejects_unphysical_adaptation_parameters (test_forward_models.ParameterValidation.test_rejects_unphysical_adaptation_parameters) ... ok
+test_rejects_unphysical_lif_parameters (test_forward_models.ParameterValidation.test_rejects_unphysical_lif_parameters) ... ok
+test_simulation_validates_parameters (test_forward_models.ParameterValidation.test_simulation_validates_parameters) ... ok
+test_without_adaptation_only_clears_increment (test_forward_models.ParameterValidation.test_without_adaptation_only_clears_increment) ... ok
+test_simulate_lif_ignores_adaptation_in_adaptive_parameters (test_forward_models.ReductionToBasicLIF.test_simulate_lif_ignores_adaptation_in_adaptive_parameters) ... ok
+test_simulate_lif_passes_initial_voltage (test_forward_models.ReductionToBasicLIF.test_simulate_lif_passes_initial_voltage) ... ok
+test_zero_increment_matches_basic_lif_exactly (test_forward_models.ReductionToBasicLIF.test_zero_increment_matches_basic_lif_exactly) ... ok
+test_crps_known_distribution (test_integrity.ScientificIntegrity.test_crps_known_distribution) ... ok
+test_observed_nwb_contract (test_integrity.ScientificIntegrity.test_observed_nwb_contract) ... ok
+test_passive_analytic_solution (test_integrity.ScientificIntegrity.test_passive_analytic_solution) ... ok
+test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_splits) ... ok
+test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
+test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
+test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.587s
+
+OK

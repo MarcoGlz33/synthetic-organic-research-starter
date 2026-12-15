@@ -1,0 +1,178 @@
+[
+  {
+    "id": "cohort_sweeps_313861828",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq313861828%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 25658,
+    "sha256": "3d0368e2d2972b06b64eef36562d7b18d1368c1d235501c2367676980315850d",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq313861828%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_313861828.json"
+  },
+  {
+    "id": "cohort_sweeps_314900022",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq314900022%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 32662,
+    "sha256": "6996e3d059cab23f4929c1ae989ea6e90f2b1585f2a9fade36788eb5b85e13d9",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq314900022%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_314900022.json"
+  },
+  {
+    "id": "cohort_sweeps_320207387",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq320207387%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 64728,
+    "sha256": "26927beb22e17a8484fdcecb0b30c3df5e09fc35a000eec90ed235d73a1c8b17",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq320207387%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_320207387.json"
+  },
+  {
+    "id": "cohort_sweeps_323838579",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq323838579%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 65482,
+    "sha256": "0f7b672c2ee296421c09bcf131163d624a80070b9d47f162bb3ec9ac2f455e3d",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq323838579%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_323838579.json"
+  },
+  {
+    "id": "cohort_sweeps_395785266",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq395785266%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 57916,
+    "sha256": "578e77179dfd0c8dca51357c0f7cc2b49628b5cd3fa045b79edab2d05ae3d21d",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq395785266%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_395785266.json"
+  },
+  {
+    "id": "cohort_sweeps_469800845",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq469800845%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 36413,
+    "sha256": "9a8f8ed97ee6d9bc6ac2ab505a27d3a81ba0f76130da6a10ead63c55ed823db1",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq469800845%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_469800845.json"
+  },
+  {
+    "id": "cohort_sweeps_470098860",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq470098860%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 79768,
+    "sha256": "2e1d96335d771cb48178035e90902d2e93e59be333d60e657b5244b0260f3bf1",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq470098860%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_470098860.json"
+  },
+  {
+    "id": "cohort_sweeps_476129135",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476129135%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 45042,
+    "sha256": "4e1352f6534ba22a10c709e99755b5d3b1590a38f65813ee775de7eda7320a3f",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476129135%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_476129135.json"
+  },
+  {
+    "id": "cohort_sweeps_476218657",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476218657%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 50395,
+    "sha256": "d5e335b0b64146ddbf318780a2fdbda432cbc90c5caf558213fbf6d9bb5b8941",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476218657%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_476218657.json"
+  },
+  {
+    "id": "cohort_sweeps_476266853",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476266853%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 58727,
+    "sha256": "2118a7c8416854f140b4b43fbb61659ce535c62258943262427ba02d1380e8f5",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476266853%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_476266853.json"
+  },
+  {
+    "id": "cohort_sweeps_476557750",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476557750%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 76218,
+    "sha256": "7ae4acf0c257c37e89b149480a703724f6052bd91c3a4a2c371a874afffe437f",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq476557750%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_476557750.json"
+  },
+  {
+    "id": "cohort_sweeps_486893033",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq486893033%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 57482,
+    "sha256": "ec98f21a9c177ef9bb2017c181ba6cdac506ac3152dcd51cffeb04ca0c9ea5f5",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq486893033%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_486893033.json"
+  },
+  {
+    "id": "cohort_sweeps_500964358",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq500964358%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 40277,
+    "sha256": "a4d43c4927fd2c1c93868dd2e26b17eade11550471d7f1a8e4b97cc08b098b59",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq500964358%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_500964358.json"
+  },
+  {
+    "id": "cohort_sweeps_501023852",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq501023852%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 43831,
+    "sha256": "551c7769e303c6b191a74c532d64d1d6ccb19504b0e9dc069d05397172e652cd",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq501023852%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_501023852.json"
+  },
+  {
+    "id": "cohort_sweeps_513832252",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq513832252%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 79397,
+    "sha256": "89dcaa0e32fa8b4f8c2a2066dbfa6d0ed18efcf8bc5be2a345837bae7b7ad3af",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq513832252%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_513832252.json"
+  },
+  {
+    "id": "cohort_sweeps_515202564",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq515202564%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 45663,
+    "sha256": "f4976394d932c2a539af95b33f6c711befe54d30a9384b44f85ea8ddfd5e66a1",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq515202564%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_sweeps_515202564.json"
+  }
+]

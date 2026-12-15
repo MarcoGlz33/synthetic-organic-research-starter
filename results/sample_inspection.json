@@ -1,0 +1,141 @@
+{
+  "status": "development sample inspected; not a scientific evaluation",
+  "nwb_version": "NWB-1.0.5",
+  "specimen_id": 469803127,
+  "sweeps": [
+    {
+      "sweep": 55,
+      "stimulus": "Noise 1",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.3912500318458143e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07628125697374344,
+        0.04518750309944153
+      ],
+      "zero_volt_upcrossings": 38,
+      "current_experiment_sha256": "796ed20f14ace8cae787074d533a41536b2761eb1ac300424427287c51bbb01e"
+    },
+    {
+      "sweep": 56,
+      "stimulus": "Noise 2",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.4150000615664737e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07731250673532486,
+        0.04400000348687172
+      ],
+      "zero_volt_upcrossings": 23,
+      "current_experiment_sha256": "6d7d1bd66482686174949ff78b0f05290b57d5a2bbaf56f4234a6cb497fe4ecf"
+    },
+    {
+      "sweep": 57,
+      "stimulus": "Noise 1",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.3912500318458143e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07753125578165054,
+        0.0442500002682209
+      ],
+      "zero_volt_upcrossings": 18,
+      "current_experiment_sha256": "796ed20f14ace8cae787074d533a41536b2761eb1ac300424427287c51bbb01e"
+    },
+    {
+      "sweep": 58,
+      "stimulus": "Noise 2",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.4150000615664737e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07790625095367432,
+        0.04346875101327896
+      ],
+      "zero_volt_upcrossings": 16,
+      "current_experiment_sha256": "6d7d1bd66482686174949ff78b0f05290b57d5a2bbaf56f4234a6cb497fe4ecf"
+    },
+    {
+      "sweep": 59,
+      "stimulus": "Noise 1",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.3912500318458143e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07790625095367432,
+        0.04331250116229057
+      ],
+      "zero_volt_upcrossings": 16,
+      "current_experiment_sha256": "796ed20f14ace8cae787074d533a41536b2761eb1ac300424427287c51bbb01e"
+    },
+    {
+      "sweep": 60,
+      "stimulus": "Noise 2",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.4150000615664737e-10
+      ],
+      "voltage_v_minmax": [
+        -0.07650000602006912,
+        0.04378125071525574
+      ],
+      "zero_volt_upcrossings": 14,
+      "current_experiment_sha256": "6d7d1bd66482686174949ff78b0f05290b57d5a2bbaf56f4234a6cb497fe4ecf"
+    },
+    {
+      "sweep": 61,
+      "stimulus": "Noise 1",
+      "sampling_rate_hz": 200000.0,
+      "samples_full": 5604001,
+      "experiment_start_index": 150000,
+      "experiment_stop_index_exclusive": 5604001,
+      "duration_s": 27.270005,
+      "current_a_minmax": [
+        0.0,
+        1.3912500318458143e-10
+      ],
+      "voltage_v_minmax": [
+        -0.0781875029206276,
+        0.042375002056360245
+      ],
+      "zero_volt_upcrossings": 9,
+      "current_experiment_sha256": "796ed20f14ace8cae787074d533a41536b2761eb1ac300424427287c51bbb01e"
+    }
+  ],
+  "spike_detection_note": "0 V upcrossings are a QC summary, not a validated final spike detector"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "dryad_files",
+    "url": "https://datadryad.org/api/v2/versions/257783/files",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 5165,
+    "sha256": "cf87c4351ab41a3e635759b2f4f286315ead0cbd74c725a232fbceca441f85b7",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://datadryad.org/api/v2/versions/257783/files",
+    "path": "evidence/dryad_files.json"
+  },
+  {
+    "id": "gbi_hh_readme",
+    "url": "https://raw.githubusercontent.com/mackelab/neuralgbi/main/gbi/hh/README.md",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 945,
+    "sha256": "50b5beb2d04e3d16670d8b9667ee7e3a1c5d2a3e68b2410b8fc0f08cbd21d086",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/mackelab/neuralgbi/main/gbi/hh/README.md",
+    "path": "evidence/gbi_hh_readme.txt"
+  },
+  {
+    "id": "gbi_allen_extractor",
+    "url": "https://raw.githubusercontent.com/mackelab/neuralgbi/main/gbi/hh/support_files/extract_AllenDB_python2.py",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 2617,
+    "sha256": "6d4158d7b61790d6d06ded038da0b4e825bba907051fd0971234a3b482ac263b",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/mackelab/neuralgbi/main/gbi/hh/support_files/extract_AllenDB_python2.py",
+    "path": "evidence/gbi_allen_extractor.txt"
+  },
+  {
+    "id": "esbbal_cell01",
+    "url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/Data/epscs_deltas_cell01.txt",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 7956,
+    "sha256": "3a93b63b75f13a883b79e8e3d8b1e7c5d81441bc296c694fb02ce58c07d25620",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/Data/epscs_deltas_cell01.txt",
+    "path": "evidence/esbbal_cell01.txt"
+  },
+  {
+    "id": "esbbal_analysis",
+    "url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/postpro.jl",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 3398,
+    "sha256": "3a38712ba494fc5bad6e7fa8c5e4c26522fdb65fbbb2b366922d79793369f1e4",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/postpro.jl",
+    "path": "evidence/esbbal_analysis.txt"
+  },
+  {
+    "id": "narratives_example_metadata",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_bold.json",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1510,
+    "sha256": "dd14b4aa8fae769d0cf58b15044feea69e876c825956e9f297bfcb1bf03161a2",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_bold.json",
+    "path": "evidence/narratives_example_metadata.txt"
+  },
+  {
+    "id": "narratives_example_pointer",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_bold.nii.gz",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 142,
+    "sha256": "c3bc5e68daf738cc31f6e3ca4f7a8f3a287125e361f4a35f24b2f412aca31ef0",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_bold.nii.gz",
+    "path": "evidence/narratives_example_pointer.txt"
+  },
+  {
+    "id": "narratives_example_events",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_events.tsv",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 102,
+    "sha256": "e905b3f5071db3b40cbc70a6a857f1a94821f0d32e15fa5fc5ea5c17d6cfc309",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/sub-001/func/sub-001_task-pieman_run-1_events.tsv",
+    "path": "evidence/narratives_example_events.txt"
+  }
+]

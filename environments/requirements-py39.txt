@@ -1,0 +1,14 @@
+# Direct dependencies for the E0a development pass on a Python 3.9 host.
+#
+# environments/requirements.txt remains the canonical Phase-0 pin set and was
+# executed on Python 3.12.14. The E0a execution host provides only Python
+# 3.9.6, and numpy 2.3.5 / scipy 1.17.0 require Python >= 3.11. These are the
+# newest releases of the same direct dependencies that still support 3.9.
+#
+# matplotlib is new in this pass: E0a must emit stimulus/response/prediction
+# figures. Its download cost is recorded in evidence/e0a_download_ledger.json.
+numpy==1.26.4
+scipy==1.13.1
+h5py==3.11.0
+jsonschema==4.23.0
+matplotlib==3.9.4

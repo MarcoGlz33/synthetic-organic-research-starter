@@ -1,0 +1,19 @@
+{
+  "file": "Fig6/Data/epscs_deltas_cell01.txt",
+  "shape": [
+    156,
+    2
+  ],
+  "all_finite": true,
+  "column_ranges": [
+    [
+      -2.3135305708225456e-10,
+      -6.1416381239946514e-12
+    ],
+    [
+      0.004750000000000032,
+      30.0
+    ]
+  ],
+  "units": "numeric table parsed; exact authors unit/sign transformation requires loader confirmation"
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "allen_lif_cohort",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ANeuronalModel%2Crma%3A%3Acriteria%2C%5Bneuronal_model_template_id%24eq395310469%5D%2Crma%3A%3Ainclude%2Cspecimen%28donor%28organism%29%2Cstructure%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 2976950,
+    "sha256": "86b294b9d0690cdbb6f5ccbb70e2f97112d2eab68bfa920b10df2ccc33911082",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ANeuronalModel%2Crma%3A%3Acriteria%2C%5Bneuronal_model_template_id%24eq395310469%5D%2Crma%3A%3Ainclude%2Cspecimen%28donor%28organism%29%2Cstructure%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/allen_lif_cohort.json"
+  },
+  {
+    "id": "fnn_assets_readme",
+    "url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/readme_v3.md",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 4655,
+    "sha256": "aa443cedccc72c3fe235371dba515467e406b5a9ac5bad99f0d6103cfa5787cb",
+    "content_type": "text/markdown",
+    "final_url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/readme_v3.md",
+    "path": "evidence/fnn_assets_readme.txt"
+  },
+  {
+    "id": "labram_checkpoint_pointer",
+    "url": "https://raw.githubusercontent.com/935963004/LaBraM/main/checkpoints/labram-base.pth",
+    "checked_at": "2026-10-08",
+    "status": "error",
+    "error": "ValueError: Metadata response exceeds 5 MB cap"
+  },
+  {
+    "id": "nomad_dataset",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.cvdncjt7n",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 14160,
+    "sha256": "fcb9c9d7d558b6e8b1c24a5224b1cb719ed8593753fd76f8d4beb038ce97dca8",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.cvdncjt7n",
+    "path": "evidence/nomad_dataset.json"
+  },
+  {
+    "id": "esbbal_tree",
+    "url": "https://api.github.com/repos/camillegontier/data_analysis_ESBBAL/git/trees/main?recursive=1",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 15879,
+    "sha256": "dd81ba845c12a50746dd70430caf6d5cb24b47058eb7223ee0d0e66d419ffcf3",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.github.com/repos/camillegontier/data_analysis_ESBBAL/git/trees/main?recursive=1",
+    "path": "evidence/esbbal_tree.json"
+  },
+  {
+    "id": "narratives_description",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/dataset_description.json",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 2554,
+    "sha256": "29e53aa3f8697324ae49643b336ad34b805ad9f764cc64f49d544a876ac9d6e5",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/dataset_description.json",
+    "path": "evidence/narratives_description.txt"
+  },
+  {
+    "id": "narratives_tree",
+    "url": "https://api.github.com/repos/OpenNeuroDatasets/ds002345/git/trees/master?recursive=1",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1304375,
+    "sha256": "48ae31b248fa0de684b0326aa6d8192ce877d3109cb74d8a1f3053731fb74acf",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.github.com/repos/OpenNeuroDatasets/ds002345/git/trees/master?recursive=1",
+    "path": "evidence/narratives_tree.json"
+  },
+  {
+    "id": "reve_license",
+    "url": "https://huggingface.co/brain-bzh/reve-base/raw/main/LICENSE",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 17760,
+    "sha256": "cda77c38a1fcf002009678642608748f221458f83bc5ee3944f1e0c83939cd96",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://huggingface.co/brain-bzh/reve-base/raw/main/LICENSE",
+    "path": "evidence/reve_license.txt"
+  },
+  {
+    "id": "labram_license",
+    "url": "https://raw.githubusercontent.com/935963004/LaBraM/main/LICENSE",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1070,
+    "sha256": "bc3f03e2c9071fb40507f5c575d95eeaa98d07c54c54fb2855942b2a729adc71",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/935963004/LaBraM/main/LICENSE",
+    "path": "evidence/labram_license.txt"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "allen_compressed",
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201641",
+    "checked_at": "2026-10-08",
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 08 Oct 2026 18:37:39 GMT",
+      "Content-Type": "application/octet-stream",
+      "Content-Length": "97107384",
+      "Connection": "close",
+      "Set-Cookie": "AWSALB=Da62nNDleLJYJP12hb8z6G5vGyDJdt+ZSPk0PfMtr/GkRng73MmziavW7mJqLXFCoQSGBpNTPTpNFGuAgy88E7euausImgyhQMtTPmkHdzO8NI+ZYTptCCxQpr0s; Expires=Thu, 15 Oct 2026 18:37:39 GMT; Path=/",
+      "Server": "Apache",
+      "Cache-Control": "private",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Max-Age": "1728000",
+      "X-Request-Id": "f710fa8b9d34be5a13ce087f15707454",
+      "Content-Disposition": "attachment; filename=\"469803125_ephys.nwb\"",
+      "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+      "Content-Transfer-Encoding": "binary",
+      "X-UA-Compatible": "IE=Edge,chrome=1",
+      "X-Runtime": "0.238194",
+      "X-Rack-Cache": "miss",
+      "X-Powered-By": "Phusion Passenger 5.0.21",
+      "Status": "200 OK",
+      "Last-Modified": "Tue, 07 Feb 2017 01:46:24 GMT",
+      "ETag": "\"547e6ea639c00\""
+    },
+    "final_url": "https://api.brain-map.org/api/v2/well_known_file_download/491201641"
+  },
+  {
+    "id": "allen_uncompressed",
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/491201644",
+    "checked_at": "2026-10-08",
+    "status": 200,
+    "headers": {
+      "Date": "Thu, 08 Oct 2026 18:37:39 GMT",
+      "Content-Type": "application/octet-stream",
+      "Content-Length": "976896324",
+      "Connection": "close",
+      "Set-Cookie": "AWSALB=H+OtepOhZkXYrSgxQ5w49h7dX+gwDHfNZlLmOWHMw9RxUHhpzcZAuWCSpOu7upzCbY6zRyap+z77WNUPSX4AS5oT93o9TSugKYLqERl1d5xU85Wh/f5wOu8GqfyD; Expires=Thu, 15 Oct 2026 18:37:39 GMT; Path=/",
+      "Server": "Apache",
+      "Cache-Control": "private",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Max-Age": "1728000",
+      "X-Request-Id": "9c601121b05a371aafa623859dd8927d",
+      "Content-Disposition": "attachment; filename=\"469803125_uncompressed.nwb\"",
+      "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
+      "Content-Transfer-Encoding": "binary",
+      "X-UA-Compatible": "IE=Edge,chrome=1",
+      "X-Runtime": "0.002840",
+      "X-Rack-Cache": "miss",
+      "X-Powered-By": "Phusion Passenger 5.0.21",
+      "Status": "200 OK",
+      "Last-Modified": "Tue, 07 Feb 2017 01:46:24 GMT",
+      "ETag": "\"547e6ea639c00\""
+    },
+    "final_url": "https://api.brain-map.org/api/v2/well_known_file_download/491201644"
+  },
+  {
+    "id": "fnn_weights",
+    "url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/foundational_model_weights_and_metadata_v1.zip",
+    "checked_at": "2026-10-08",
+    "status": 200,
+    "headers": {
+      "x-amz-id-2": "UYOHvS5biUuwe++/qBGOU+gYtOyn6DHXxIME37N+rUFe8cyFW0ozK/BybxVnzd+a6ovPpT8wmBY=",
+      "x-amz-request-id": "23TPQX8RZ4KJSCTV",
+      "Server": "AmazonS3",
+      "Date": "Thu, 08 Oct 2026 18:37:40 GMT",
+      "Last-Modified": "Thu, 30 Jan 2025 02:38:35 GMT",
+      "ETag": "\"83c8ef9b8ef3bcb54c9afdbae0b3458e-13\"",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "null",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "222243698",
+      "Content-Type": "application/zip",
+      "Connection": "close"
+    },
+    "final_url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/foundational_model_weights_and_metadata_v1.zip"
+  }
+]

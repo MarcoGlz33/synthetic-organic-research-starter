@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cohort_files",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ASpecimen%2Crma%3A%3Acriteria%2C%5Bid%24in313861828%2C314900022%2C320207387%2C323838579%2C395785266%2C469800845%2C470098860%2C476129135%2C476218657%2C476266853%2C476557750%2C486893033%2C500964358%2C501023852%2C513832252%2C515202564%5D%2Crma%3A%3Ainclude%2Cephys_result%28well_known_files%28well_known_file_type%29%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 32862,
+    "sha256": "24942c6a542e1ef075f95cce01c29dd14a3e707ae8507d63b773048704814be0",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ASpecimen%2Crma%3A%3Acriteria%2C%5Bid%24in313861828%2C314900022%2C320207387%2C323838579%2C395785266%2C469800845%2C470098860%2C476129135%2C476218657%2C476266853%2C476557750%2C486893033%2C500964358%2C501023852%2C513832252%2C515202564%5D%2Crma%3A%3Ainclude%2Cephys_result%28well_known_files%28well_known_file_type%29%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/cohort_files.json"
+  }
+]

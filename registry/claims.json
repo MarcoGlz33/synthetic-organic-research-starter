@@ -1,0 +1,200 @@
+[
+  {
+    "id": "claim_allen_dev",
+    "statement": "Current and voltage for seven Noise 1/2 development sweeps were read from NWB-1.0.5.",
+    "status": "documented_fact",
+    "source_url": "https://api.brain-map.org/api/v2/well_known_file_download/491201641",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "c366e6450723018e09e457f70d85bae10f7751140c91ad29b1d801d9b40e2eb8",
+    "checked_at": "2026-10-08",
+    "verification_action": "sample",
+    "limitations": "This specimen is exposed development evidence, not a confirmatory test; repeated outputs vary substantially."
+  },
+  {
+    "id": "claim_allen_cohort",
+    "statement": "Sixteen distinct-donor candidates have verified Noise 1 and Noise 2 sweep metadata.",
+    "status": "documented_fact",
+    "source_url": "https://api.brain-map.org/api/v2/data/query.json",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "Raw QC is pending; genotype/region restrict generalization; historical fitting exposure is quarantined."
+  },
+  {
+    "id": "claim_allen_glif",
+    "statement": "Live model metadata joins model 566302806 to specimen 469803127; configuration inspected.",
+    "status": "documented_fact",
+    "source_url": "https://api.brain-map.org/api/v2/well_known_file_download/566321690",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "f2af049a274280246ac44e9bf5d8e4ff2d5955542a59c90703454d9e5200a2b8",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "Historical fitted parameters are not true biological parameters and must not enter a target prior."
+  },
+  {
+    "id": "claim_fnn",
+    "statement": "Remote ZIP directory and scan/unit CSVs inspected; scan (4,7) has 7,493 readouts with unique within-scan IDs.",
+    "status": "documented_fact",
+    "source_url": "https://github.com/cajal/fnn",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "8f34c6753bd818c8fcd1daa91499a057252bea7e",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "Weights were not loaded or executed; model-derived properties are not independent biological observations."
+  },
+  {
+    "id": "claim_microns",
+    "statement": "Documents within-specimen structure/function registration and versioned matching tables.",
+    "status": "documented_fact",
+    "source_url": "https://www.microns-explorer.org/cortical-mm3",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Actual EM/calcium records were not queried here; matching is partial and model readout IDs require a composite-key mapping."
+  },
+  {
+    "id": "claim_cbramod",
+    "statement": "Public API exposes the checkpoint revision, weight size and LFS digest.",
+    "status": "documented_fact",
+    "source_url": "https://huggingface.co/weighting666/CBraMod",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "500543c7e30bda1b22bfd51a49301b238dee21fd",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "No checkpoint inference executed; TUH corpus overlap must be audited at the actual checkpoint/split level."
+  },
+  {
+    "id": "claim_reve",
+    "statement": "Public API exposes the checkpoint revision, weight size and LFS digest.",
+    "status": "documented_fact",
+    "source_url": "https://huggingface.co/brain-bzh/reve-base",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "dc2a075c287bb2f6c04ee5875bd79535a0f7dba6",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "No checkpoint inference executed; exact subject-level pretraining exposure remains unresolved. REVE includes dataset-level overlap with the proposed MI benchmarks."
+  },
+  {
+    "id": "claim_labram",
+    "statement": "Repository tree exposes the actual base checkpoint rather than only example loading code.",
+    "status": "documented_fact",
+    "source_url": "https://github.com/935963004/LaBraM",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "c431221e6cfd23dbfa9950e0180682fb322b0548",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "No checkpoint was loaded; exact pretraining subject/session exclusion requires paper/checkpoint audit."
+  },
+  {
+    "id": "claim_narratives",
+    "statement": "sub-001 pieman run-1 sidecar, events and annex pointer inspected: TR 1.5 s; NIfTI payload advertised as 37,451,725 bytes.",
+    "status": "documented_fact",
+    "source_url": "https://openneuro.org/datasets/ds002345/versions/1.1.4",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "10.18112/openneuro.ds002345.v1.1.4; git tree 8a5af4022cdd78ed4263fc9b226c065e108bb24a",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "NIfTI not downloaded; 142-byte repository object is a pointer, not an image. Stimulus labels do not exhaust subjective meaning."
+  },
+  {
+    "id": "claim_nomad_data",
+    "statement": "Dryad version 257783 lists exact files, byte sizes, hashes and download endpoints.",
+    "status": "documented_fact",
+    "source_url": "https://doi.org/10.5061/dryad.cvdncjt7n",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "257783",
+    "checked_at": "2026-10-08",
+    "verification_action": "manifest",
+    "limitations": "Archive originates with an earlier adaptation study; inclusion in a NoMAD paper does not make it a NoMAD checkpoint. Neural matrices were not inspected."
+  },
+  {
+    "id": "claim_esbbal_data",
+    "statement": "Downloaded and parsed Fig6/Data/epscs_deltas_cell01.txt, an author-released two-column response/interval sample.",
+    "status": "documented_fact",
+    "source_url": "https://github.com/camillegontier/data_analysis_ESBBAL",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": "365d80ff8cbf21392af5c9ef3b1855f980b11b59",
+    "checked_at": "2026-10-08",
+    "verification_action": "sample",
+    "limitations": "Derived response table, not full voltage traces. Confirm sign, units and grouping against loading code before model fitting."
+  },
+  {
+    "id": "claim_gbi",
+    "statement": "Already applies misspecification-aware inference to Allen intracellular recordings.",
+    "status": "published_result",
+    "source_url": "https://papers.neurips.cc/paper_files/paper/2023/hash/fdd565f63f49776bef620e0ce368a492-Abstract-Conference.html",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Reproduction not executed; generalized posteriors depend on distance and temperature."
+  },
+  {
+    "id": "claim_hier_glm",
+    "statement": "Already uses shared cell-type structure to improve single-cell prediction on Allen recordings.",
+    "status": "published_result",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011509",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Include as a close baseline; code and experiments not reproduced."
+  },
+  {
+    "id": "claim_neural_eb",
+    "statement": "Source-distribution estimation for SBI is an established method direction.",
+    "status": "published_result",
+    "source_url": "https://proceedings.mlr.press/v130/vandegar21a.html",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Not by itself evidence for our cell-transfer protocol."
+  },
+  {
+    "id": "claim_hnn_sbi",
+    "statement": "Documents biophysical cell/circuit-to-MEG/EEG SBI and inference diagnostics.",
+    "status": "published_result",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011108",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Broader-scale comparison; actual OSF files and compute not inspected."
+  },
+  {
+    "id": "claim_active_synapse",
+    "statement": "Adaptive stimulus selection for synaptic characterization already has biological-recording evidence.",
+    "status": "published_result",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011342",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Offline stimulus replay is not a new physical intervention."
+  },
+  {
+    "id": "claim_gbi2026",
+    "statement": "A current published method amortizes a tempered posterior family over observations and temperature.",
+    "status": "published_result",
+    "source_url": "https://proceedings.mlr.press/v306/sun26ae.html",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Do not conflate its powered-likelihood target with an arbitrary discrepancy posterior."
+  },
+  {
+    "id": "claim_sbi",
+    "statement": "Documents simulation-based calibration diagnostics.",
+    "status": "documented_fact",
+    "source_url": "https://sbi.readthedocs.io/en/latest/how_to_guide/16_sbc.html",
+    "source_section": "Inspected metadata or primary documentation; see evidence_paths on resource",
+    "source_version": null,
+    "checked_at": "2026-10-08",
+    "verification_action": "documentation",
+    "limitations": "Calibration under a simulator does not validate that simulator against biology."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "status": "synthetic deterministic known-family smoke test only",
+  "truth": {
+    "tau_m_ms": 24.0,
+    "resistance_mohm": 120.0
+  },
+  "fit": {
+    "tau_m_ms": 23.999999999999883,
+    "resistance_mohm": 119.99999999999925
+  },
+  "new_input_rmse_v": 1.803989686703515e-17,
+  "elapsed_seconds": 0.03293467299999975,
+  "limitations": [
+    "No biological validation",
+    "No posterior calibration",
+    "No model-mismatch test",
+    "No cross-cell transfer"
+  ]
+}

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "allen_dev",
+    "name": "Allen development specimen 469803127",
+    "type": "dataset",
+    "official_url": "https://api.brain-map.org/api/v2/well_known_file_download/491201641",
+    "verification_depth": "sample",
+    "accessed_at": "2026-10-08",
+    "contribution": "Current and voltage for seven Noise 1/2 development sweeps were read from NWB-1.0.5.",
+    "limitations": "This specimen is exposed development evidence, not a confirmatory test; repeated outputs vary substantially.",
+    "claim_ids": [
+      "claim_allen_dev"
+    ],
+    "license": "Allen Institute Terms of Use; research/noncommercial scope; see cited terms",
+    "version_or_snapshot": "c366e6450723018e09e457f70d85bae10f7751140c91ad29b1d801d9b40e2eb8",
+    "evidence_paths": [
+      "sample_download.json",
+      "allen_specimen_469803127.json"
+    ],
+    "species": "Mus musculus",
+    "specimen_id": 469803127,
+    "donor_id": 418778114,
+    "region": "VISpm5",
+    "measurement": {
+      "current_unit": "A",
+      "voltage_unit": "V",
+      "sampling_rate_hz": 200000
+    },
+    "bytes": 97107384
+  },
+  {
+    "id": "allen_cohort",
+    "name": "Scnn1a VISp4 candidate cohort",
+    "type": "dataset",
+    "official_url": "https://api.brain-map.org/api/v2/data/query.json",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Sixteen distinct-donor candidates have verified Noise 1 and Noise 2 sweep metadata.",
+    "limitations": "Raw QC is pending; genotype/region restrict generalization; historical fitting exposure is quarantined.",
+    "claim_ids": [
+      "claim_allen_cohort"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": [
+      "allen_lif_cohort.json"
+    ],
+    "species": "Mus musculus",
+    "region": "VISp4",
+    "manifest": "experiments/E0_cell_prior_transfer/cohort_candidates.json"
+  },
+  {
+    "id": "allen_glif",
+    "name": "Allen model 566302806",
+    "type": "model",
+    "official_url": "https://api.brain-map.org/api/v2/well_known_file_download/566321690",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Live model metadata joins model 566302806 to specimen 469803127; configuration inspected.",
+    "limitations": "Historical fitted parameters are not true biological parameters and must not enter a target prior.",
+    "claim_ids": [
+      "claim_allen_glif"
+    ],
+    "license": null,
+    "version_or_snapshot": "f2af049a274280246ac44e9bf5d8e4ff2d5955542a59c90703454d9e5200a2b8",
+    "evidence_paths": [
+      "allen_model_566302806.json",
+      "allen_glif_config_566302806.json"
+    ],
+    "specimen_id": 469803127,
+    "checkpoint_kind": "JSON mechanistic configuration"
+  },
+  {
+    "id": "fnn",
+    "name": "MICrONS visual foundation-model release",
+    "type": "model",
+    "official_url": "https://github.com/cajal/fnn",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Remote ZIP directory and scan/unit CSVs inspected; scan (4,7) has 7,493 readouts with unique within-scan IDs.",
+    "limitations": "Weights were not loaded or executed; model-derived properties are not independent biological observations.",
+    "claim_ids": [
+      "claim_fnn"
+    ],
+    "license": {
+      "code": "MIT",
+      "weights": "not independently established from the weight archive; do not infer from code license"
+    },
+    "version_or_snapshot": "8f34c6753bd818c8fcd1daa91499a057252bea7e",
+    "evidence_paths": [
+      "fnn_zip_manifest.json",
+      "fnn_commit.json"
+    ],
+    "checkpoint": {
+      "url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/foundational_model_weights_and_metadata_v1.zip",
+      "bytes": 222243698,
+      "publisher_md5": "58fcac4b31ad2902c81e339432cec787",
+      "full_hash_verified": false
+    },
+    "input_contract": "video plus eye position, treadmill velocity and pupil radius; verify current code and corrected Methods",
+    "target_calibration": "scan-specific non-core parameters; new readout training requires target evidence"
+  },
+  {
+    "id": "microns",
+    "name": "MICrONS cortical mm3",
+    "type": "dataset",
+    "official_url": "https://www.microns-explorer.org/cortical-mm3",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Documents within-specimen structure/function registration and versioned matching tables.",
+    "limitations": "Actual EM/calcium records were not queried here; matching is partial and model readout IDs require a composite-key mapping.",
+    "claim_ids": [
+      "claim_microns"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": [],
+    "species": "Mus musculus",
+    "measurement": "EM and calcium, not interchangeable time/space scales"
+  },
+  {
+    "id": "cbramod",
+    "name": "CBraMod",
+    "type": "model",
+    "official_url": "https://huggingface.co/weighting666/CBraMod",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Public API exposes the checkpoint revision, weight size and LFS digest.",
+    "limitations": "No checkpoint inference executed; TUH corpus overlap must be audited at the actual checkpoint/split level.",
+    "claim_ids": [
+      "claim_cbramod"
+    ],
+    "license": {
+      "code": "MIT",
+      "checkpoint_card": "Apache-2.0"
+    },
+    "version_or_snapshot": "500543c7e30bda1b22bfd51a49301b238dee21fd",
+    "evidence_paths": [
+      "cbramod_hf.json"
+    ],
+    "checkpoint": {
+      "filename": "pretrained_weights.pth",
+      "bytes": 19775842,
+      "sha256": "0792cb808c14e6b7a2bb2ce1dff379bc47bc54c49a779825bdfeb33bf8157178",
+      "gated_at_audit": false
+    },
+    "input_contract": "batch x channels x 1-second patches x 200 samples; downstream head must be defined",
+    "target_calibration": "task-specific probe/fine-tuning; not a universal semantic decoder"
+  },
+  {
+    "id": "reve",
+    "name": "REVE-base",
+    "type": "model",
+    "official_url": "https://huggingface.co/brain-bzh/reve-base",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Public API exposes the checkpoint revision, weight size and LFS digest.",
+    "limitations": "No checkpoint inference executed; exact subject-level pretraining exposure remains unresolved. REVE includes dataset-level overlap with the proposed MI benchmarks.",
+    "claim_ids": [
+      "claim_reve"
+    ],
+    "license": {
+      "checkpoint": "REVE Responsible Use License v1.0"
+    },
+    "version_or_snapshot": "dc2a075c287bb2f6c04ee5875bd79535a0f7dba6",
+    "evidence_paths": [
+      "reve_hf.json"
+    ],
+    "checkpoint": {
+      "filename": "model.safetensors",
+      "bytes": 276773456,
+      "sha256": "8ecc650619598748286c2457f81f5c6bd12e8bb59db44f7b02af1955c44de8fe",
+      "gated_at_audit": false
+    },
+    "input_contract": "200 Hz EEG; model-specific channel/patch scaling; REVE also requires 3D electrode positions",
+    "target_calibration": "task-specific probe/fine-tuning; not a universal semantic decoder",
+    "exposure_evidence": "source_manifest.json: reve_page; dataset-level only"
+  },
+  {
+    "id": "labram",
+    "name": "LaBraM base checkpoint",
+    "type": "model",
+    "official_url": "https://github.com/935963004/LaBraM",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Repository tree exposes the actual base checkpoint rather than only example loading code.",
+    "limitations": "No checkpoint was loaded; exact pretraining subject/session exclusion requires paper/checkpoint audit.",
+    "claim_ids": [
+      "claim_labram"
+    ],
+    "license": {
+      "repository": "MIT",
+      "checkpoint_specific": "no separate term verified"
+    },
+    "version_or_snapshot": "c431221e6cfd23dbfa9950e0180682fb322b0548",
+    "evidence_paths": [
+      "labram_tree.json"
+    ],
+    "checkpoint": {
+      "path": "checkpoints/labram-base.pth",
+      "bytes": 96612769,
+      "git_blob_sha": "221148b5af403e9178629bb61e94b2e7d89ef172"
+    },
+    "input_contract": "200 Hz EEG with repository-specific filtering, patches and scaling",
+    "target_calibration": "downstream head/fine-tuning"
+  },
+  {
+    "id": "narratives",
+    "name": "Narratives ds002345 v1.1.4",
+    "type": "dataset",
+    "official_url": "https://openneuro.org/datasets/ds002345/versions/1.1.4",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "sub-001 pieman run-1 sidecar, events and annex pointer inspected: TR 1.5 s; NIfTI payload advertised as 37,451,725 bytes.",
+    "limitations": "NIfTI not downloaded; 142-byte repository object is a pointer, not an image. Stimulus labels do not exhaust subjective meaning. Example files were inspected on a pinned moving-branch tree, not proven identical to release v1.1.4.",
+    "claim_ids": [
+      "claim_narratives"
+    ],
+    "license": "CC0 (dataset_description.json)",
+    "version_or_snapshot": "10.18112/openneuro.ds002345.v1.1.4; git tree 8a5af4022cdd78ed4263fc9b226c065e108bb24a",
+    "evidence_paths": [
+      "narratives_description.txt",
+      "narratives_example_metadata.txt"
+    ],
+    "species": "Homo sapiens"
+  },
+  {
+    "id": "nomad_data",
+    "name": "Longitudinal motor archive used by NoMAD",
+    "type": "dataset",
+    "official_url": "https://doi.org/10.5061/dryad.cvdncjt7n",
+    "verification_depth": "manifest",
+    "accessed_at": "2026-10-08",
+    "contribution": "Dryad version 257783 lists exact files, byte sizes, hashes and download endpoints.",
+    "limitations": "Archive originates with an earlier adaptation study; inclusion in a NoMAD paper does not make it a NoMAD checkpoint. Neural matrices were not inspected.",
+    "claim_ids": [
+      "claim_nomad_data"
+    ],
+    "license": "CC0-1.0",
+    "version_or_snapshot": "257783",
+    "evidence_paths": [
+      "nomad_dataset.json",
+      "dryad_files.json"
+    ],
+    "species": "macaque",
+    "selected_files": [
+      {
+        "name": "Chewie_CO_2016.7z",
+        "bytes": 587693180,
+        "sha256": "20608286d4938630f05ed9722b36f502095ee36d9d469284f91b2118384f5dc6",
+        "url": "https://datadryad.org/api/v2/files/2616080/download"
+      },
+      {
+        "name": "Jango_ISO_2015.7z",
+        "bytes": 4013619753,
+        "sha256": "9ec0fe7612820a06db11776b02c36df52c95bf365d620d8c9e489ffe63255530",
+        "url": "https://datadryad.org/api/v2/files/2616100/download"
+      }
+    ]
+  },
+  {
+    "id": "esbbal_data",
+    "name": "ESB-BAL synaptic response sample",
+    "type": "dataset",
+    "official_url": "https://github.com/camillegontier/data_analysis_ESBBAL",
+    "verification_depth": "sample",
+    "accessed_at": "2026-10-08",
+    "contribution": "Downloaded and parsed Fig6/Data/epscs_deltas_cell01.txt, an author-released two-column response/interval sample.",
+    "limitations": "Derived response table, not full voltage traces. Confirm sign, units and grouping against loading code before model fitting.",
+    "claim_ids": [
+      "claim_esbbal_data"
+    ],
+    "license": "MIT repository; retain author notice",
+    "version_or_snapshot": "365d80ff8cbf21392af5c9ef3b1855f980b11b59",
+    "evidence_paths": [
+      "esbbal_tree.json"
+    ],
+    "species": "Mus musculus",
+    "filename": "Fig6/Data/epscs_deltas_cell01.txt"
+  },
+  {
+    "id": "gbi",
+    "name": "Gao et al. ACE/GBI 2023",
+    "type": "method",
+    "official_url": "https://papers.neurips.cc/paper_files/paper/2023/hash/fdd565f63f49776bef620e0ce368a492-Abstract-Conference.html",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Already applies misspecification-aware inference to Allen intracellular recordings.",
+    "limitations": "Reproduction not executed; generalized posteriors depend on distance and temperature.",
+    "claim_ids": [
+      "claim_gbi"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": [
+      "gbi_tree.json"
+    ],
+    "exposure_evidence": "source_manifest.json: gbi_allen_extractor"
+  },
+  {
+    "id": "hier_glm",
+    "name": "Zdeblick et al. hierarchical cell-type GLMs 2023",
+    "type": "method",
+    "official_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011509",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Already uses shared cell-type structure to improve single-cell prediction on Allen recordings.",
+    "limitations": "Include as a close baseline; code and experiments not reproduced.",
+    "claim_ids": [
+      "claim_hier_glm"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  },
+  {
+    "id": "neural_eb",
+    "name": "Neural Empirical Bayes 2021",
+    "type": "method",
+    "official_url": "https://proceedings.mlr.press/v130/vandegar21a.html",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Source-distribution estimation for SBI is an established method direction.",
+    "limitations": "Not by itself evidence for our cell-transfer protocol.",
+    "claim_ids": [
+      "claim_neural_eb"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  },
+  {
+    "id": "hnn_sbi",
+    "name": "Tolley et al. HNN/SBI 2024",
+    "type": "method",
+    "official_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011108",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Documents biophysical cell/circuit-to-MEG/EEG SBI and inference diagnostics.",
+    "limitations": "Broader-scale comparison; actual OSF files and compute not inspected.",
+    "claim_ids": [
+      "claim_hnn_sbi"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  },
+  {
+    "id": "active_synapse",
+    "name": "Gontier et al. ESB-BAL 2023",
+    "type": "method",
+    "official_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011342",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Adaptive stimulus selection for synaptic characterization already has biological-recording evidence.",
+    "limitations": "Offline stimulus replay is not a new physical intervention.",
+    "claim_ids": [
+      "claim_active_synapse"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  },
+  {
+    "id": "gbi2026",
+    "name": "Sun et al. amortized generalized Bayes 2026",
+    "type": "method",
+    "official_url": "https://proceedings.mlr.press/v306/sun26ae.html",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "A current published method amortizes a tempered posterior family over observations and temperature.",
+    "limitations": "Do not conflate its powered-likelihood target with an arbitrary discrepancy posterior.",
+    "claim_ids": [
+      "claim_gbi2026"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  },
+  {
+    "id": "sbi",
+    "name": "sbi inference toolkit",
+    "type": "method",
+    "official_url": "https://sbi.readthedocs.io/en/latest/how_to_guide/16_sbc.html",
+    "verification_depth": "documentation",
+    "accessed_at": "2026-10-08",
+    "contribution": "Documents simulation-based calibration diagnostics.",
+    "limitations": "Calibration under a simulator does not validate that simulator against biology.",
+    "claim_ids": [
+      "claim_sbi"
+    ],
+    "license": null,
+    "version_or_snapshot": null,
+    "evidence_paths": []
+  }
+]

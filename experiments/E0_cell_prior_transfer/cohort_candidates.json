@@ -1,0 +1,333 @@
+{
+  "status": "provisional; raw QC and file sizes required before locking splits",
+  "selection": "one cell per distinct donor, Scnn1a-Tg3, VISp4, donor-sorted; development donor excluded",
+  "candidates": [
+    {
+      "specimen_id": 313861828,
+      "donor_id": 313401484,
+      "historical_lif_model_id": 566281602,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_313861828.json",
+      "noise1_sweeps": [
+        38,
+        40,
+        42
+      ],
+      "noise2_sweeps": [
+        39,
+        41
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 314900022,
+      "donor_id": 313403638,
+      "historical_lif_model_id": 496416429,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_314900022.json",
+      "noise1_sweeps": [
+        45,
+        47
+      ],
+      "noise2_sweeps": [
+        44,
+        46,
+        48
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 320207387,
+      "donor_id": 318293781,
+      "historical_lif_model_id": 566282497,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_320207387.json",
+      "noise1_sweeps": [
+        51,
+        53,
+        55
+      ],
+      "noise2_sweeps": [
+        52,
+        54,
+        56
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 323838579,
+      "donor_id": 322489588,
+      "historical_lif_model_id": 566283630,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_323838579.json",
+      "noise1_sweeps": [
+        57,
+        59,
+        61
+      ],
+      "noise2_sweeps": [
+        58,
+        60,
+        62
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 395785266,
+      "donor_id": 339692419,
+      "historical_lif_model_id": 566290497,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_395785266.json",
+      "noise1_sweeps": [
+        71,
+        73,
+        75,
+        77
+      ],
+      "noise2_sweeps": [
+        72,
+        74,
+        76,
+        78
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 469800845,
+      "donor_id": 418778101,
+      "historical_lif_model_id": 566300435,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_469800845.json",
+      "noise1_sweeps": [
+        50,
+        52,
+        54,
+        56
+      ],
+      "noise2_sweeps": [
+        51,
+        55,
+        57
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 470098860,
+      "donor_id": 418778127,
+      "historical_lif_model_id": 566302725,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_470098860.json",
+      "noise1_sweeps": [
+        51,
+        55
+      ],
+      "noise2_sweeps": [
+        50,
+        52,
+        54,
+        56
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 476129135,
+      "donor_id": 475849748,
+      "historical_lif_model_id": 566310933,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_476129135.json",
+      "noise1_sweeps": [
+        57,
+        59,
+        61
+      ],
+      "noise2_sweeps": [
+        56,
+        58,
+        60,
+        62
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 476218657,
+      "donor_id": 475849756,
+      "historical_lif_model_id": 566311427,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_476218657.json",
+      "noise1_sweeps": [
+        55,
+        57,
+        59
+      ],
+      "noise2_sweeps": [
+        58,
+        62
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 476266853,
+      "donor_id": 475849760,
+      "historical_lif_model_id": 566311688,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_476266853.json",
+      "noise1_sweeps": [
+        49,
+        51,
+        53,
+        55
+      ],
+      "noise2_sweeps": [
+        50,
+        52,
+        54,
+        56
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 476557750,
+      "donor_id": 475849784,
+      "historical_lif_model_id": 566311548,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_476557750.json",
+      "noise1_sweeps": [
+        46,
+        48,
+        50,
+        52
+      ],
+      "noise2_sweeps": [
+        49,
+        51,
+        53
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 486893033,
+      "donor_id": 486739772,
+      "historical_lif_model_id": 487245699,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_486893033.json",
+      "noise1_sweeps": [
+        47,
+        49,
+        51
+      ],
+      "noise2_sweeps": [
+        46,
+        48,
+        50,
+        52
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 500964358,
+      "donor_id": 500829886,
+      "historical_lif_model_id": 512189331,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_500964358.json",
+      "noise1_sweeps": [
+        56,
+        58,
+        60
+      ],
+      "noise2_sweeps": [
+        55,
+        57,
+        59,
+        61
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 501023852,
+      "donor_id": 500829902,
+      "historical_lif_model_id": 514791042,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_501023852.json",
+      "noise1_sweeps": [
+        66,
+        68
+      ],
+      "noise2_sweeps": [
+        67,
+        69,
+        73
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 513832252,
+      "donor_id": 512321708,
+      "historical_lif_model_id": 515019707,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_513832252.json",
+      "noise1_sweeps": [
+        59,
+        63,
+        65
+      ],
+      "noise2_sweeps": [
+        60,
+        62,
+        66
+      ],
+      "protocol_available": true
+    },
+    {
+      "specimen_id": 515202564,
+      "donor_id": 514342086,
+      "historical_lif_model_id": 515806246,
+      "region": "VISp4",
+      "genotype": "Scnn1a-Tg3-Cre/wt;Ai14(RCL-tdT)/wt",
+      "raw_qc": "not_inspected",
+      "metadata_evidence": "evidence/cohort_sweeps_515202564.json",
+      "noise1_sweeps": [
+        50,
+        52,
+        54,
+        56
+      ],
+      "noise2_sweeps": [
+        51,
+        53,
+        55,
+        57
+      ],
+      "protocol_available": true
+    }
+  ]
+}

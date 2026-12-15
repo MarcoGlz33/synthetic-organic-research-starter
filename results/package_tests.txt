@@ -1,0 +1,12 @@
+test_crps_known_distribution (test_integrity.ScientificIntegrity.test_crps_known_distribution) ... ok
+test_observed_nwb_contract (test_integrity.ScientificIntegrity.test_observed_nwb_contract) ... skipped 'Raw recording excluded from distributable; run fetch_sample.py first'
+test_passive_analytic_solution (test_integrity.ScientificIntegrity.test_passive_analytic_solution) ... ok
+test_registry_and_splits (test_integrity.ScientificIntegrity.test_registry_and_splits) ... ok
+test_reject_donor_leakage (test_integrity.ScientificIntegrity.test_reject_donor_leakage) ... ok
+test_reject_unsupported_direct_edge (test_integrity.ScientificIntegrity.test_reject_unsupported_direct_edge) ... ok
+test_spike_times_and_refractory (test_integrity.ScientificIntegrity.test_spike_times_and_refractory) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.065s
+
+OK (skipped=1)

@@ -1,0 +1,248 @@
+{
+  "status": "provisional_pending_raw_qc_and_budget; not an executed evaluation",
+  "rule": "SHA256(E0-v1:donor_id), first 8 source, next 4 development, last 4 pilot test",
+  "adapter_only_specimens": [
+    469803127,
+    464212183
+  ],
+  "groups": {
+    "source": [
+      {
+        "specimen_id": 469800845,
+        "donor_id": 418778101,
+        "calibration_sweeps": [
+          50,
+          52,
+          54,
+          56
+        ],
+        "prediction_sweeps": [
+          51,
+          55,
+          57
+        ]
+      },
+      {
+        "specimen_id": 486893033,
+        "donor_id": 486739772,
+        "calibration_sweeps": [
+          47,
+          49,
+          51
+        ],
+        "prediction_sweeps": [
+          46,
+          48,
+          50,
+          52
+        ]
+      },
+      {
+        "specimen_id": 476266853,
+        "donor_id": 475849760,
+        "calibration_sweeps": [
+          49,
+          51,
+          53,
+          55
+        ],
+        "prediction_sweeps": [
+          50,
+          52,
+          54,
+          56
+        ]
+      },
+      {
+        "specimen_id": 395785266,
+        "donor_id": 339692419,
+        "calibration_sweeps": [
+          71,
+          73,
+          75,
+          77
+        ],
+        "prediction_sweeps": [
+          72,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "specimen_id": 500964358,
+        "donor_id": 500829886,
+        "calibration_sweeps": [
+          56,
+          58,
+          60
+        ],
+        "prediction_sweeps": [
+          55,
+          57,
+          59,
+          61
+        ]
+      },
+      {
+        "specimen_id": 314900022,
+        "donor_id": 313403638,
+        "calibration_sweeps": [
+          45,
+          47
+        ],
+        "prediction_sweeps": [
+          44,
+          46,
+          48
+        ]
+      },
+      {
+        "specimen_id": 476557750,
+        "donor_id": 475849784,
+        "calibration_sweeps": [
+          46,
+          48,
+          50,
+          52
+        ],
+        "prediction_sweeps": [
+          49,
+          51,
+          53
+        ]
+      },
+      {
+        "specimen_id": 323838579,
+        "donor_id": 322489588,
+        "calibration_sweeps": [
+          57,
+          59,
+          61
+        ],
+        "prediction_sweeps": [
+          58,
+          60,
+          62
+        ]
+      }
+    ],
+    "development": [
+      {
+        "specimen_id": 501023852,
+        "donor_id": 500829902,
+        "calibration_sweeps": [
+          66,
+          68
+        ],
+        "prediction_sweeps": [
+          67,
+          69,
+          73
+        ]
+      },
+      {
+        "specimen_id": 476218657,
+        "donor_id": 475849756,
+        "calibration_sweeps": [
+          55,
+          57,
+          59
+        ],
+        "prediction_sweeps": [
+          58,
+          62
+        ]
+      },
+      {
+        "specimen_id": 513832252,
+        "donor_id": 512321708,
+        "calibration_sweeps": [
+          59,
+          63,
+          65
+        ],
+        "prediction_sweeps": [
+          60,
+          62,
+          66
+        ]
+      },
+      {
+        "specimen_id": 313861828,
+        "donor_id": 313401484,
+        "calibration_sweeps": [
+          38,
+          40,
+          42
+        ],
+        "prediction_sweeps": [
+          39,
+          41
+        ]
+      }
+    ],
+    "pilot_test": [
+      {
+        "specimen_id": 470098860,
+        "donor_id": 418778127,
+        "calibration_sweeps": [
+          51,
+          55
+        ],
+        "prediction_sweeps": [
+          50,
+          52,
+          54,
+          56
+        ]
+      },
+      {
+        "specimen_id": 476129135,
+        "donor_id": 475849748,
+        "calibration_sweeps": [
+          57,
+          59,
+          61
+        ],
+        "prediction_sweeps": [
+          56,
+          58,
+          60,
+          62
+        ]
+      },
+      {
+        "specimen_id": 515202564,
+        "donor_id": 514342086,
+        "calibration_sweeps": [
+          50,
+          52,
+          54,
+          56
+        ],
+        "prediction_sweeps": [
+          51,
+          53,
+          55,
+          57
+        ]
+      },
+      {
+        "specimen_id": 320207387,
+        "donor_id": 318293781,
+        "calibration_sweeps": [
+          51,
+          53,
+          55
+        ],
+        "prediction_sweeps": [
+          52,
+          54,
+          56
+        ]
+      }
+    ]
+  },
+  "test_status": "all biological waveforms untouched; available response metadata is not a performance result"
+}

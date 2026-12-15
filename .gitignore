@@ -1,0 +1,17 @@
+# Python environments (recreate from environments/requirements.txt)
+.venv/
+.venv-*/
+
+# Raw recordings are third-party data; fetch with scripts/fetch_sample.py
+data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS clutter
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini

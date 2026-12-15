@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "resource": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "type",
+        "official_url",
+        "verification_depth",
+        "claim_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "dataset",
+            "atlas",
+            "model",
+            "simulator",
+            "method",
+            "benchmark",
+            "standard",
+            "tutorial"
+          ]
+        },
+        "official_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verification_depth": {
+          "enum": [
+            "discovered",
+            "documentation",
+            "manifest",
+            "sample",
+            "executed"
+          ]
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "claim": {
+      "type": "object",
+      "required": [
+        "id",
+        "statement",
+        "status",
+        "source_url",
+        "checked_at",
+        "verification_action"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "documented_fact",
+            "published_result",
+            "inference",
+            "proposal",
+            "speculation",
+            "unverified"
+          ]
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "checked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "verification_action": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "connection": {
+      "type": "object",
+      "required": [
+        "id",
+        "source_resource_ids",
+        "target_resource_ids",
+        "operation",
+        "support",
+        "same_entity",
+        "evidence_claim_ids",
+        "validation_test"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_resource_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "target_resource_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "operation": {
+          "enum": [
+            "evidence_link",
+            "prior_transfer",
+            "representation_alignment",
+            "joint_training",
+            "validation"
+          ]
+        },
+        "support": {
+          "enum": [
+            "direct",
+            "plausible",
+            "speculative"
+          ]
+        },
+        "same_entity": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "evidence_claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "validation_test": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

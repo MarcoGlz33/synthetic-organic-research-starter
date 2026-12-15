@@ -1,0 +1,105 @@
+{
+  "url": "https://bossdb-open-data.s3.amazonaws.com/iarpa_microns/minnie/functional_data/foundation_model/foundational_model_weights_and_metadata_v1.zip",
+  "archive_size_bytes": 222243698,
+  "transferred_bytes": 496347,
+  "members": [
+    {
+      "name": "params_5_7.pt",
+      "uncompressed_bytes": 17352235,
+      "compressed_bytes": 16002035,
+      "crc32": 2317674815
+    },
+    {
+      "name": "params_6_2.pt",
+      "uncompressed_bytes": 17393899,
+      "compressed_bytes": 16041894,
+      "crc32": 1694771029
+    },
+    {
+      "name": "scans.csv",
+      "uncompressed_bytes": 577,
+      "compressed_bytes": 350,
+      "crc32": 1164658493
+    },
+    {
+      "name": "params_8_5.pt",
+      "uncompressed_bytes": 21116971,
+      "compressed_bytes": 19500413,
+      "crc32": 3077168542
+    },
+    {
+      "name": "params_6_4.pt",
+      "uncompressed_bytes": 17525483,
+      "compressed_bytes": 16164617,
+      "crc32": 1316548045
+    },
+    {
+      "name": "params_6_7.pt",
+      "uncompressed_bytes": 16828011,
+      "compressed_bytes": 15520117,
+      "crc32": 1023672208
+    },
+    {
+      "name": "params_7_3.pt",
+      "uncompressed_bytes": 18354475,
+      "compressed_bytes": 16933122,
+      "crc32": 3505393914
+    },
+    {
+      "name": "params_9_3.pt",
+      "uncompressed_bytes": 17007787,
+      "compressed_bytes": 15688325,
+      "crc32": 1106416224
+    },
+    {
+      "name": "params_4_7.pt",
+      "uncompressed_bytes": 16005547,
+      "compressed_bytes": 14757031,
+      "crc32": 2734125104
+    },
+    {
+      "name": "params_7_5.pt",
+      "uncompressed_bytes": 17469291,
+      "compressed_bytes": 16113536,
+      "crc32": 736492990
+    },
+    {
+      "name": "params_9_4.pt",
+      "uncompressed_bytes": 16761195,
+      "compressed_bytes": 15459938,
+      "crc32": 1498850272
+    },
+    {
+      "name": "params_5_6.pt",
+      "uncompressed_bytes": 18300395,
+      "compressed_bytes": 16881896,
+      "crc32": 1904831349
+    },
+    {
+      "name": "params_core.pt",
+      "uncompressed_bytes": 18456765,
+      "compressed_bytes": 16823401,
+      "crc32": 2163035461
+    },
+    {
+      "name": "params_6_6.pt",
+      "uncompressed_bytes": 17003627,
+      "compressed_bytes": 15679154,
+      "crc32": 3982495001
+    },
+    {
+      "name": "units.csv",
+      "uncompressed_bytes": 1431286,
+      "compressed_bytes": 494940,
+      "crc32": 2025764004
+    },
+    {
+      "name": "params_9_6.pt",
+      "uncompressed_bytes": 11071531,
+      "compressed_bytes": 10181289,
+      "crc32": 213726701
+    }
+  ],
+  "full_archive_hash_verified": false,
+  "checked_at": "2026-10-08"
+}

@@ -1,0 +1,4 @@
+# Keep LF line endings so the SHA256 values in PACKAGE_MANIFEST.json stay valid on every OS.
+* text=auto eol=lf
+*.nwb binary
+*.png binary

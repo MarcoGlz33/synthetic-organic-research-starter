@@ -1,0 +1,175 @@
+[
+  {
+    "id": "cell_model",
+    "source_resource_ids": [
+      "allen_dev"
+    ],
+    "target_resource_ids": [
+      "allen_glif"
+    ],
+    "operation": "evidence_link",
+    "support": "direct",
+    "same_entity": true,
+    "join_keys": [
+      "specimen_id"
+    ],
+    "species_scale_timebase": "Same mouse cell; intracellular current/voltage sampled at 200 kHz; historical model dt 50 microseconds.",
+    "mapping_required": "Current and voltage remain SI; model relative voltage requires El_reference and fitted coefficients",
+    "information_missing": "True channel mechanisms and target fit exposure",
+    "evidence_claim_ids": [
+      "claim_allen_dev",
+      "claim_allen_glif"
+    ],
+    "validation_test": "Check identity and timebase, then compare only exposure-compatible held-out stimuli",
+    "failure_criterion": "Incorrect specimen mapping, units or clock alignment; historical target exposure used in an allegedly clean arm."
+  },
+  {
+    "id": "source_prior",
+    "source_resource_ids": [
+      "allen_cohort"
+    ],
+    "target_resource_ids": [
+      "allen_cohort"
+    ],
+    "operation": "prior_transfer",
+    "support": "plausible",
+    "same_entity": false,
+    "join_keys": [
+      "donor_id exclusion",
+      "region/genotype covariates"
+    ],
+    "species_scale_timebase": "Different mouse cells and donors; VISp4 Scnn1a candidate cohort; adapter specimen is VISpm5; current-clamp sweeps, no cross-cell clock alignment.",
+    "mapping_required": "Source-only hierarchical prior within donor-disjoint cohort groups; exposed VISpm5 adapter cell is not a confirmatory target.",
+    "information_missing": "Individual conductances and generalization outside selected group",
+    "evidence_claim_ids": [
+      "claim_allen_cohort",
+      "claim_allen_dev"
+    ],
+    "validation_test": "Donor-disjoint calibration curves; final cohort targets from VISp4",
+    "failure_criterion": "No improvement over strongest matched baseline, or negative transfer undetected by prespecified predictive checks."
+  },
+  {
+    "id": "fnn_structure",
+    "source_resource_ids": [
+      "fnn"
+    ],
+    "target_resource_ids": [
+      "microns"
+    ],
+    "operation": "evidence_link",
+    "support": "plausible",
+    "same_entity": true,
+    "join_keys": [
+      "session",
+      "scan_idx",
+      "unit_id",
+      "versioned EM target mapping"
+    ],
+    "species_scale_timebase": "Same mouse cortical specimen for registered subset; video/calcium time series versus static nanometer-scale EM; actual match table pending.",
+    "mapping_required": "Inspected readout-to-unit join; actual structure registration still unqueried",
+    "information_missing": "Unmeasured weights, inputs and complete training exposure",
+    "evidence_claim_ids": [
+      "claim_fnn",
+      "claim_microns"
+    ],
+    "validation_test": "Verify composite joins and independent stimulus/structure ablation",
+    "failure_criterion": "Ambiguous/unversioned unit mapping or unmatched cells presented as registered evidence."
+  },
+  {
+    "id": "narrative_encoding",
+    "source_resource_ids": [
+      "narratives"
+    ],
+    "target_resource_ids": [
+      "fnn"
+    ],
+    "operation": "representation_alignment",
+    "support": "speculative",
+    "same_entity": false,
+    "join_keys": [
+      "none at neuron level"
+    ],
+    "species_scale_timebase": "Different species, human voxel BOLD (example TR 1.5 s) versus mouse calcium population prediction; no shared stimulus/task established.",
+    "mapping_required": "Would require a new cross-species/modality grounded objective",
+    "information_missing": "Shared subjects, cells, sensory task and observation physics",
+    "evidence_claim_ids": [
+      "claim_narratives",
+      "claim_fnn"
+    ],
+    "validation_test": "Do not implement as a direct join; establish a separate task first",
+    "failure_criterion": "No independently measurable common variable or reproducible cross-task transfer beyond stimulus confounds."
+  },
+  {
+    "id": "prior_baseline",
+    "source_resource_ids": [
+      "hier_glm"
+    ],
+    "target_resource_ids": [
+      "allen_cohort"
+    ],
+    "operation": "validation",
+    "support": "plausible",
+    "same_entity": null,
+    "join_keys": [
+      "candidate IDs and donor groups"
+    ],
+    "species_scale_timebase": "Mouse V1 intracellular current and spikes; per-cell temporal prediction; donor grouping rather than aligned clocks.",
+    "mapping_required": "Reimplement/reproduce a matched hierarchical comparator",
+    "information_missing": "Exact publication-to-selected-cohort overlap",
+    "evidence_claim_ids": [
+      "claim_hier_glm",
+      "claim_allen_cohort"
+    ],
+    "validation_test": "Check paper/code exposure and compare equal calibration budgets",
+    "failure_criterion": "Comparator uses less target evidence, different test stimuli or exposed target parameters."
+  },
+  {
+    "id": "gbi_baseline",
+    "source_resource_ids": [
+      "gbi"
+    ],
+    "target_resource_ids": [
+      "allen_cohort"
+    ],
+    "operation": "validation",
+    "support": "plausible",
+    "same_entity": null,
+    "join_keys": [
+      "specimen_id",
+      "stimulus protocol"
+    ],
+    "species_scale_timebase": "Mouse intracellular voltage/current; compare on exact target protocols and units; published fits do not supply biological truth.",
+    "mapping_required": "Reproduce reduced matched-budget baseline before large training",
+    "information_missing": "Published extractor does not establish all actual training exposure",
+    "evidence_claim_ids": [
+      "claim_gbi",
+      "claim_allen_cohort"
+    ],
+    "validation_test": "Exclude known-used specimens and report unresolved exposure",
+    "failure_criterion": "Simulation/task budgets are incomparable or held-out target evidence enters inference."
+  },
+  {
+    "id": "synaptic_active",
+    "source_resource_ids": [
+      "active_synapse"
+    ],
+    "target_resource_ids": [
+      "esbbal_data"
+    ],
+    "operation": "evidence_link",
+    "support": "direct",
+    "same_entity": null,
+    "join_keys": [
+      "Fig6 file names"
+    ],
+    "species_scale_timebase": "Mouse cerebellar mossy-fiber/granule-cell synaptic event data; per-event EPSCs and interstimulus timing; derived table rather than continuous raw trace.",
+    "mapping_required": "Verify published loader sign/unit transformations",
+    "information_missing": "Original raw voltage and identity metadata beyond named cell table",
+    "evidence_claim_ids": [
+      "claim_active_synapse",
+      "claim_esbbal_data"
+    ],
+    "validation_test": "Parse table and reproduce authors preprocessing before inference",
+    "failure_criterion": "Cannot resolve file/column/unit conventions or reproduce published preprocessing."
+  }
+]

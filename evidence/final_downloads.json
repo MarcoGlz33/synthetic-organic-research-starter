@@ -1,0 +1,13 @@
+[
+  {
+    "id": "esbbal_loader",
+    "url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/main1.jl",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 969,
+    "sha256": "06d143695a054cc82a42652e35b833f03a0adcb24fec1e9cf2dabeab6c909fc9",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/camillegontier/data_analysis_ESBBAL/main/Fig6/main1.jl",
+    "path": "evidence/esbbal_loader.txt"
+  }
+]

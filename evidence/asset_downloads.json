@@ -1,0 +1,192 @@
+[
+  {
+    "id": "allen_sweeps_469803127_v2",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq469803127%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 84418,
+    "sha256": "0771907da2f4f1ec5a0482e5a7cf13032abb793de13cfc32ffa7314a91e03271",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq469803127%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/allen_sweeps_469803127_v2.json"
+  },
+  {
+    "id": "allen_sweeps_464212183_v2",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq464212183%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 66908,
+    "sha256": "c602f6d922fc5701bee02691112df0cf02f0d7f220e9b8472bc5af1481d21382",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3AEphysSweep%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq464212183%5D%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/allen_sweeps_464212183_v2.json"
+  },
+  {
+    "id": "allen_specimen_469803127",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ASpecimen%2Crma%3A%3Acriteria%2C%5Bid%24eq469803127%5D%2Crma%3A%3Ainclude%2Cdonor%28organism%29%2Cstructure%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 2349,
+    "sha256": "479774590668e468430dc0bad7fa5935787d94d8f530ab4631c13dcf76835c91",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ASpecimen%2Crma%3A%3Acriteria%2C%5Bid%24eq469803127%5D%2Crma%3A%3Ainclude%2Cdonor%28organism%29%2Cstructure%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/allen_specimen_469803127.json"
+  },
+  {
+    "id": "allen_glif_config_566302806",
+    "url": "https://api.brain-map.org/api/v2/well_known_file_download/566321690",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1185,
+    "sha256": "f2af049a274280246ac44e9bf5d8e4ff2d5955542a59c90703454d9e5200a2b8",
+    "content_type": "application/json",
+    "final_url": "https://api.brain-map.org/api/v2/well_known_file_download/566321690",
+    "path": "evidence/allen_glif_config_566302806.json"
+  },
+  {
+    "id": "allen_models_464212183",
+    "url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ANeuronalModel%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq464212183%5D%2Crma%3A%3Ainclude%2Cwell_known_files%2Cneuronal_model_template%2Cspecimen%28ephys_result%28well_known_files%29%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 16967,
+    "sha256": "3b4f4d426506dc2e9088fb66903064dd7707b3945f56702e9e741229677d6cfc",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.brain-map.org/api/v2/data/query.json?criteria=model%3A%3ANeuronalModel%2Crma%3A%3Acriteria%2C%5Bspecimen_id%24eq464212183%5D%2Crma%3A%3Ainclude%2Cwell_known_files%2Cneuronal_model_template%2Cspecimen%28ephys_result%28well_known_files%29%29%2Crma%3A%3Aoptions%5Bnum_rows%24eqall%5D",
+    "path": "evidence/allen_models_464212183.json"
+  },
+  {
+    "id": "fnn_microns_init",
+    "url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/fnn/microns/__init__.py",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 4493,
+    "sha256": "668143ed93f5f479a772e6c097f58e5bdeb5e277af7fc106b920308cc0143f45",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/fnn/microns/__init__.py",
+    "path": "evidence/fnn_microns_init.txt"
+  },
+  {
+    "id": "fnn_microns_load",
+    "url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/fnn/microns/load.py",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1644,
+    "sha256": "1e33e4e0ed5e615066f32ee1572eb8bd015d3a60e541e91b1b32aab6afc52090",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/fnn/microns/load.py",
+    "path": "evidence/fnn_microns_load.txt"
+  },
+  {
+    "id": "fnn_download_demo",
+    "url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/demos/1%20-%20download_microns_digital_twin.ipynb",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 10515,
+    "sha256": "8b51933f21ae4f9d3d77c1aa3ab1417d92af38a47768a38a3fdb3c69e126ffd5",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/demos/1%20-%20download_microns_digital_twin.ipynb",
+    "path": "evidence/fnn_download_demo.txt"
+  },
+  {
+    "id": "fnn_use_demo",
+    "url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/demos/2%20-%20use_microns_digital_twin.ipynb",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 3920,
+    "sha256": "38cf1f029280de2dbbcedeb0a00d55721cfbd3179f8adde7cde65a3a8974dd55",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/cajal/fnn/8f34c6753bd818c8fcd1daa91499a057252bea7e/demos/2%20-%20use_microns_digital_twin.ipynb",
+    "path": "evidence/fnn_use_demo.txt"
+  },
+  {
+    "id": "cbramod_hf",
+    "url": "https://huggingface.co/api/models/weighting666/CBraMod?blobs=true",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 886,
+    "sha256": "b095c1911b9bce2ccb7ff8bc7a558cfb8b4c2735e1663ce87212be2cbf9d60f1",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://huggingface.co/api/models/weighting666/CBraMod?blobs=true",
+    "path": "evidence/cbramod_hf.json"
+  },
+  {
+    "id": "reve_hf",
+    "url": "https://huggingface.co/api/models/brain-bzh/reve-base?blobs=true",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 7858,
+    "sha256": "0e4bfb7326d516d4ef7a2e7565153b90274735243bb64fb85e118a60272bfc1a",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://huggingface.co/api/models/brain-bzh/reve-base?blobs=true",
+    "path": "evidence/reve_hf.json"
+  },
+  {
+    "id": "reve_readme",
+    "url": "https://huggingface.co/brain-bzh/reve-base/raw/main/README.md",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 6424,
+    "sha256": "45398279f723f2f1cfb4347cfb757fa30a497c8ca5826e389f7846003bed10ee",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://huggingface.co/brain-bzh/reve-base/raw/main/README.md",
+    "path": "evidence/reve_readme.txt"
+  },
+  {
+    "id": "cbramod_license",
+    "url": "https://raw.githubusercontent.com/wjq-learning/CBraMod/main/LICENSE",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 1068,
+    "sha256": "eb839b706e4d7219842e96d7dc33285844abc794292602deb3498be7b699537c",
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://raw.githubusercontent.com/wjq-learning/CBraMod/main/LICENSE",
+    "path": "evidence/cbramod_license.txt"
+  },
+  {
+    "id": "labram_tree",
+    "url": "https://api.github.com/repos/935963004/LaBraM/git/trees/main?recursive=1",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 7734,
+    "sha256": "7790a9dd85ba467ade7d0cec0881db631d62c9fcce5c3a750f1353dd1a802e6f",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.github.com/repos/935963004/LaBraM/git/trees/main?recursive=1",
+    "path": "evidence/labram_tree.json"
+  },
+  {
+    "id": "gbi_tree",
+    "url": "https://api.github.com/repos/mackelab/neuralgbi/git/trees/main?recursive=1",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 267016,
+    "sha256": "5d749289ef3dd5079165298e5a335779065daad313a36729e23f9501c8394b94",
+    "content_type": "application/json; charset=utf-8",
+    "final_url": "https://api.github.com/repos/mackelab/neuralgbi/git/trees/main?recursive=1",
+    "path": "evidence/gbi_tree.json"
+  },
+  {
+    "id": "gbi_paper",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/fdd565f63f49776bef620e0ce368a492-Paper-Conference.pdf",
+    "checked_at": "2026-10-08",
+    "status": "error",
+    "error": "ValueError: Metadata response exceeds 5 MB cap"
+  },
+  {
+    "id": "fnn_correction",
+    "url": "https://www.nature.com/articles/s41586-026-10457-z",
+    "checked_at": "2026-10-08",
+    "status": "downloaded",
+    "bytes": 283966,
+    "sha256": "ac6542c6f6cb0d9edf7d0e515d2ecd6cc40abd368348fbd5ba8739a015632890",
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.nature.com/articles/s41586-026-10457-z?error=cookies_not_supported&code=c098532b-e898-4819-b16c-482377abe459",
+    "path": "evidence/fnn_correction.txt"
+  },
+  {
+    "id": "nomad_dryad",
+    "url": "https://datadryad.org/api/v2/datasets/doi:10.5061/dryad.cvdncjt7n",
+    "checked_at": "2026-10-08",
+    "status": "error",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+]
