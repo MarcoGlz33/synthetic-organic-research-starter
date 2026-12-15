@@ -60,8 +60,17 @@ def simulate_stochastic_lif(
     noise,
     rng: np.random.Generator,
     initial_v: Optional[float] = None,
+    engine: str = "compiled",
 ) -> SimulationResult:
-    """One stochastic realisation of the adaptive LIF under ``noise``."""
+    """One stochastic realisation of the adaptive LIF under ``noise``.
+
+    engine="compiled" runs the OU recursion and time-stepping loop with numba (fitting
+    spec v1.1, A4); engine="python" is the reference implementation. Random numbers are
+    drawn by ``rng`` in the same order either way; for CurrentNoise the two engines are
+    tested to agree bit for bit.
+    """
+    if engine not in ("compiled", "python"):
+        raise ValueError(f"engine must be 'compiled' or 'python', got {engine!r}")
     if not isinstance(noise, (CurrentNoise, EscapeNoise)):
         raise TypeError("noise must be CurrentNoise or EscapeNoise")
     parameters.validate()
@@ -83,16 +92,35 @@ def simulate_stochastic_lif(
         eta = noise.sigma_a * np.sqrt(1 - rho * rho) * rng.standard_normal(n)
         # Stationary start, then the exact OU update.
         eta[0] = noise.sigma_a * rng.standard_normal()
-        for k in range(1, n):
-            eta[k] += rho * eta[k - 1]
-        drive = current + eta
         uniform = None
+        escape = (0.0, 1.0)
     elif isinstance(noise, EscapeNoise):
-        drive = current
+        eta = None
         uniform = rng.random(n)
+        escape = (noise.rate0_hz, noise.delta_v)
     else:
         raise TypeError("noise must be CurrentNoise or EscapeNoise")
 
+    if engine == "compiled":
+        kernel = _compiled()
+        if eta is not None:
+            kernel[0](eta, rho)
+            drive = current + eta
+            dummy = np.empty(0)
+        else:
+            drive = current
+            dummy = uniform
+        spikes = kernel[1](drive, v, a, dt_s, p.rest_v, p.resistance_ohm, p.threshold_v, p.reset_v,
+                           p.refractory_s, p.adaptation_increment_a, m_decay, a_decay,
+                           uniform is not None, dummy, escape[0], escape[1])
+        return SimulationResult(v, spikes, a)
+
+    if eta is not None:
+        for k in range(1, n):
+            eta[k] += rho * eta[k - 1]
+        drive = current + eta
+    else:
+        drive = current
     spikes = []
     refractory_until = -np.inf
     for k in range(n):
@@ -116,3 +144,53 @@ def simulate_stochastic_lif(
             a[k + 1] = decayed + p.adaptation_increment_a
             refractory_until = t + p.refractory_s
     return SimulationResult(v, np.asarray(spikes, dtype=np.float64), a)
+
+
+_KERNELS = None
+
+
+def _compiled():
+    """numba kernels, compiled on first use (cached on disk next to this module)."""
+    global _KERNELS
+    if _KERNELS is not None:
+        return _KERNELS
+    import math
+    from numba import njit
+
+    @njit(cache=True)
+    def ou(eta, rho):
+        for k in range(1, eta.size):
+            eta[k] += rho * eta[k - 1]
+
+    @njit(cache=True)
+    def loop(drive, v, a, dt_s, rest_v, r_ohm, thr, reset_v, refr, inc, m_decay, a_decay,
+             is_escape, uniform, rate0, delta_v):
+        n = drive.size
+        out = np.empty(n)
+        count = 0
+        refractory_until = -np.inf
+        for k in range(n):
+            decayed = a[k] * a_decay
+            if k * dt_s < refractory_until:
+                v[k + 1] = reset_v
+                a[k + 1] = decayed
+                continue
+            eq = rest_v + r_ohm * (drive[k] - a[k])
+            v[k + 1] = eq + (v[k] - eq) * m_decay
+            a[k + 1] = decayed
+            if is_escape:
+                hazard = rate0 * math.exp(min((v[k + 1] - thr) / delta_v, 50.0))
+                fired = uniform[k] < -math.expm1(-hazard * dt_s)
+            else:
+                fired = v[k + 1] >= thr
+            if fired:
+                t = (k + 1) * dt_s
+                out[count] = t
+                count += 1
+                v[k + 1] = reset_v
+                a[k + 1] = decayed + inc
+                refractory_until = t + refr
+        return out[:count].copy()
+
+    _KERNELS = (ou, loop)
+    return _KERNELS

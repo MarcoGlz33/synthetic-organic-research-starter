@@ -3,3 +3,6 @@
 # Download cost is recorded in evidence/e0a_download_ledger.json.
 -r requirements.txt
 matplotlib==3.11.2
+# E0b compiled simulator (fitting spec v1.1, A4).
+numba==0.68.1
+llvmlite==0.50.0

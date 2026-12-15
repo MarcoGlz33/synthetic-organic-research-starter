@@ -1,6 +1,6 @@
-# E0b fitting specification: proposed v1.1 amendments (not adopted)
+# E0b fitting specification: v1.1 amendments (adopted 2026-12-15)
 
-Status: proposal for the project owner, 2026-12-15. Section 7 step 1 (synthetic known-truth check) is doing its job: it shows that sections 3 and 4 of `e0b_fitting_spec.md` v1.0 cannot produce valid fits as written. Evidence comes from synthetic cells only, driven by development-cell stimuli; no cohort data was used. The scratch scripts that produced these numbers are `scratch/llnoise.py` and `scratch/llvariants.py`, outside the repository; the code under test is `src/e0b_fit.py`.
+Status: adopted by the project owner on 2026-12-15 and written into `e0b_fitting_spec.md` (section 10). This file keeps the evidence. It was written as a proposal the same day. Section 7 step 1 (synthetic known-truth check) is doing its job: it shows that sections 3 and 4 of `e0b_fitting_spec.md` v1.0 cannot produce valid fits as written. Evidence comes from synthetic cells only, driven by development-cell stimuli; no cohort data was used. The scratch scripts that produced these numbers are `scratch/llnoise.py` and `scratch/llvariants.py`, outside the repository; the code under test is `src/e0b_fit.py`.
 
 ## Findings
 

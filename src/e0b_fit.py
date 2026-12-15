@@ -1,4 +1,4 @@
-"""E0b fitting, as specified in experiments/E0_cell_prior_transfer/e0b_fitting_spec.md v1.0.
+"""E0b fitting, as specified in experiments/E0_cell_prior_transfer/e0b_fitting_spec.md v1.1.
 
 Pieces, by section of the specification:
   section 1  PARAMS, ParameterSpace: 7 free parameters with supports and inference
@@ -28,6 +28,7 @@ from typing import Callable, Dict, List, Optional, Sequence
 
 import numpy as np
 from scipy import stats
+from scipy.ndimage import gaussian_filter1d
 from scipy.signal import lfilter
 from scipy.special import gammaln, logsumexp
 
@@ -205,12 +206,16 @@ def fit_sweep_from_nwb(path, specimen_id, sweep_number, with_outcome=True, model
 
 @dataclass(frozen=True)
 class Settings:
-    """Numerical settings of e0b_fitting_spec.md v1.0 (sections 3 and 4)."""
-    n_particles: int = 2000
+    """Numerical settings of e0b_fitting_spec.md v1.1 (sections 3 and 4).
+
+    v1.1 changed: m_sims 8 -> 32 and smooth_sd_bins 0 -> 2 (A1), tempered on (A2),
+    n_particles 2000 -> 1000 (A3), arm left out of seeds (A5)."""
+    n_particles: int = 1000
     rounds: int = 4
     extra_rounds: int = 4
     ess_min: float = 200.0
-    m_sims: int = 8
+    m_sims: int = 32
+    smooth_sd_bins: float = 2.0  # Gaussian kernel SD in 20 ms bins (40 ms), before kappa shrinkage
     kappa: float = 1.0
     rate_floor: float = 1e-4
     mixture_components: int = 5
@@ -218,10 +223,11 @@ class Settings:
     ensemble: int = 200
     use_voltage: bool = True
     share_noise_across_arms: bool = True  # see seed_for
-    # Adaptive tempering of the proposal (NOT part of spec v1.0; proposed v1.1). When True, each
-    # round's mixture is fitted to weights of prior * L^beta / q with beta raised as far as keeps
-    # the tempered ESS at temper_ess_fraction * N; the posterior is the final beta = 1 round.
-    tempered: bool = False
+    # Adaptive tempering (v1.1, A2): each round's mixture is fitted to weights of
+    # prior * L^beta / q, with beta raised as far as keeps the tempered ESS at
+    # temper_ess_fraction * N; the posterior is the first round with beta = 1 and ESS >= ess_min.
+    # tempered=False reproduces the v1.0 sampler (kept for the record and tests).
+    tempered: bool = True
     temper_ess_fraction: float = 0.5
     max_tempered_rounds: int = 40
 
@@ -249,9 +255,15 @@ def simulate_counts(z, sweep: FitSweep, reps: int, seed: int, space=SPACE, reset
     return out
 
 
-def smoothed_rate(sim_counts, segment, kappa=1.0, floor=1e-4):
-    """lambda_b = (sum_m c_mb + kappa * rbar_s(b)) / (M + kappa), floored (spec section 3)."""
+def smoothed_rate(sim_counts, segment, kappa=1.0, floor=1e-4, smooth_sd_bins=0.0):
+    """lambda_b = (sum_m c~_mb + kappa * rbar_s(b)) / (M + kappa), floored (spec section 3).
+
+    c~ are the simulated counts, first smoothed along time with a Gaussian kernel of
+    smooth_sd_bins bins (v1.1 A1; 0 = v1.0, no smoothing). Smoothing preserves each
+    simulation's total count away from the ends (mode "nearest")."""
     sim = np.asarray(sim_counts, float)
+    if smooth_sd_bins > 0:
+        sim = gaussian_filter1d(sim, smooth_sd_bins, axis=1, mode="nearest")
     m = sim.shape[0]
     per_bin = sim.mean(0)
     seg = np.asarray(segment)
@@ -262,8 +274,8 @@ def smoothed_rate(sim_counts, segment, kappa=1.0, floor=1e-4):
     return np.maximum(lam, floor)
 
 
-def spike_loglik(sim_counts, observed, segment, kappa=1.0, floor=1e-4) -> float:
-    lam = smoothed_rate(sim_counts, segment, kappa, floor)
+def spike_loglik(sim_counts, observed, segment, kappa=1.0, floor=1e-4, smooth_sd_bins=0.0) -> float:
+    lam = smoothed_rate(sim_counts, segment, kappa, floor, smooth_sd_bins)
     y = np.asarray(observed, float)
     return float(np.sum(y * np.log(lam) - lam - gammaln(y + 1)))
 
@@ -310,7 +322,7 @@ def log_likelihood(z, sweeps: Sequence[FitSweep], settings: Settings, seed: int,
     total = 0.0
     for k, s in enumerate(sweeps):
         sim = simulate_counts(z, s, settings.m_sims, seed + 7919 * k, space)
-        total += spike_loglik(sim, s.counts, s.segment, settings.kappa, settings.rate_floor)
+        total += spike_loglik(sim, s.counts, s.segment, settings.kappa, settings.rate_floor, settings.smooth_sd_bins)
         if settings.use_voltage and s.v_obs_1khz is not None:
             total += voltage_loglik(z, s, space)
     return total
@@ -536,7 +548,7 @@ def pmc(prior, loglik_fn: Callable[[np.ndarray, int], np.ndarray], settings: Set
     r = 1
     while r < max_rounds:
         if settings.tempered:
-            if beta >= 1.0 and r >= settings.rounds and ess(logw) >= settings.ess_min:
+            if beta >= 1.0 and ess(logw) >= settings.ess_min:
                 break
         elif r >= settings.rounds and ess(logw) >= settings.ess_min:
             break

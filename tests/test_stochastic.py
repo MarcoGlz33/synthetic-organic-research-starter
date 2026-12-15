@@ -71,6 +71,37 @@ class EscapeNoiseCandidate(unittest.TestCase):
         self.assertTrue(np.all(np.diff(sto.spike_times_s) >= P.refractory_s))
 
 
+class CompiledEngine(unittest.TestCase):
+    """Fitting spec v1.1, A4: the compiled simulator must match the reference."""
+
+    def test_current_noise_bit_for_bit(self):
+        rng = np.random.default_rng(20)
+        for trial in range(6):
+            p = AdaptiveLIFParameters(tau_m_s=rng.uniform(0.005, 0.08), resistance_ohm=rng.uniform(50e6, 800e6),
+                                      rest_v=-0.075, threshold_v=-0.075 + rng.uniform(0.01, 0.04),
+                                      reset_v=-0.075, refractory_s=0.002, tau_a_s=rng.uniform(0.02, 0.5),
+                                      adaptation_increment_a=rng.uniform(0, 200e-12))
+            noise = CurrentNoise(rng.uniform(0, 80e-12), 0.005)
+            i = drive(seed=trial)
+            ref = simulate_stochastic_lif(i, DT, p, noise, np.random.default_rng(trial), engine="python")
+            com = simulate_stochastic_lif(i, DT, p, noise, np.random.default_rng(trial), engine="compiled")
+            with self.subTest(trial=trial):
+                np.testing.assert_array_equal(com.spike_times_s, ref.spike_times_s)
+                np.testing.assert_array_equal(com.voltage_v, ref.voltage_v)
+                np.testing.assert_array_equal(com.adaptation_a, ref.adaptation_a)
+
+    def test_escape_noise_matches(self):
+        noise = EscapeNoise(delta_v=2e-3)
+        ref = simulate_stochastic_lif(drive(), DT, P, noise, np.random.default_rng(8), engine="python")
+        com = simulate_stochastic_lif(drive(), DT, P, noise, np.random.default_rng(8), engine="compiled")
+        np.testing.assert_array_equal(com.spike_times_s, ref.spike_times_s)
+        np.testing.assert_allclose(com.voltage_v, ref.voltage_v, rtol=0, atol=1e-15)
+
+    def test_rejects_unknown_engine(self):
+        with self.assertRaises(ValueError):
+            simulate_stochastic_lif(drive(), DT, P, CurrentNoise(0.0), np.random.default_rng(0), engine="gpu")
+
+
 class Validation(unittest.TestCase):
     def test_rejects_bad_noise(self):
         for noise in (CurrentNoise(-1e-12), CurrentNoise(1e-12, 0.0), EscapeNoise(0.0), EscapeNoise(1e-3, -1.0)):

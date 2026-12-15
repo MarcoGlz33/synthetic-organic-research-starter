@@ -101,6 +101,20 @@ class Likelihood(unittest.TestCase):
         np.testing.assert_allclose(lam, [(0 + 0.5) / 3, (2 + 0.5) / 3, (0 + 0.5) / 3, (2 + 0.5) / 3])
         self.assertTrue(np.all(F.smoothed_rate(np.zeros((8, 3)), [0, 0, 0]) == 1e-4))
 
+    def test_v1_1_defaults(self):
+        s = F.Settings()
+        self.assertEqual((s.n_particles, s.m_sims, s.smooth_sd_bins, s.kappa, s.tempered, s.ensemble),
+                         (1000, 32, 2.0, 1.0, True, 200))
+
+    def test_smoothing_spreads_but_keeps_mass(self):
+        sim = np.zeros((2, 40)); sim[:, 20] = 1
+        seg = np.zeros(40, int)
+        raw = F.smoothed_rate(sim, seg, kappa=0.0, floor=0.0)
+        sm = F.smoothed_rate(sim, seg, kappa=0.0, floor=0.0, smooth_sd_bins=2.0)
+        self.assertAlmostEqual(sm.sum(), raw.sum())
+        self.assertLess(sm.max(), raw.max())
+        self.assertGreater(sm[18], 0)
+
     def test_spike_loglik_is_poisson(self):
         sim = np.tile([1, 2, 0], (8, 1))
         y = np.array([0, 3, 1])
@@ -158,7 +172,7 @@ class Inference(unittest.TestCase):
         # Spec v1.0 section 4 as written: on a 7-D posterior 1/20 of the support wide,
         # the final ESS stays far below 200, so the fit must be reported as failed.
         _, _, ll = self._toy(20)
-        res = F.pmc(F.WeakPrior(), ll, F.Settings(n_particles=1500), seed=5)
+        res = F.pmc(F.WeakPrior(), ll, F.Settings(n_particles=1500, tempered=False), seed=5)
         self.assertLess(res.ess, 200)
         self.assertFalse(res.converged)
 

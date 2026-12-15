@@ -41,6 +41,21 @@
       "bytes": 918684762,
       "files_manifest": "evidence/cohort_raw_downloads.json",
       "bytes_note": "Every file matched its expected size exactly; no failed or partial transfers."
+    },
+    {
+      "date": "2026-12-15",
+      "purpose": "numba for the compiled E0b simulator (fitting spec v1.1, amendment A4); pip download to F:, then offline install with numpy pinned at 2.3.5",
+      "bytes": 44698376,
+      "files": {
+        "numba-0.68.1-cp312-cp312-win_amd64.whl": 2832823,
+        "llvmlite-0.50.0-cp312-cp312-win_amd64.whl": 41865553
+      },
+      "sha256": {
+        "llvmlite-0.50.0-cp312-cp312-win_amd64.whl": "c20595cc3a76e3c85140fdafbf9246c732ddf8e0e646ba2f4e4881f87567300d",
+        "numba-0.68.1-cp312-cp312-win_amd64.whl": "6d115039768cc2eb3cc99b32355ca507e1bbc653eca5492c83ab6399f218df27"
+      },
+      "bytes_note": "numpy-2.3.5 wheel (12,782,922 bytes) was also fetched by the resolver but not installed (already present); counted here as download cost.",
+      "bytes_including_numpy_wheel": 57481298
     }
   ],
   "measured_total_bytes": 952079835
