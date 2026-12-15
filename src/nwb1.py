@@ -24,6 +24,15 @@ class Sweep:
 def text(value):
     return value.decode() if isinstance(value,bytes) else str(value)
 
+def _check_scaling(dataset,sweep_number):
+    # Audited files store SI values with conversion 1 and offset 0. Specimen
+    # 395785266 stores amperes with conversion 1e-12 (Allen's stated amplitude
+    # matches the raw values), so applying the attribute would be wrong there.
+    # Refuse anything unaudited instead of guessing.
+    conv=float(dataset.attrs.get('conversion',1.0));off=float(dataset.attrs.get('offset',0.0))
+    if conv!=1.0 or off!=0.0:
+        raise ValueError(f'Sweep {sweep_number}: unaudited scaling (conversion={conv}, offset={off}); inspect before use')
+
 def read_sweep(path,sweep_number,expected_specimen=None):
     with h5py.File(path,'r') as f:
         version=text(f['nwb_version'][()])
@@ -43,6 +52,7 @@ def read_sweep(path,sweep_number,expected_specimen=None):
         lo=int(epoch['stimulus/idx_start'][()]);n=int(epoch['stimulus/count'][()])
         if lo!=int(epoch['response/idx_start'][()]) or n!=int(epoch['response/count'][()]):raise ValueError('Epoch mismatch')
         if not 0<=lo<lo+n<=a['data'].shape[0]:raise ValueError('Invalid epoch')
+        for g in (a,b):_check_scaling(g['data'],sweep_number)
         def convert(g):
             d=g['data'];return np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
         current,voltage=convert(a),convert(b)
@@ -87,3 +97,26 @@ def read_sweep_settings(path,sweep_number,expected_specimen=None):
         if text(bridge.attrs['unit'])!='Ohms':raise ValueError('Unexpected bridge-balance unit')
         return SweepSettings(int(sweep_number),sid,bias_a,float(b['initial_access_resistance'][()]),
                              float(b['seal'][()]),float(bridge[()]),float(b['starting_time'][()]))
+
+def read_stimulus(path,sweep_number,expected_specimen=None):
+    """Stimulus current (A), bias current (A) and sampling rate for a sweep.
+
+    Opens only the stimulus series and the acquisition settings; the recorded
+    voltage dataset is never read. Returns (stimulus_a, bias_a, rate_hz, name)."""
+    with h5py.File(path,'r') as f:
+        version=text(f['nwb_version'][()])
+        if version!='NWB-1.0.5':
+            raise ValueError(f'Unaudited NWB version {version}; inspect before adapting')
+        sid=int(text(f['general/aibs_specimen_id'][()]))
+        if expected_specimen is not None and sid!=expected_specimen:raise ValueError('Specimen mismatch')
+        a=f[f'stimulus/presentation/Sweep_{sweep_number}']
+        b=f[f'acquisition/timeseries/Sweep_{sweep_number}']
+        if text(a['data'].attrs['unit'])!='Amps':raise ValueError('Unexpected units')
+        if 'bias_current' not in b:raise ValueError(f'Sweep {sweep_number} has no bias_current; total current is undefined')
+        bias=b['bias_current']
+        if text(bias.attrs['unit'])!='Amps':raise ValueError('Unexpected bias-current unit')
+        d=a['data']
+        _check_scaling(d,sweep_number)
+        stim=np.asarray(d[:],dtype=np.float64)*float(d.attrs.get('conversion',1.0))+float(d.attrs.get('offset',0.0))
+        if not np.isfinite(stim).all():raise ValueError('Nonfinite stimulus')
+        return stim,float(bias[()]),float(a['starting_time'].attrs['rate']),text(a['aibs_stimulus_name'][()])

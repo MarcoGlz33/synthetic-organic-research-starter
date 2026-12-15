@@ -1,0 +1,2113 @@
+{
+  "checked": 15,
+  "problems": [
+    "395785266 sweep 72: Sweep 72: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
+    "395785266 sweep 73: Sweep 73: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
+    "395785266 sweep 74: Sweep 74: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
+    "395785266 sweep 75: Sweep 75: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
+    "395785266 sweep 76: Sweep 76: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use",
+    "395785266 sweep 78: Sweep 78: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+  ],
+  "cells": {
+    "469800845": {
+      "group": "source",
+      "sweeps": {
+        "50": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -75.11796046300034,
+          "stimulus_sha256": "55a7becaa16df406758d6e177d2086b52c9c979e390a5610f52fceab43ff3335",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.0002042717277,
+            99.99992283663342,
+            150.00007760154753
+          ]
+        },
+        "51": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -93.04813169963566,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        },
+        "52": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -93.04813169963566,
+          "stimulus_sha256": "55a7becaa16df406758d6e177d2086b52c9c979e390a5610f52fceab43ff3335",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.0002042717277,
+            99.99992283663342,
+            150.00007760154753
+          ]
+        },
+        "55": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -93.04813169963566,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        },
+        "57": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -93.04813169963566,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "486893033": {
+      "group": "source",
+      "sweeps": {
+        "46": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -15.082383258979704,
+          "stimulus_sha256": "e3fe5cd115e24f8c11ede108d89fd9f428cfb7b51f68382a5e6991b5c387b532",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99996742230609,
+            80.00010162311291,
+            119.99987473122752
+          ]
+        },
+        "47": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -22.0532325040379,
+          "stimulus_sha256": "aadc8165cd0938612d7bcf2db4cf43e0ffa316457fa09ec9ccdf34287aef39be",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            40.000214896421944,
+            80.00003098357702,
+            119.99988843023475
+          ]
+        },
+        "48": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -21.419518936305337,
+          "stimulus_sha256": "e3fe5cd115e24f8c11ede108d89fd9f428cfb7b51f68382a5e6991b5c387b532",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99996742230609,
+            80.00010162311291,
+            119.99987473122752
+          ]
+        },
+        "49": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -21.419518936305337,
+          "stimulus_sha256": "aadc8165cd0938612d7bcf2db4cf43e0ffa316457fa09ec9ccdf34287aef39be",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            40.000214896421944,
+            80.00003098357702,
+            119.99988843023475
+          ]
+        },
+        "50": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -21.419518936305337,
+          "stimulus_sha256": "e3fe5cd115e24f8c11ede108d89fd9f428cfb7b51f68382a5e6991b5c387b532",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99996742230609,
+            80.00010162311291,
+            119.99987473122752
+          ]
+        },
+        "52": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -22.243346053940627,
+          "stimulus_sha256": "e3fe5cd115e24f8c11ede108d89fd9f428cfb7b51f68382a5e6991b5c387b532",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99996742230609,
+            80.00010162311291,
+            119.99987473122752
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "476266853": {
+      "group": "source",
+      "sweeps": {
+        "49": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -2.8310789042945705,
+          "stimulus_sha256": "53bb717dbec427de8a3dbda02fe6c68adb60521937916b02bf2eedd02d164e1e",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            90.00011040323497,
+            180.00005131437598,
+            270.0001278912317
+          ]
+        },
+        "50": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -2.8310789042945705,
+          "stimulus_sha256": "09adf2c58a332ac110470de6fd7ebf727db0b31f4f1223f5f4cc2e1b32a33a11",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            89.9998810088669,
+            180.00007574806023,
+            270.0000090861271
+          ]
+        },
+        "51": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -9.499842752724863,
+          "stimulus_sha256": "53bb717dbec427de8a3dbda02fe6c68adb60521937916b02bf2eedd02d164e1e",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            90.00011040323497,
+            180.00005131437598,
+            270.0001278912317
+          ]
+        },
+        "52": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -13.274614914238203,
+          "stimulus_sha256": "09adf2c58a332ac110470de6fd7ebf727db0b31f4f1223f5f4cc2e1b32a33a11",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            89.9998810088669,
+            180.00007574806023,
+            270.0000090861271
+          ]
+        },
+        "54": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -13.274614914238203,
+          "stimulus_sha256": "09adf2c58a332ac110470de6fd7ebf727db0b31f4f1223f5f4cc2e1b32a33a11",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            89.9998810088669,
+            180.00007574806023,
+            270.0000090861271
+          ]
+        },
+        "56": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -16.797735077900278,
+          "stimulus_sha256": "09adf2c58a332ac110470de6fd7ebf727db0b31f4f1223f5f4cc2e1b32a33a11",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            89.9998810088669,
+            180.00007574806023,
+            270.0000090861271
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "395785266": {
+      "group": "source",
+      "sweeps": {
+        "72": {
+          "ok": false,
+          "error": "Sweep 72: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        },
+        "73": {
+          "ok": false,
+          "error": "Sweep 73: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        },
+        "74": {
+          "ok": false,
+          "error": "Sweep 74: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        },
+        "75": {
+          "ok": false,
+          "error": "Sweep 75: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        },
+        "76": {
+          "ok": false,
+          "error": "Sweep 76: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        },
+        "78": {
+          "ok": false,
+          "error": "Sweep 78: unaudited scaling (conversion=1e-12, offset=0.0); inspect before use"
+        }
+      },
+      "family_stimulus_identical": {}
+    },
+    "500964358": {
+      "group": "source",
+      "sweeps": {
+        "55": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -11.72370187041416,
+          "stimulus_sha256": "d72b56039a7d4f8f80117cbf780c2d79da75b452e895a4235b122d686e36a451",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00012476851946,
+            120.00001202328025,
+            180.00001924756148
+          ]
+        },
+        "56": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -9.632445882590268,
+          "stimulus_sha256": "4c211b152fc2e6f197e4e55818e80e6e2e403cc6d49643453e0241e7a1d3fcb7",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00013976617535,
+            119.99980453369919,
+            180.00010178001457
+          ]
+        },
+        "57": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -11.72370187041416,
+          "stimulus_sha256": "d72b56039a7d4f8f80117cbf780c2d79da75b452e895a4235b122d686e36a451",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00012476851946,
+            120.00001202328025,
+            180.00001924756148
+          ]
+        },
+        "58": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -14.195184090681767,
+          "stimulus_sha256": "4c211b152fc2e6f197e4e55818e80e6e2e403cc6d49643453e0241e7a1d3fcb7",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00013976617535,
+            119.99980453369919,
+            180.00010178001457
+          ]
+        },
+        "59": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -14.195184090681767,
+          "stimulus_sha256": "d72b56039a7d4f8f80117cbf780c2d79da75b452e895a4235b122d686e36a451",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00012476851946,
+            120.00001202328025,
+            180.00001924756148
+          ]
+        },
+        "61": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -16.983523962177394,
+          "stimulus_sha256": "d72b56039a7d4f8f80117cbf780c2d79da75b452e895a4235b122d686e36a451",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            60.00012476851946,
+            120.00001202328025,
+            180.00001924756148
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "314900022": {
+      "group": "source",
+      "sweeps": {
+        "44": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -3.007037977995064,
+          "stimulus_sha256": "460e25a57781e5ea51e592260ef9c9dc0c3b16b37ada007e5dd30d3c977b8114",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756257755372,
+            60.000091227779826,
+            89.9998880474033
+          ]
+        },
+        "45": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -3.007037977995064,
+          "stimulus_sha256": "7a7d71ae1f6b3035d2718e2d17d4b69e6f497e74d17c8948a5152606023143e9",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            30.000372492188646,
+            60.00015811033835,
+            90.00011747943223
+          ]
+        },
+        "47": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -14.971210035574778,
+          "stimulus_sha256": "7a7d71ae1f6b3035d2718e2d17d4b69e6f497e74d17c8948a5152606023143e9",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            30.000372492188646,
+            60.00015811033835,
+            90.00011747943223
+          ]
+        },
+        "48": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -12.987844306977525,
+          "stimulus_sha256": "460e25a57781e5ea51e592260ef9c9dc0c3b16b37ada007e5dd30d3c977b8114",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756257755372,
+            60.000091227779826,
+            89.9998880474033
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "476557750": {
+      "group": "source",
+      "sweeps": {
+        "46": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -5.513308126009475,
+          "stimulus_sha256": "5817f770cc3f4d58b49673808e74725aac815f55c92c64420f3fc479eb70deb0",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            65.00004923635713,
+            130.0001545458118,
+            194.99997687077996
+          ]
+        },
+        "48": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 0.3168567838662817,
+          "stimulus_sha256": "5817f770cc3f4d58b49673808e74725aac815f55c92c64420f3fc479eb70deb0",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            65.00004923635713,
+            130.0001545458118,
+            194.99997687077996
+          ]
+        },
+        "49": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 4.435994974127944,
+          "stimulus_sha256": "04416a846cd0ab1c52fe570cd7d5e0374afc1bc1e3095e238d6181a8ce180f51",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            64.99996176996883,
+            129.9999714942518,
+            194.9999262210525
+          ]
+        },
+        "51": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 1.394169827327596,
+          "stimulus_sha256": "04416a846cd0ab1c52fe570cd7d5e0374afc1bc1e3095e238d6181a8ce180f51",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            64.99996176996883,
+            129.9999714942518,
+            194.9999262210525
+          ]
+        },
+        "53": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 5.133079725161416,
+          "stimulus_sha256": "04416a846cd0ab1c52fe570cd7d5e0374afc1bc1e3095e238d6181a8ce180f51",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            64.99996176996883,
+            129.9999714942518,
+            194.9999262210525
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "323838579": {
+      "group": "source",
+      "sweeps": {
+        "57": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -55.02239289190136,
+          "stimulus_sha256": "32c2f27561e6b3b6d51efd48f273feb62f70f8c8269d9056b3eddffc57f30b3b",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00003121948207,
+            159.99990117351868,
+            239.99988049659694
+          ]
+        },
+        "58": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -50.03198896846861,
+          "stimulus_sha256": "c5c12cef7343651215644852397a8b22ca10bab87cc98abff084db96d03af6d2",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00010181825195,
+            160.00012867285753,
+            239.99991048524737
+          ]
+        },
+        "59": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -44.977608443241834,
+          "stimulus_sha256": "32c2f27561e6b3b6d51efd48f273feb62f70f8c8269d9056b3eddffc57f30b3b",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00003121948207,
+            159.99990117351868,
+            239.99988049659694
+          ]
+        },
+        "60": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -44.977608443241834,
+          "stimulus_sha256": "c5c12cef7343651215644852397a8b22ca10bab87cc98abff084db96d03af6d2",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00010181825195,
+            160.00012867285753,
+            239.99991048524737
+          ]
+        },
+        "62": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -39.98720451980908,
+          "stimulus_sha256": "c5c12cef7343651215644852397a8b22ca10bab87cc98abff084db96d03af6d2",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00010181825195,
+            160.00012867285753,
+            239.99991048524737
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "501023852": {
+      "group": "development",
+      "sweeps": {
+        "66": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -20.572507239413618,
+          "stimulus_sha256": "364df5d7cc268d707cef53009f8cc6fe28578e7ad08c1d6cffa679e4776fac87",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            79.99993214317935,
+            159.99999676538647,
+            239.99983907618815
+          ]
+        },
+        "67": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -20.572507239413618,
+          "stimulus_sha256": "14086df3b65f198028d602e91b4374e45fa64907a05fc09a54a39b12be9afb25",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00019715015405,
+            159.999934323668,
+            239.99981646649627
+          ]
+        },
+        "68": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -20.572507239413618,
+          "stimulus_sha256": "364df5d7cc268d707cef53009f8cc6fe28578e7ad08c1d6cffa679e4776fac87",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            79.99993214317935,
+            159.99999676538647,
+            239.99983907618815
+          ]
+        },
+        "69": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -20.572507239413618,
+          "stimulus_sha256": "14086df3b65f198028d602e91b4374e45fa64907a05fc09a54a39b12be9afb25",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00019715015405,
+            159.999934323668,
+            239.99981646649627
+          ]
+        },
+        "73": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -54.671281390916704,
+          "stimulus_sha256": "14086df3b65f198028d602e91b4374e45fa64907a05fc09a54a39b12be9afb25",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            80.00019715015405,
+            159.999934323668,
+            239.99981646649627
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "476218657": {
+      "group": "development",
+      "sweeps": {
+        "55": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -20.38376932522734,
+          "stimulus_sha256": "5c97f20ad23eac9f17c7ce1d696f67532aadd97b8aa1d94b7182f0a881946156",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            99.99992283663342,
+            200.0001199875881,
+            299.9998789884883
+          ]
+        },
+        "57": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -11.009751270385504,
+          "stimulus_sha256": "5c97f20ad23eac9f17c7ce1d696f67532aadd97b8aa1d94b7182f0a881946156",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            99.99992283663342,
+            200.0001199875881,
+            299.9998789884883
+          ]
+        },
+        "58": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -11.009751270385504,
+          "stimulus_sha256": "2799b6f03534110a4782339eb304f5ef2e68f5f30b5de57b37f5ab16ab1ba5c6",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            99.99984966365533,
+            200.0000293475232,
+            299.9999665071612
+          ]
+        },
+        "62": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -3.900597726758104,
+          "stimulus_sha256": "2799b6f03534110a4782339eb304f5ef2e68f5f30b5de57b37f5ab16ab1ba5c6",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            99.99984966365533,
+            200.0000293475232,
+            299.9999665071612
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "513832252": {
+      "group": "development",
+      "sweeps": {
+        "59": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -1.1142061665664338,
+          "stimulus_sha256": "615bcfded6e62e7fb2f4371927156e5500ce51ea5da1fb65d73e61e320e96b77",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            40.000197325459894,
+            79.99993214317935,
+            119.99980953386613
+          ]
+        },
+        "60": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -10.95635995124189,
+          "stimulus_sha256": "bb87fe72f844f2f43bbf856220767eced7a7ded3e8263c7d003f59990d68ad81",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99999234009094,
+            80.00019715015405,
+            120.00001452322495
+          ]
+        },
+        "62": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -23.088827724726535,
+          "stimulus_sha256": "bb87fe72f844f2f43bbf856220767eced7a7ded3e8263c7d003f59990d68ad81",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99999234009094,
+            80.00019715015405,
+            120.00001452322495
+          ]
+        },
+        "63": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -18.44630177771922,
+          "stimulus_sha256": "615bcfded6e62e7fb2f4371927156e5500ce51ea5da1fb65d73e61e320e96b77",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            40.000197325459894,
+            79.99993214317935,
+            119.99980953386613
+          ]
+        },
+        "66": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -27.29805097245741,
+          "stimulus_sha256": "bb87fe72f844f2f43bbf856220767eced7a7ded3e8263c7d003f59990d68ad81",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            39.99999234009094,
+            80.00019715015405,
+            120.00001452322495
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    },
+    "313861828": {
+      "group": "development",
+      "sweeps": {
+        "39": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 10.02785528225747,
+          "stimulus_sha256": "e4550505e296174fd114c9c6d69272a03f18817298c0ac052a34b8bff0a71744",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            35.00029749694926,
+            69.99983997304366,
+            104.99990798603503
+          ]
+        },
+        "41": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 5.013927641128735,
+          "stimulus_sha256": "e4550505e296174fd114c9c6d69272a03f18817298c0ac052a34b8bff0a71744",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            35.00029749694926,
+            69.99983997304366,
+            104.99990798603503
+          ]
+        },
+        "42": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 5.013927641128735,
+          "stimulus_sha256": "5c0cbe6752a02f1fcd9f0d57d3369edf03e1d3d18779df7f7d466ccc0f1d1f23",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            35.00003559573673,
+            69.9998543611871,
+            105.00007299575968
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "470098860": {
+      "group": "pilot_test",
+      "sweeps": {
+        "50": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -18.937939758045808,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        },
+        "51": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -15.86692235933107,
+          "stimulus_sha256": "55a7becaa16df406758d6e177d2086b52c9c979e390a5610f52fceab43ff3335",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.0002042717277,
+            99.99992283663342,
+            150.00007760154753
+          ]
+        },
+        "52": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -11.77223162701635,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        },
+        "54": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -9.724888429263334,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        },
+        "55": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -13.627638947855125,
+          "stimulus_sha256": "55a7becaa16df406758d6e177d2086b52c9c979e390a5610f52fceab43ff3335",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.0002042717277,
+            99.99992283663342,
+            150.00007760154753
+          ]
+        },
+        "56": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": -13.115802714736002,
+          "stimulus_sha256": "9763559c43b1c32b08485933ddc28bc182c03b7a00adb45d802d0118b3ab8339",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00012862900645,
+            99.99984966365533,
+            150.00004077798252
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "476129135": {
+      "group": "pilot_test",
+      "sweeps": {
+        "56": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 16.231519600617972,
+          "stimulus_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756196953314,
+            60.00009120878461,
+            89.99988788392295
+          ]
+        },
+        "57": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 12.582573004349396,
+          "stimulus_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            30.00037246728669,
+            60.000158061488534,
+            90.00011727822167
+          ]
+        },
+        "58": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 12.582573004349396,
+          "stimulus_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756196953314,
+            60.00009120878461,
+            89.99988788392295
+          ]
+        },
+        "59": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 12.582573004349396,
+          "stimulus_sha256": "736578f4d100a97856f6e4d9a56a1d434bb64e2dda3ba6eeb659c3ad21cf634d",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            30.00037246728669,
+            60.000158061488534,
+            90.00011727822167
+          ]
+        },
+        "60": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 12.582573004349396,
+          "stimulus_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756196953314,
+            60.00009120878461,
+            89.99988788392295
+          ]
+        },
+        "62": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 200000.0,
+          "bias_pa": 3.2085562505501652,
+          "stimulus_sha256": "84a64f4d26ca83b199d94593e26ba5f8d719d51da1671772969efdb7fa043954",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            29.999756196953314,
+            60.00009120878461,
+            89.99988788392295
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 2": true,
+        "Noise 1": true
+      }
+    },
+    "515202564": {
+      "group": "pilot_test",
+      "sweeps": {
+        "50": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -15.162000127633135,
+          "stimulus_sha256": "0caa362c5d7663edf24b1ff43c6d53572b798b3e113c040aae760bf2f817ad53",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00378750539409,
+            100.00067498058817,
+            150.0018620750887
+          ]
+        },
+        "51": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -12.393834222801381,
+          "stimulus_sha256": "8be9ee7b81d8c1120b7c286b32cdc6a9193bd81397ee07a030f9819aa3ed30bd",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            49.99891251192962,
+            100.0004999987536,
+            149.99912438945495
+          ]
+        },
+        "52": {
+          "stimulus_name": "Noise 1",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -12.393834222801381,
+          "stimulus_sha256": "0caa362c5d7663edf24b1ff43c6d53572b798b3e113c040aae760bf2f817ad53",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            50.00378750539409,
+            100.00067498058817,
+            150.0018620750887
+          ]
+        },
+        "53": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -12.393834222801381,
+          "stimulus_sha256": "8be9ee7b81d8c1120b7c286b32cdc6a9193bd81397ee07a030f9819aa3ed30bd",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            49.99891251192962,
+            100.0004999987536,
+            149.99912438945495
+          ]
+        },
+        "55": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -9.940232664762405,
+          "stimulus_sha256": "8be9ee7b81d8c1120b7c286b32cdc6a9193bd81397ee07a030f9819aa3ed30bd",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            49.99891251192962,
+            100.0004999987536,
+            149.99912438945495
+          ]
+        },
+        "57": {
+          "stimulus_name": "Noise 2",
+          "sampling_rate_hz": 50000.0,
+          "bias_pa": -12.834225002200661,
+          "stimulus_sha256": "8be9ee7b81d8c1120b7c286b32cdc6a9193bd81397ee07a030f9819aa3ed30bd",
+          "ok": true,
+          "scored_start_s": 2.02,
+          "epochs_s": [
+            [
+              2.02,
+              5.02
+            ],
+            [
+              10.02,
+              13.02
+            ],
+            [
+              18.02,
+              21.02
+            ]
+          ],
+          "epoch_mean_pa": [
+            49.99891251192962,
+            100.0004999987536,
+            149.99912438945495
+          ]
+        }
+      },
+      "family_stimulus_identical": {
+        "Noise 1": true,
+        "Noise 2": true
+      }
+    }
+  }
+}
