@@ -348,12 +348,19 @@ class WeakPrior:
 
 
 class StudentTPrior:
-    """Independent Student-t per coordinate, truncated to the support (density unnormalised
-    for the truncation, which is a constant)."""
+    """Independent Student-t per coordinate, normalized on the support."""
 
     def __init__(self, loc, scale, df=7.0, space=SPACE, name="S"):
         self.loc, self.scale, self.df, self.space, self.name = (np.asarray(loc, float), np.asarray(scale, float),
                                                                 float(df), space, name)
+
+        lo, hi = (space.lo - self.loc) / self.scale, (space.hi - self.loc) / self.scale
+        # Reflect positive intervals to avoid subtraction near one.
+        mass = np.where(lo > 0, stats.t.sf(lo, df) - stats.t.sf(hi, df),
+                        stats.t.cdf(hi, df) - stats.t.cdf(lo, df))
+        if not np.all(mass > 0):
+            raise ValueError("Student-t prior has no measurable support")
+        self.log_mass = np.log(mass).sum()
 
     def sample(self, n, rng):
         out = np.empty((0, self.space.dim))
@@ -365,7 +372,7 @@ class StudentTPrior:
     def logpdf(self, z):
         z = np.atleast_2d(z)
         lp = stats.t.logpdf(z, self.df, loc=self.loc, scale=self.scale).sum(1)
-        return np.where(self.space.inside(z), lp, -np.inf)
+        return np.where(self.space.inside(z), lp - self.log_mass, -np.inf)
 
     def describe(self):
         return {"name": self.name, "df": self.df, "loc": self.space.as_dict(self.loc) | {},
@@ -432,10 +439,23 @@ class Mixture:
 
     def logpdf(self, z):
         z = np.atleast_2d(z)
-        comp = np.stack([stats.multivariate_normal.logpdf(z, m, c, allow_singular=True)
+        comp = np.stack([np.atleast_1d(stats.multivariate_normal.logpdf(z, m, c, allow_singular=True))
                          for m, c in zip(self.means, self.covs)], axis=1)
         comp = comp.reshape(z.shape[0], -1)
         return logsumexp(comp + np.log(self.weights), axis=1)
+
+    def bounded_logpdf(self, z, space):
+        # Rejection is applied to the whole Gaussian mixture before adding
+        # the defensive prior. Its box mass cannot cancel inside logaddexp.
+        rng = np.random.default_rng(0)
+        masses = [stats.multivariate_normal.cdf(
+            space.hi, m, c, lower_limit=space.lo, rng=rng, maxpts=200000,
+            abseps=1e-7, releps=1e-6) for m, c in zip(self.means, self.covs)]
+        mass = self.weights @ masses
+        if not mass > 0:
+            raise ValueError("Gaussian mixture has no measurable support")
+        z = np.atleast_2d(z)
+        return np.where(space.inside(z), self.logpdf(z) - np.log(mass), -np.inf)
 
     def sample(self, n, rng):
         k = rng.choice(len(self.weights), size=n, p=self.weights)
@@ -447,7 +467,7 @@ class Mixture:
         return out
 
 
-def fit_mixture(z, w, k, rng, iters=100, reg=1e-6):
+def fit_mixture(z, w, k, rng, iters=100, reg=1e-6, *, weighted_jitter=False):
     """Weighted EM for a k-component full-covariance Gaussian mixture."""
     z = np.asarray(z, float)
     w = np.asarray(w, float) / np.sum(w)
@@ -456,6 +476,8 @@ def fit_mixture(z, w, k, rng, iters=100, reg=1e-6):
     # Regularise relative to the unweighted spread of the particles, so a few dominant
     # particles cannot produce a singular component.
     spread = np.var(z, axis=0) if n > 1 else np.ones(d)
+    if weighted_jitter:
+        spread = w @ ((z - w @ z) ** 2)
     jitter = np.diag(np.maximum(spread, 1e-12)) * 1e-3 + reg * np.eye(d)
     base = (np.cov(z.T, aweights=w) if n > 1 else np.eye(d)) + jitter
     means = z[rng.choice(n, size=k, replace=False, p=w if np.sum(w > 0) >= k else None)]
@@ -565,7 +587,7 @@ def pmc(prior, loglik_fn: Callable[[np.ndarray, int], np.ndarray], settings: Set
         if n_def:
             new.append(prior.sample(n_def, rng))
         z = np.vstack(new)
-        logq = np.logaddexp(np.log1p(-settings.defensive) + mix.logpdf(z),
+        logq = np.logaddexp(np.log1p(-settings.defensive) + mix.bounded_logpdf(z, space),
                             np.log(settings.defensive) + prior.logpdf(z))
         ll = np.asarray(loglik_fn(z, r), float)
         lpq = prior.logpdf(z) - logq

@@ -36,3 +36,59 @@ Work done while the owner was away, 15 December 2026 (development cell, syntheti
 - **E0b fitting specification v1.0 adopted** (`e0b_fitting_spec.md`; DECISIONS.md, 15 December 2026). The synthetic known-truth check (step 1) showed that v1.0's likelihood was too noisy to fit with, so **v1.1** was adopted the same day: 40 ms rate smoothing with M = 32, adaptive tempering, N = 1,000, a numba-compiled simulator, and shared seeds across arms. Fitting code is in `src/e0b_fit.py`. Also fixed: a 24-worker pool committed about 40 GB on this 31 GB machine; pooled scripts now use single-threaded BLAS and at most 20 workers. No cohort response has been examined.
 
 Continuity: read README, research brief, E0 protocol and this file; run offline tests; log each new scientific decision in DECISIONS. Treat the supplied test outcomes as prior execution records and label new reruns separately.
+
+### 15 December 2026, 16:27 — synthetic smoke failed
+
+This supersedes HANDOFF.md sections 5–6 on run status. The earlier uncorrected smoke process was stopped. After correcting truncated proposal weights, adding B1 and failure handling, and restoring 200 prediction draws, 119 tests passed. The corrected synthetic smoke run took 2,497 seconds. Both fits exhausted 40 rounds with beta unchanged after the first round (see results/e0b_synthetic_smoke.json). No full run or cohort access followed.
+
+The current beta search returns the previous beta if both the full step and the starting point fall below 500 effective particles. In separate diagnostic runs (../scratch/diagnose_corrected.py), round 2 began at ESS 367.76 for voltage alone and 409.29 for a noise-free toy likelihood constraining only three of seven parameters. Both controls failed by round 40. Spike simulation noise alone cannot explain the stall. Check whether any intermediate beta is feasible before proposing a v1.2 change. Keep the final ESS threshold and cohort latch intact.
+
+### 15 December 2026, 17:10 — v1.2 synthetic diagnostic complete
+
+See experiments/E0_cell_prior_transfer/e0b_v12_validation.md and
+e0b_fitting_v1_2.md. Candidate B converged at both smoke budgets and all
+56 full fits. The synthetic recovery and mismatch checks remain unresolved.
+Keep the cohort closed. No frozen specification changed. The v1.2 path is
+opt-in via --v12. Do not infer validation success from a zero process exit.
+
+### 15 December 2026 — generated-only follow-up
+
+See experiments/E0_cell_prior_transfer/e0b_synthetic_investigation.md and
+results/e0b_diagnostic_summary.json. On three new populations 23/24 synthetic
+source fits converged. The fast group could not support prior learning. The
+voltage filter and event replay are diagnostics only. No recording was read
+during the investigation. Keep the cohort closed. Further work is synthetic
+calibration, reset sensitivity, independent proposal validation and mismatch
+controls as detailed in that report.
+
+### 15 December 2026 — v1.3 B fresh synthetic validation complete
+
+Read experiments/E0_cell_prior_transfer/e0b_v13_validation.md. The one-time
+v13-confirm-01 artifact is in results/e0b_v13_full.json. All numerical fits
+passed. Zero-sweep prediction improved, calibrated transfer was inconsistent,
+and the fixed timescale failed under altered noise. Keep all work synthetic.
+No recordings were used in this study. Do not overwrite the confirmation run.
+
+### 15 December 2026 — independent synthetic noise follow-up
+
+Read experiments/E0_cell_prior_transfer/e0b_v13_factorial_report.md. The
+v13-factorial-01 run verified a timescale mismatch as the dominant tested
+stress factor. All 1,488 fits passed ESS. The free-timescale model remains
+experimental. No cohort access or approved specification change. Keep the
+v13-confirm-01 and v13-factorial-01 results separate.
+
+## 2026-12-15 · E0b v1.4 synthetic robustness complete
+
+[Report](experiments/E0_cell_prior_transfer/e0b_v14_validation.md) and [locked protocol](experiments/E0_cell_prior_transfer/e0b_v14_plan.md). Keep cohort work on hold. The single v14-confirm-01 run covered six fresh groups, 48 sources, 18 paired targets and 12 fresh inputs. Free OU improved single-process membrane-time recovery but nominal 90% inclusion fell to 2/18 under mixed noise and 5/18 under switching. Two corrected weak fits failed ESS on a silent sweep and one uncorrected control job failed. Learned priors helped at zero sweeps. No complete calibrated comparison against W under free OU reached 1% mean improvement. Next use independent synthetic tests for multiple noise timescales, silent sweeps, covariance stability and less idealized event detection. Preserve the confirmation results and existing thresholds.
+
+## 2026-12-15 · E0b v1.5 complete, synthetic only
+
+[Validation report](experiments/E0_cell_prior_transfer/e0b_v15_validation.md) and [locked plan](experiments/E0_cell_prior_transfer/e0b_v15_plan.md). Preserve v15-confirm-01. All 48 adaptive sources and 1,260 corrected target fits cleared ESS. The free reference lost a source group and four target jobs. One uncorrected adaptive control failed ESS. The learned prior helped 16/18 targets after one silent sweep (11.64% mean paired gain, positive in all six groups). No advantage persisted after adding normal calibration. With two sweeps membrane-time inclusion was 17/18 for the exact mixture and 4/18 for the unfamiliar mixture. Keep cohorts closed. Next replicate across graded evidence, infer covariance variation, and predeclare stable raw score comparisons alongside ratios sensitive to near-zero denominators.
+
+## 2026-12-15 · E0b v1.6 complete, remain synthetic
+
+[Full validation report](experiments/E0_cell_prior_transfer/e0b_v16_validation.md) · [Protocol](experiments/E0_cell_prior_transfer/e0b_v16_plan.md) · [Summary](results/e0b_v16_summary.json). Preserve v16-confirm-01. All 3,768 fits passed ESS and 59 synthetic tests passed. The learned prior reduced mean CRPS by 8.76% at quarter input and 13.08% at half input after one sweep. Both improved every group average. At full strength the gain was 0.10%. No repeated 75% pair changed silence status. Variable switching membrane error fell from 1.548 to .360 ms. Noise intervals still undercovered, particularly with correlated measurement errors. Recommended next synthetic work is fixed-input repeats near each target's firing transition and propagation of measurement uncertainty. No cohort access.
+
+## 2026-12-15 · E0b v1.7 complete, remain synthetic
+
+[Full validation report](experiments/E0_cell_prior_transfer/e0b_v17_validation.md) · [Locked protocol](experiments/E0_cell_prior_transfer/e0b_v17_plan.md) · [Audited summary](results/e0b_v17_summary.json) · [Figure](results/e0b_v17_validation.png). Preserve `v17-confirm-01` (`results/e0b_v17_full.json`, 2,018 s, 66 fresh identities, 12 fresh waveforms). All 2,748/2,748 `joint` fits (`min ESS = 1,468`, 0 optimizer warnings, 0 errors) and 1,080/1,080 `oracle` fits passed; v1.6 `plugin` had 1 ESS failure (`115.3`, `correlated_high` `k=1` `S`, retained). All 68 synthetic regression tests pass. **Causal scarcity:** across 14/18 discordant targets in 6/6 groups at locked pilot onset amplitude, `S` gain dropped tenfold on the first spike (`+15.57%` silent vs `+1.90%` active at identical input, `14/14` targets, $p = 1.22\times 10^{-4}$). Holding silence fixed (`n=16`), raising input from `25%` to near-threshold doubled `S` gain (`+8.67% → +15.36%`, `15/16`, $p = 6.1\times 10^{-5}$) due to one-sided weak-prior censoring (`W` `gap` bias `−0.32 → +6.72 mV`, letting mismatched `S+` beat matched `S` at `+19.50%` vs `+15.57%`). **Calibration:** unbiased second-difference estimation + joint `(log_sd, rho)` propagation + mixture fast-time anchors matched `oracle` across all 6 reference conditions (`correlated` `14/18` vs `9/18` `plugin`, `correlated_high` `13/18` k2 / `16/18` k1 vs `4/18`, `correlated_mix` `17/18` vs `6/17`, `block_sd` `15–18/18`, `rho` `14–18/18`). Out-of-grid switching fell back to `mixture` (`18/18`, `tau_m` `16/18`). Keep cohorts closed; next synthetic step is model-mismatch/drift transfer at 1–5 spikes and weak-prior sensitivity under silence, pending owner direction.

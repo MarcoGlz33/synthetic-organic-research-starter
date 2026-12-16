@@ -1,0 +1,720 @@
+{
+  "truth": {
+    "tau_m_ms": 40.70088049847258,
+    "r_mohm": 343.6701025941041,
+    "e_l_mv": -73.71915469911343,
+    "gap_mv": 30.262250292882598,
+    "tau_a_ms": 45.30190390233884,
+    "a_pa": 44.33914065891382,
+    "sigma_pa": 27.82400027078082
+  },
+  "observed_calibration_spikes": [
+    14,
+    13
+  ],
+  "runs": {
+    "k1_tempered": {
+      "seconds": 140.97801470000195,
+      "rounds": 40,
+      "history": [
+        {
+          "round": 1,
+          "stage": "voltage",
+          "beta": 0.026467357456567697,
+          "initial_ess": 999.9999999999995,
+          "tempered_ess": 500.0000000091192,
+          "combined_ess": 500.0000000091192,
+          "voltage_range": 6501.489080768151,
+          "spike_range": null
+        },
+        {
+          "round": 2,
+          "stage": "voltage",
+          "beta": 0.07915057805993239,
+          "initial_ess": 889.4375072453964,
+          "tempered_ess": 481.2944299037221,
+          "combined_ess": 481.2944299037221,
+          "voltage_range": 6433.11321467012,
+          "spike_range": null
+        },
+        {
+          "round": 3,
+          "stage": "voltage",
+          "beta": 0.17962308108782515,
+          "initial_ess": 859.3591550434169,
+          "tempered_ess": 377.91518988164677,
+          "combined_ess": 377.91518988164677,
+          "voltage_range": 5693.749582344884,
+          "spike_range": null
+        },
+        {
+          "round": 4,
+          "stage": "voltage",
+          "beta": 0.40253200239048,
+          "initial_ess": 756.8494564451657,
+          "tempered_ess": 370.9720675685779,
+          "combined_ess": 370.9720675685779,
+          "voltage_range": 3756.4898099162747,
+          "spike_range": null
+        },
+        {
+          "round": 5,
+          "stage": "voltage",
+          "beta": 0.8540107155565893,
+          "initial_ess": 764.0234783192619,
+          "tempered_ess": 410.0646352844986,
+          "combined_ess": 410.0646352844986,
+          "voltage_range": 5483.95972863763,
+          "spike_range": null
+        },
+        {
+          "round": 6,
+          "stage": "voltage",
+          "beta": 1.0,
+          "initial_ess": 813.0522136099063,
+          "tempered_ess": 784.3055517485667,
+          "combined_ess": 784.3055517485667,
+          "voltage_range": 6776.199168446117,
+          "spike_range": null
+        },
+        {
+          "round": 7,
+          "stage": "spike",
+          "beta": 0.07595322473480337,
+          "initial_ess": 772.2769527703007,
+          "tempered_ess": 375.4452739894647,
+          "combined_ess": 375.4452739894647,
+          "voltage_range": 6440.401769935699,
+          "spike_range": 1088.832581652873
+        },
+        {
+          "round": 8,
+          "stage": "spike",
+          "beta": 0.23424302197117086,
+          "initial_ess": 531.7225286657139,
+          "tempered_ess": 178.74085895541663,
+          "combined_ess": 178.74085895541663,
+          "voltage_range": 5776.518217229954,
+          "spike_range": 721.753871917261
+        },
+        {
+          "round": 9,
+          "stage": "spike",
+          "beta": 0.5239655628312683,
+          "initial_ess": 30.953977234232216,
+          "tempered_ess": 28.140144370844297,
+          "combined_ess": 28.140144370844297,
+          "voltage_range": 5570.369382276462,
+          "spike_range": 637.1013586604753
+        },
+        {
+          "round": 10,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 154.23642402149196,
+          "tempered_ess": 46.081805924217775,
+          "combined_ess": 46.081805924217775,
+          "voltage_range": 4816.577863458391,
+          "spike_range": 574.4429504836133
+        },
+        {
+          "round": 11,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 12.241411582576502,
+          "tempered_ess": 12.241411582576502,
+          "combined_ess": 25.93090893736593,
+          "voltage_range": 7367.774166510535,
+          "spike_range": 484.4240189512353
+        },
+        {
+          "round": 12,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 83.56103167672919,
+          "tempered_ess": 83.56103167672919,
+          "combined_ess": 50.07954647810615,
+          "voltage_range": 7440.700389476842,
+          "spike_range": 932.3481113469227
+        },
+        {
+          "round": 13,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 1.406963664088843,
+          "tempered_ess": 1.406963664088843,
+          "combined_ess": 2.721365899494106,
+          "voltage_range": 5525.571434118334,
+          "spike_range": 1096.8678729005856
+        },
+        {
+          "round": 14,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 13.338397666034526,
+          "tempered_ess": 13.338397666034526,
+          "combined_ess": 3.6677742321231293,
+          "voltage_range": 4999.39917959056,
+          "spike_range": 774.9638074775427
+        },
+        {
+          "round": 15,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 51.923559635219036,
+          "tempered_ess": 51.923559635219036,
+          "combined_ess": 4.122131479768089,
+          "voltage_range": 6765.339191169798,
+          "spike_range": 1530.8183867428302
+        },
+        {
+          "round": 16,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 40.1925059277308,
+          "tempered_ess": 40.1925059277308,
+          "combined_ess": 4.557609710338815,
+          "voltage_range": 7061.637574924716,
+          "spike_range": 1277.1170246591726
+        },
+        {
+          "round": 17,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 48.27496538585469,
+          "tempered_ess": 48.27496538585469,
+          "combined_ess": 5.241713680241953,
+          "voltage_range": 3737.6709118959116,
+          "spike_range": 482.6562126606345
+        },
+        {
+          "round": 18,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 114.46534378836121,
+          "tempered_ess": 114.46534378836121,
+          "combined_ess": 5.81934282187416,
+          "voltage_range": 6060.453425736581,
+          "spike_range": 644.6770997614037
+        },
+        {
+          "round": 19,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 37.690464891745336,
+          "tempered_ess": 37.690464891745336,
+          "combined_ess": 6.62783171949181,
+          "voltage_range": 6819.967518406716,
+          "spike_range": 679.8375564449225
+        },
+        {
+          "round": 20,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 167.8023184610027,
+          "tempered_ess": 167.8023184610027,
+          "combined_ess": 7.2804633049160286,
+          "voltage_range": 5048.353319088899,
+          "spike_range": 1238.3765884909972
+        },
+        {
+          "round": 21,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 189.14007329996713,
+          "tempered_ess": 189.14007329996713,
+          "combined_ess": 8.009226783142902,
+          "voltage_range": 5569.4909345786,
+          "spike_range": 552.0645791181685
+        },
+        {
+          "round": 22,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 34.4831690346717,
+          "tempered_ess": 34.4831690346717,
+          "combined_ess": 8.888056692882973,
+          "voltage_range": 5621.219329560765,
+          "spike_range": 713.1809993243862
+        },
+        {
+          "round": 23,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 135.49193402823823,
+          "tempered_ess": 135.49193402823823,
+          "combined_ess": 9.781822105209041,
+          "voltage_range": 6709.450940458373,
+          "spike_range": 784.288978436767
+        },
+        {
+          "round": 24,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 253.73034006431317,
+          "tempered_ess": 253.73034006431317,
+          "combined_ess": 10.739342006423035,
+          "voltage_range": 3528.6449382553255,
+          "spike_range": 1171.9853787169927
+        },
+        {
+          "round": 25,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 232.26148487146057,
+          "tempered_ess": 232.26148487146057,
+          "combined_ess": 11.816186408695659,
+          "voltage_range": 6884.042170921981,
+          "spike_range": 1326.6823931477766
+        },
+        {
+          "round": 26,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 187.22906791089008,
+          "tempered_ess": 187.22906791089008,
+          "combined_ess": 12.930269841956571,
+          "voltage_range": 7049.528418759946,
+          "spike_range": 1167.4828104926212
+        },
+        {
+          "round": 27,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 224.57280211666188,
+          "tempered_ess": 224.57280211666188,
+          "combined_ess": 14.023341209389226,
+          "voltage_range": 5873.498251764642,
+          "spike_range": 1146.513769859097
+        },
+        {
+          "round": 28,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 254.5984450029593,
+          "tempered_ess": 254.5984450029593,
+          "combined_ess": 15.094409351677461,
+          "voltage_range": 4226.881796708105,
+          "spike_range": 1144.2297050631028
+        },
+        {
+          "round": 29,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 13.968304165645002,
+          "tempered_ess": 13.968304165645002,
+          "combined_ess": 16.82909528457146,
+          "voltage_range": 4945.002189480845,
+          "spike_range": 1257.5068123070398
+        },
+        {
+          "round": 30,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 126.84246634873116,
+          "tempered_ess": 126.84246634873116,
+          "combined_ess": 17.99474600809065,
+          "voltage_range": 3215.64114611932,
+          "spike_range": 2039.6641441844279
+        },
+        {
+          "round": 31,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 44.14254403923512,
+          "tempered_ess": 44.14254403923512,
+          "combined_ess": 19.41677901338324,
+          "voltage_range": 2528.4591243466566,
+          "spike_range": 2147.3400093272785
+        },
+        {
+          "round": 32,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 163.1736046815293,
+          "tempered_ess": 163.1736046815293,
+          "combined_ess": 20.821743714186567,
+          "voltage_range": 6859.417689166963,
+          "spike_range": 1796.744667973305
+        },
+        {
+          "round": 33,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 251.73842991317827,
+          "tempered_ess": 251.73842991317827,
+          "combined_ess": 22.22795756587662,
+          "voltage_range": 5835.416766802577,
+          "spike_range": 514.0198405392546
+        },
+        {
+          "round": 34,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 133.8487992419968,
+          "tempered_ess": 133.8487992419968,
+          "combined_ess": 23.68867133007405,
+          "voltage_range": 4122.4703811178915,
+          "spike_range": 772.9130350591299
+        },
+        {
+          "round": 35,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 86.50982620530124,
+          "tempered_ess": 86.50982620530124,
+          "combined_ess": 25.483095628209387,
+          "voltage_range": 3107.292010291858,
+          "spike_range": 1050.585820314035
+        },
+        {
+          "round": 36,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 123.48956406304467,
+          "tempered_ess": 123.48956406304467,
+          "combined_ess": 27.12955897584344,
+          "voltage_range": 5192.172226187213,
+          "spike_range": 616.3678018217921
+        },
+        {
+          "round": 37,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 113.40652038992312,
+          "tempered_ess": 113.40652038992312,
+          "combined_ess": 28.794269335469874,
+          "voltage_range": 3617.1573516359495,
+          "spike_range": 1437.3083091193448
+        },
+        {
+          "round": 38,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 143.912111530278,
+          "tempered_ess": 143.912111530278,
+          "combined_ess": 30.407886556969608,
+          "voltage_range": 6659.681754719102,
+          "spike_range": 928.0025891966864
+        },
+        {
+          "round": 39,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 245.62455659548013,
+          "tempered_ess": 245.62455659548013,
+          "combined_ess": 32.05271221697509,
+          "voltage_range": 4534.112435526193,
+          "spike_range": 721.8985304855707
+        },
+        {
+          "round": 40,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 20.036891346096702,
+          "tempered_ess": 20.036891346096702,
+          "combined_ess": 34.60421712376146,
+          "voltage_range": 6272.474679304345,
+          "spike_range": 1508.2288554278816
+        }
+      ],
+      "final_ess": 34.60421712376146,
+      "truth_z_error_in_posterior_sd": null,
+      "converged": false,
+      "betas": [
+        0.026467357456567697,
+        0.07915057805993239,
+        0.17962308108782515,
+        0.40253200239048,
+        0.8540107155565893,
+        1.0,
+        0.07595322473480337,
+        0.23424302197117086,
+        0.5239655628312683,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "posterior_mean": null,
+      "held_out": null,
+      "sims": 1088000
+    },
+    "k2_tempered": {
+      "seconds": 75.947207600002,
+      "rounds": 17,
+      "history": [
+        {
+          "round": 1,
+          "stage": "voltage",
+          "beta": 0.014384942654032784,
+          "initial_ess": 999.9999999999995,
+          "tempered_ess": 500.000000009238,
+          "combined_ess": 500.000000009238,
+          "voltage_range": 13809.461137542618,
+          "spike_range": null
+        },
+        {
+          "round": 2,
+          "stage": "voltage",
+          "beta": 0.04566681277388636,
+          "initial_ess": 866.2564498190794,
+          "tempered_ess": 355.6784201717869,
+          "combined_ess": 355.6784201717869,
+          "voltage_range": 14956.972900373978,
+          "spike_range": null
+        },
+        {
+          "round": 3,
+          "stage": "voltage",
+          "beta": 0.10307368697483985,
+          "initial_ess": 801.731563633413,
+          "tempered_ess": 460.1574700129334,
+          "combined_ess": 460.1574700129334,
+          "voltage_range": 6726.020105738338,
+          "spike_range": null
+        },
+        {
+          "round": 4,
+          "stage": "voltage",
+          "beta": 0.2298129729977549,
+          "initial_ess": 740.3943827916543,
+          "tempered_ess": 339.1946984641974,
+          "combined_ess": 339.1946984641974,
+          "voltage_range": 11012.630934854678,
+          "spike_range": null
+        },
+        {
+          "round": 5,
+          "stage": "voltage",
+          "beta": 0.50558412965382,
+          "initial_ess": 759.2801363965954,
+          "tempered_ess": 437.6339453798187,
+          "combined_ess": 437.6339453798187,
+          "voltage_range": 13290.427135881866,
+          "spike_range": null
+        },
+        {
+          "round": 6,
+          "stage": "voltage",
+          "beta": 1.0,
+          "initial_ess": 818.8616239683447,
+          "tempered_ess": 550.3517012771734,
+          "combined_ess": 550.3517012771734,
+          "voltage_range": 9349.732855345035,
+          "spike_range": null
+        },
+        {
+          "round": 7,
+          "stage": "spike",
+          "beta": 0.035739680458391376,
+          "initial_ess": 848.4510391841736,
+          "tempered_ess": 438.9090205529658,
+          "combined_ess": 438.9090205529658,
+          "voltage_range": 9632.803535342886,
+          "spike_range": 1838.4447657683027
+        },
+        {
+          "round": 8,
+          "stage": "spike",
+          "beta": 0.11977373925899223,
+          "initial_ess": 377.1597828197966,
+          "tempered_ess": 225.44642247771904,
+          "combined_ess": 225.44642247771904,
+          "voltage_range": 11252.0979018629,
+          "spike_range": 5637.83245271596
+        },
+        {
+          "round": 9,
+          "stage": "spike",
+          "beta": 0.2652342742038658,
+          "initial_ess": 167.37673872332684,
+          "tempered_ess": 27.501879504146668,
+          "combined_ess": 27.501879504146668,
+          "voltage_range": 12266.845742098827,
+          "spike_range": 1072.696880032116
+        },
+        {
+          "round": 10,
+          "stage": "spike",
+          "beta": 0.5672420699901819,
+          "initial_ess": 127.46387985604763,
+          "tempered_ess": 47.537747372601615,
+          "combined_ess": 47.537747372601615,
+          "voltage_range": 11339.996221608191,
+          "spike_range": 2250.687809492022
+        },
+        {
+          "round": 11,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 58.889339626400485,
+          "tempered_ess": 24.458732631326786,
+          "combined_ess": 24.458732631326786,
+          "voltage_range": 8600.988389950595,
+          "spike_range": 2893.5186953167163
+        },
+        {
+          "round": 12,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 26.717502926572468,
+          "tempered_ess": 26.717502926572468,
+          "combined_ess": 50.200400970558945,
+          "voltage_range": 10583.49842422959,
+          "spike_range": 1184.0942008054808
+        },
+        {
+          "round": 13,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 119.0411370838934,
+          "tempered_ess": 119.0411370838934,
+          "combined_ess": 95.20149451843992,
+          "voltage_range": 5404.946924686723,
+          "spike_range": 2340.9595626993787
+        },
+        {
+          "round": 14,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 127.41898088708172,
+          "tempered_ess": 127.41898088708172,
+          "combined_ess": 151.69811582794037,
+          "voltage_range": 11446.07534271758,
+          "spike_range": 2622.5129743258276
+        },
+        {
+          "round": 15,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 19.62707743392665,
+          "tempered_ess": 19.62707743392665,
+          "combined_ess": 144.989166985986,
+          "voltage_range": 9526.195070044356,
+          "spike_range": 2169.5592887693033
+        },
+        {
+          "round": 16,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 41.126620906004625,
+          "tempered_ess": 41.126620906004625,
+          "combined_ess": 186.0753968447152,
+          "voltage_range": 7996.721265941582,
+          "spike_range": 1042.6947021104324
+        },
+        {
+          "round": 17,
+          "stage": "spike",
+          "beta": 1.0,
+          "initial_ess": 88.46276345400622,
+          "tempered_ess": 88.46276345400622,
+          "combined_ess": 232.5568427336944,
+          "voltage_range": 8643.78748953763,
+          "spike_range": 1234.2752832267563
+        }
+      ],
+      "final_ess": 232.5568427336944,
+      "truth_z_error_in_posterior_sd": {
+        "tau_m_ms": 2.2762826358485473,
+        "r_mohm": -0.22141550342100802,
+        "e_l_mv": -0.5545404536185913,
+        "gap_mv": -0.25911835630285296,
+        "tau_a_ms": -1.1164080009955828,
+        "a_pa": 0.7148593824537155,
+        "sigma_pa": -0.7991685602634234
+      },
+      "converged": true,
+      "betas": [
+        0.014384942654032784,
+        0.04566681277388636,
+        0.10307368697483985,
+        0.2298129729977549,
+        0.50558412965382,
+        1.0,
+        0.035739680458391376,
+        0.11977373925899223,
+        0.2652342742038658,
+        0.5672420699901819,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "posterior_mean": {
+        "tau_m_ms": 53.49929242098246,
+        "r_mohm": 336.75053606651284,
+        "e_l_mv": -74.0896053484035,
+        "gap_mv": 29.411182413799764,
+        "tau_a_ms": 22.230324858397847,
+        "a_pa": 101.9348301526628,
+        "sigma_pa": 18.219124582724064
+      },
+      "held_out": {
+        "method_crps": 0.014824657894736842,
+        "B0_always_silent_crps": 0.017368421052631578,
+        "skill_vs_B0_always_silent": 0.14576272977941174,
+        "B1_population_rate_crps": 0.01574122744065127,
+        "skill_vs_B1_population_rate": 0.05811046185834823,
+        "B2_target_rate_crps": 0.015731818897855205,
+        "skill_vs_B2_target_rate": 0.057469290065832956,
+        "predicted_mean_spikes": 12.05,
+        "observed_spikes": 16.5
+      },
+      "sims": 704000
+    }
+  },
+  "settings": {
+    "n_particles": 1000,
+    "rounds": 4,
+    "extra_rounds": 4,
+    "ess_min": 200.0,
+    "m_sims": 32,
+    "smooth_sd_bins": 2.0,
+    "kappa": 1.0,
+    "rate_floor": 0.0001,
+    "mixture_components": 5,
+    "defensive": 0.1,
+    "ensemble": 200,
+    "use_voltage": true,
+    "share_noise_across_arms": true,
+    "tempered": true,
+    "temper_ess_fraction": 0.5,
+    "max_tempered_rounds": 40
+  },
+  "all_fits_converged": false,
+  "status": "E0b section 7 step 1, synthetic known truth; stimuli from the development cell (inputs only); no cohort data",
+  "tempering": "v1.2 staged conditional ESS",
+  "elapsed_s": 218.26209519999975
+}

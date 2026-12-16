@@ -1,0 +1,350 @@
+{
+  "truth": {
+    "tau_m_ms": 40.70088049847258,
+    "r_mohm": 343.6701025941041,
+    "e_l_mv": -73.71915469911343,
+    "gap_mv": 30.262250292882598,
+    "tau_a_ms": 45.30190390233884,
+    "a_pa": 44.33914065891382,
+    "sigma_pa": 27.82400027078082
+  },
+  "rows": [
+    {
+      "no_adaptation": false,
+      "seed": 1,
+      "k": 1,
+      "peak_ms": 52.295573983014165,
+      "improvement_over_truth": 3.1290383365558228
+    },
+    {
+      "no_adaptation": false,
+      "seed": 1,
+      "k": 2,
+      "peak_ms": 55.12596495204748,
+      "improvement_over_truth": 7.682163393183146
+    },
+    {
+      "no_adaptation": false,
+      "seed": 2,
+      "k": 1,
+      "peak_ms": 31.278592252852704,
+      "improvement_over_truth": 3.9553069733810844
+    },
+    {
+      "no_adaptation": false,
+      "seed": 2,
+      "k": 2,
+      "peak_ms": 35.06362548267536,
+      "improvement_over_truth": 2.330730602989206
+    },
+    {
+      "no_adaptation": false,
+      "seed": 3,
+      "k": 1,
+      "peak_ms": 43.76347191508394,
+      "improvement_over_truth": 0.22226284749922343
+    },
+    {
+      "no_adaptation": false,
+      "seed": 3,
+      "k": 2,
+      "peak_ms": 37.9373182521803,
+      "improvement_over_truth": 0.4879346219531726
+    },
+    {
+      "no_adaptation": false,
+      "seed": 4,
+      "k": 1,
+      "peak_ms": 40.30400126393436,
+      "improvement_over_truth": 0.006001519417623058
+    },
+    {
+      "no_adaptation": false,
+      "seed": 4,
+      "k": 2,
+      "peak_ms": 37.9500144486571,
+      "improvement_over_truth": 0.6042245018179528
+    },
+    {
+      "no_adaptation": false,
+      "seed": 5,
+      "k": 1,
+      "peak_ms": 55.30350613873508,
+      "improvement_over_truth": 4.102919951634249
+    },
+    {
+      "no_adaptation": false,
+      "seed": 5,
+      "k": 2,
+      "peak_ms": 48.46146007170879,
+      "improvement_over_truth": 2.5756389168673195
+    },
+    {
+      "no_adaptation": false,
+      "seed": 6,
+      "k": 1,
+      "peak_ms": 46.37921333398121,
+      "improvement_over_truth": 0.7793294676812366
+    },
+    {
+      "no_adaptation": false,
+      "seed": 6,
+      "k": 2,
+      "peak_ms": 49.56112344932339,
+      "improvement_over_truth": 3.428683456382714
+    },
+    {
+      "no_adaptation": false,
+      "seed": 7,
+      "k": 1,
+      "peak_ms": 64.1523760798821,
+      "improvement_over_truth": 6.848635424787062
+    },
+    {
+      "no_adaptation": false,
+      "seed": 7,
+      "k": 2,
+      "peak_ms": 43.95220185555768,
+      "improvement_over_truth": 0.5264448127418291
+    },
+    {
+      "no_adaptation": false,
+      "seed": 8,
+      "k": 1,
+      "peak_ms": 43.51283743569511,
+      "improvement_over_truth": 0.19936070784751792
+    },
+    {
+      "no_adaptation": false,
+      "seed": 8,
+      "k": 2,
+      "peak_ms": 49.27163669124615,
+      "improvement_over_truth": 2.862511541636195
+    },
+    {
+      "no_adaptation": false,
+      "seed": 9,
+      "k": 1,
+      "peak_ms": 41.61202297277578,
+      "improvement_over_truth": 0.023353061318630353
+    },
+    {
+      "no_adaptation": false,
+      "seed": 9,
+      "k": 2,
+      "peak_ms": 47.703754958188874,
+      "improvement_over_truth": 2.304266476945486
+    },
+    {
+      "no_adaptation": false,
+      "seed": 10,
+      "k": 1,
+      "peak_ms": 45.563633827967074,
+      "improvement_over_truth": 0.7047813170647714
+    },
+    {
+      "no_adaptation": false,
+      "seed": 10,
+      "k": 2,
+      "peak_ms": 48.58878533474549,
+      "improvement_over_truth": 2.9529255327943247
+    },
+    {
+      "no_adaptation": false,
+      "seed": 11,
+      "k": 1,
+      "peak_ms": 45.084658973911225,
+      "improvement_over_truth": 0.6197486056917114
+    },
+    {
+      "no_adaptation": false,
+      "seed": 11,
+      "k": 2,
+      "peak_ms": 50.87136501603335,
+      "improvement_over_truth": 5.2224046120245475
+    },
+    {
+      "no_adaptation": false,
+      "seed": 12,
+      "k": 1,
+      "peak_ms": 35.49055654847385,
+      "improvement_over_truth": 1.1775842650822597
+    },
+    {
+      "no_adaptation": false,
+      "seed": 12,
+      "k": 2,
+      "peak_ms": 39.60780883069459,
+      "improvement_over_truth": 0.08239195391070098
+    },
+    {
+      "no_adaptation": true,
+      "seed": 1,
+      "k": 1,
+      "peak_ms": 52.295573983014165,
+      "improvement_over_truth": 3.1290383365558228
+    },
+    {
+      "no_adaptation": true,
+      "seed": 1,
+      "k": 2,
+      "peak_ms": 55.12596495204748,
+      "improvement_over_truth": 7.682163393183146
+    },
+    {
+      "no_adaptation": true,
+      "seed": 2,
+      "k": 1,
+      "peak_ms": 31.278592252852704,
+      "improvement_over_truth": 3.9553069733810844
+    },
+    {
+      "no_adaptation": true,
+      "seed": 2,
+      "k": 2,
+      "peak_ms": 35.06362548267536,
+      "improvement_over_truth": 2.330730602989206
+    },
+    {
+      "no_adaptation": true,
+      "seed": 3,
+      "k": 1,
+      "peak_ms": 43.76347191508394,
+      "improvement_over_truth": 0.22226284749922343
+    },
+    {
+      "no_adaptation": true,
+      "seed": 3,
+      "k": 2,
+      "peak_ms": 37.9373182521803,
+      "improvement_over_truth": 0.4879346219531726
+    },
+    {
+      "no_adaptation": true,
+      "seed": 4,
+      "k": 1,
+      "peak_ms": 40.30400126393436,
+      "improvement_over_truth": 0.006001519417623058
+    },
+    {
+      "no_adaptation": true,
+      "seed": 4,
+      "k": 2,
+      "peak_ms": 37.9500144486571,
+      "improvement_over_truth": 0.6042245018179528
+    },
+    {
+      "no_adaptation": true,
+      "seed": 5,
+      "k": 1,
+      "peak_ms": 55.30350613873508,
+      "improvement_over_truth": 4.102919951634249
+    },
+    {
+      "no_adaptation": true,
+      "seed": 5,
+      "k": 2,
+      "peak_ms": 48.46146007170879,
+      "improvement_over_truth": 2.5756389168673195
+    },
+    {
+      "no_adaptation": true,
+      "seed": 6,
+      "k": 1,
+      "peak_ms": 46.37921333398121,
+      "improvement_over_truth": 0.7793294676812366
+    },
+    {
+      "no_adaptation": true,
+      "seed": 6,
+      "k": 2,
+      "peak_ms": 49.56112344932339,
+      "improvement_over_truth": 3.428683456382714
+    },
+    {
+      "no_adaptation": true,
+      "seed": 7,
+      "k": 1,
+      "peak_ms": 64.1523760798821,
+      "improvement_over_truth": 6.848635424787062
+    },
+    {
+      "no_adaptation": true,
+      "seed": 7,
+      "k": 2,
+      "peak_ms": 43.95220185555768,
+      "improvement_over_truth": 0.5264448127418291
+    },
+    {
+      "no_adaptation": true,
+      "seed": 8,
+      "k": 1,
+      "peak_ms": 43.51283743569511,
+      "improvement_over_truth": 0.19936070784751792
+    },
+    {
+      "no_adaptation": true,
+      "seed": 8,
+      "k": 2,
+      "peak_ms": 49.27163669124615,
+      "improvement_over_truth": 2.862511541636195
+    },
+    {
+      "no_adaptation": true,
+      "seed": 9,
+      "k": 1,
+      "peak_ms": 41.61202297277578,
+      "improvement_over_truth": 0.023353061318630353
+    },
+    {
+      "no_adaptation": true,
+      "seed": 9,
+      "k": 2,
+      "peak_ms": 47.703754958188874,
+      "improvement_over_truth": 2.304266476945486
+    },
+    {
+      "no_adaptation": true,
+      "seed": 10,
+      "k": 1,
+      "peak_ms": 45.563633827967074,
+      "improvement_over_truth": 0.7047813170647714
+    },
+    {
+      "no_adaptation": true,
+      "seed": 10,
+      "k": 2,
+      "peak_ms": 48.58878533474549,
+      "improvement_over_truth": 2.9529255327943247
+    },
+    {
+      "no_adaptation": true,
+      "seed": 11,
+      "k": 1,
+      "peak_ms": 45.084658973911225,
+      "improvement_over_truth": 0.6197486056917114
+    },
+    {
+      "no_adaptation": true,
+      "seed": 11,
+      "k": 2,
+      "peak_ms": 50.87136501603335,
+      "improvement_over_truth": 5.2224046120245475
+    },
+    {
+      "no_adaptation": true,
+      "seed": 12,
+      "k": 1,
+      "peak_ms": 35.49055654847385,
+      "improvement_over_truth": 1.1775842650822597
+    },
+    {
+      "no_adaptation": true,
+      "seed": 12,
+      "k": 2,
+      "peak_ms": 39.60780883069459,
+      "improvement_over_truth": 0.08239195391070098
+    }
+  ],
+  "description": "Voltage log likelihood only, R and E_L held at truth. Seed 1 reproduces smoke."
+}

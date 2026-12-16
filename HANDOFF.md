@@ -2,6 +2,21 @@
 
 Written 2026-12-15 so that any coding agent (Codex, Antigravity/Gemini, Claude or another) can continue this project. Read this file first, then `PROJECT_STATE.md` and `DECISIONS.md`. If this file disagrees with `DECISIONS.md` or a frozen document, **the frozen document wins**.
 
+## Current handoff · 16 December 2026
+
+**Owner requires synthetic-only work until remaining issues are resolved.** No cohort files, recording-based tests, real fits, or frozen document edits. Sections 5–6 below are historical. Work in the nested repository on F:. Preserve all earlier changes and confirmation runs. Before new decisions append a row to `DECISIONS.md`. Use `.venv-win/Scripts/python.exe -B`, with `TMP`, `TEMP`, `NUMBA_CACHE_DIR`, and `MPLCONFIGDIR` under `..\scratch` (on `F:`), and `OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1`. Run synthetic regression tests only via `unittest discover -s tests -p` for each of `test_e0b_v1*.py`, `test_e0b_diagnostics.py`, `test_synthetic_validation.py`. Do not commit or push without owner authorization.
+
+**E0b v1.7 complete (synthetic only, `v17-confirm-01` locked and audited).** No jobs are running. Read `experiments/E0_cell_prior_transfer/e0b_v17_validation.md` and `experiments/E0_cell_prior_transfer/e0b_v17_plan.md` (`SHA256 c6c067e2f0c775ad7f58db79b06f595e0ee10d21df58e2a0ed8a0f297984798f`). Do not modify `results/e0b_v17_full.json` or any hashed v1.7 confirmation code (`src/e0b_v17.py`, `scripts/e0b_v17_validation.py`, etc.).
+
+- **What v1.7 implemented & verified:**
+  - Unbiased second-difference 98%-trimmed AR(1) recording-noise estimator (`src/e0b_v17.py:estimate_recording_noise`, cancelling linear $V'(t)\,\Delta t$ slope bias) + joint propagation of both `log_sd` and $\rho$ (when pooled $\hat{\rho} > 0.15$) + 4 fast-timescale ridge anchors (`0.58, 0.90, 1.45, 2.35` ms) for mixtures + `df=6` proposals + exact 90%/10% right-truncated silent gap proposal (`gap_floor`).
+  - `v17-confirm-01` (`results/e0b_v17_full.json`, 2,018 s, 16 workers, `N=16,384`): **66 fresh identities, 12 fresh waveforms, 0 errors, 0 optimizer warnings.** `2,748/2,748` `joint` fits passed (`min ESS = 1,468`), `1,080/1,080` `oracle` fits passed (`min ESS = 795`), `1,079/1,080` v1.6 `plugin` fits passed (`1` retained ESS failure `115.3` on `correlated_high k=1 S`). All `68` synthetic regression tests pass (including `tests/test_e0b_v17.py`). Audit/plot reproducible via `scripts/e0b_v17_summary.py` and `scripts/e0b_v17_plot.py`.
+- **Headline findings:**
+  1. *Causal spike scarcity:* Across `14/18` discordant targets in `6/6` groups at locked pilot onset amplitude, `S` gain fell 10× on the first observed spike (`+15.57%` silent vs `+1.90%` active at identical input, `14/14` targets, $p = 1.22 \times 10^{-4}$), and collapsed to `−0.10%` at full input (`k=1`) / `0.00%` at `k=2`.
+  2. *Weak-prior censoring artifact:* Holding silence fixed (`n=16`, `0` spikes), raising input from `25%` to near-threshold doubled `S` gain (`+8.67% → +15.36%`, `15/16`, $p = 6.1 \times 10^{-5}$) as one-sided censoring pushed `W`'s `gap` bias from `−0.32` to `+6.72 mV` (`pred` `19.6 → 7.4`) and let mismatched higher-excitability `S+` beat matched `S` (`+19.50%` vs `+15.57%`). Genuine non-censored transfer still held at `25%` (`+9.26%`, `W` `gap` bias `−0.32 mV`, `A` bias `+102.3 pA`, `S+` properly penalized `−37.86%`).
+  3. *Uncertainty calibration:* `joint` eliminated v1.6 plug-in bias (27×–50× lower timescale bias) and matched `oracle` across all 6 matched stress conditions (`correlated` `14/18` vs `9/18` `plugin`, `correlated_high` `13/18` k2 / `16/18` k1 vs `4/18`, `correlated_mix` `17/18` vs `6/17`, `block_sd` `15–18/18`, `rho` `14–18/18`). Out-of-grid switching (`320/450/700` ms) fell back cleanly to `mixture` (`18/18`, `tau_m` `16/18`).
+- **Next decision gate (for owner):** Decide between (a) a synthetic v1.8 robustness check testing **model mismatch / session drift transfer at 1–5 active spikes** and **weak-prior sensitivity under silence**, or (b) drafting a formal protocol amendment (biological AP masking, real-recording noise spectra, drift handling) before authorizing any real development-cell or cohort exposure. Keep all uncommitted work intact until owner authorizes a commit.
+
 ## 1. What the project is asking
 
 **E0:** when predicting a new neuron's spiking response to a noise current, does a prior learned from *other* cells ("source prior") beat a weak prior at the same small amount of target data (0, 1 or 2 calibration sweeps)? The data are Allen Cell Types patch-clamp recordings. The model is an adaptive leaky integrate-and-fire neuron with input-current noise. The main score is spike-count CRPS in 20 ms bins, always reported against three baselines (B0 silent, B1 population rate, B2 target rate). The full protocol is in `experiments/E0_cell_prior_transfer/protocol.md`.
@@ -57,7 +72,7 @@ There is **no scientific result yet.** All work so far is groundwork, plus devel
 | `results/` | JSON and PNG outputs of all scripts |
 | `PROJECT_STATE.md`, `DECISIONS.md` | Running state, and the decision log with reversal criteria |
 
-## 5. Where the work stands (2026-12-15, about 15:35)
+## 5. Historical snapshot (2026-12-15, about 15:35)
 
 **Done:**
 - E0a on the development cell.
@@ -77,7 +92,7 @@ There is **no scientific result yet.** All work so far is groundwork, plus devel
 
 Threshold gap and adaptation increment are expected to be weakly identified, which is not a failure. If the log is empty and no `python.exe` is running, the run died: rerun it in the background, with the log on F:.
 
-## 6. Next steps, in order
+## 6. Historical plan, superseded by the synthetic-only instruction
 
 1. **Check the smoke result.**
    - If it fails, diagnose on synthetic data only. Useful scratch tools are in `F:\...\scratch`: `llnoise.py` and `llvariants.py` measure likelihood noise, and `memprobe.py` measures memory.

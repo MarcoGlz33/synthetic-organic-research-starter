@@ -1,18 +1,19 @@
-"""E0b fitting specification v1.0, section 7 step 1: synthetic known-truth check.
+"""E0b fitting specification v1.1 or --v12, section 7 step 1: synthetic known-truth check.
 
 Synthetic cells are drawn from a known population in the model's own family and driven
 by the development cell's Noise 1 / Noise 2 stimuli (inputs only). For each cell we
 simulate 2 calibration (Noise 1) and 2 prediction (Noise 2) sweeps, with voltage at
 1 kHz (plus 0.1 mV recording noise) and 20 ms spike counts. Then:
 
-  smoke  one source-style fit and one target fit at small N, tempered and untempered,
-         to measure rounds, ESS and cost with the real likelihood.
+  smoke  weak-prior fits of one synthetic cell at budgets 1 and 2 with v1.1 settings
+         (--untempered: the v1.0 sampler, for the record), checking ESS, recovery of the
+         true parameters and held-out skill.
   full   8 source cells fitted under W -> learned source prior S (and S-, Sx3);
          3 target cells x budgets 0, 1, 2 x arms W, S, S-, Sx3, scored on the held-out
-         sweeps against B0 and B2; then the same targets generated with an omitted
+         sweeps against B0, B1 and (when available) B2; then the same targets generated with an omitted
          mechanism (reset 8 mV above E_L, which the model fixes at E_L).
 
-Usage: python scripts/e0b_synthetic_check.py smoke|full [--untempered] [--n N]
+Usage: python scripts/e0b_synthetic_check.py smoke|full [--v12 | --untempered] [--n N]
 Writes results/e0b_synthetic_<mode>.json. No cohort data is touched.
 """
 import os
@@ -21,7 +22,7 @@ import os
 # OpenBLAS otherwise reserves buffers for every core in every process: about 1.6 GB of
 # committed memory per process, about 40 GB for a 24-worker pool (2026-12-15 incident).
 for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
-    os.environ.setdefault(_v, "1")
+    os.environ[_v] = "1"
 import argparse
 import json
 import sys
@@ -33,6 +34,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from src import e0b_v12 as V
 from src import e0b_fit as F  # noqa: E402
 from src.e0b import score_target  # noqa: E402
 from src.nwb1 import read_stimulus  # noqa: E402
@@ -88,26 +90,49 @@ def draw_population(n, rng):
     return np.clip(z, F.SPACE.lo + 1e-6, F.SPACE.hi - 1e-6)
 
 
-def fit(pool, key, prior, settings, seed_parts):
+def fit(pool, key, prior, settings, seed_parts, v12=False):
     t = time.perf_counter()
-    res = F.pmc(prior, F.parallel_loglik(pool, key, settings, seed_parts), settings, F.seed_for(*seed_parts, "pmc"))
+    if v12:
+        def report(h):
+            print(key, prior.name, h["stage"], h["round"], "beta", round(h["beta"], 5),
+                  "ESS", round(h["tempered_ess"], 2), "combined", round(h["combined_ess"], 2),
+                  "elapsed_s", round(time.perf_counter() - t), flush=True)
+        res = V.staged(prior, V.parallel_blocks(pool, key, settings, seed_parts), settings,
+                       F.seed_for(*seed_parts, "pmc"), report)
+        return res, time.perf_counter() - t
+    likelihood = F.parallel_loglik(pool, key, settings, seed_parts)
+
+    def logged(z, index):
+        print(key, prior.name, "round", index + 1, "elapsed_s", round(time.perf_counter() - t), flush=True)
+        return likelihood(z, index)
+
+    res = F.pmc(prior, logged, settings, F.seed_for(*seed_parts, "pmc"))
     return res, time.perf_counter() - t
 
 
-def score(pool, res, cell, settings, seed_parts, calib_counts, rng):
-    draws = F.resample(res, settings.ensemble, rng) if res is not None else None
-    return _score(pool, draws, cell, settings, seed_parts, calib_counts)
+def population_rate(sources):
+    sweeps = [sw for c in sources for sw in c["prediction"]]
+    return segment_constant_rate(np.stack([sw.counts for sw in sweeps]), sweeps[0].segment)
 
 
-def _score(pool, draws, cell, settings, seed_parts, calib_counts):
+def score(pool, res, cell, settings, seed_parts, calib_counts, rng, b1):
+    if not res.converged:
+        return None
+    draws = F.resample(res, settings.ensemble, rng)
+    return _score(pool, draws, cell, settings, seed_parts, calib_counts, b1)
+
+
+def _score(pool, draws, cell, settings, seed_parts, calib_counts, b1):
     rows = []
     for k, s in enumerate(cell["prediction"]):
         ens = F.predict(draws, s, seed_parts + (k,), settings, pool=pool)
-        r = score_target(ens, s.counts, s.segment, calibration_counts=calib_counts)
+        r = score_target(ens, s.counts, s.segment, calibration_counts=calib_counts, population_rate=b1)
         r["predicted_mean_spikes"] = float(ens.sum(1).mean())
         rows.append(r)
     keys = [k for k in rows[0] if isinstance(rows[0][k], float)] + ["observed_spikes"]
-    return {k: float(np.nanmean([r[k] for r in rows])) for k in keys}
+    summary = {k: float(np.nanmean([r[k] for r in rows])) for k in keys}
+    summary["sweeps"] = rows
+    return summary
 
 
 def run_smoke(args):
@@ -115,24 +140,34 @@ def run_smoke(args):
     rng = np.random.default_rng(0)
     z = draw_population(1, rng)[0]
     cell = make_cell(z, templates, seed=1)
+    # Same eight independent sources as full, without advancing the smoke RNG.
+    sources = draw_population(8, np.random.default_rng(100))
+    b1 = population_rate([make_cell(v, templates, seed=1000 + j) for j, v in enumerate(sources)])
     out = {"truth": F.SPACE.as_dict(z), "observed_calibration_spikes": [int(s.counts.sum()) for s in cell["calibration"]],
            "runs": {}}
+    out["settings"] = F.Settings(n_particles=args.n, tempered=not args.untempered).__dict__
     sets = {"k1": cell["calibration"][:1], "k2": cell["calibration"][:2]}
     with F.make_pool(sets) as pool:
-        for tempered in ([False, True] if not args.untempered else [False]):
+        for tempered in ([False] if args.untempered else [True]):
             for key in ("k1", "k2"):
                 st = F.Settings(n_particles=args.n, tempered=tempered)
-                res, sec = fit(pool, key, F.WeakPrior(), st, ("smoke", key, tempered))
+                res, sec = fit(pool, key, F.WeakPrior(), st, ("smoke", key, tempered), args.v12)
                 calib = np.array([s.counts for s in sets[key]])
-                sc = score(pool, res, cell, F.replace(st, ensemble=100), ("smoke-pred", key), calib, rng)
+                sc = score(pool, res, cell, st, ("smoke-pred", key), calib, rng, b1)
                 label = f"{key}_{'tempered' if tempered else 'untempered'}"
-                out["runs"][label] = {"seconds": sec, "rounds": res.rounds, "final_ess": res.ess,
+                w = res.weights
+                mean_z = np.sum(w[:, None] * res.particles, 0)
+                sd_z = np.sqrt(np.sum(w[:, None] * (res.particles - mean_z) ** 2, 0))
+                zscore = {n: float((mean_z[i] - z[i]) / sd_z[i]) if sd_z[i] > 0 else None
+                          for i, n in enumerate(F.SPACE.names)}
+                out["runs"][label] = {"seconds": sec, "rounds": res.rounds, "history": getattr(res, "history", []), "final_ess": res.ess,
+                                      "truth_z_error_in_posterior_sd": zscore if res.converged else None,
                                       "converged": res.converged,
                                       "betas": [h["beta"] for h in res.history],
-                                      "posterior_mean": res.mean_natural(), "held_out": sc,
-                                      "sims": int(res.rounds * args.n * st.m_sims * len(sets[key]))}
+                                      "posterior_mean": res.mean_natural() if res.converged else None, "held_out": sc,
+                                      "sims": int(sum(h.get("stage") != "voltage" for h in res.history) * args.n * st.m_sims * len(sets[key]))}
                 print(label, json.dumps({k: (round(v, 3) if isinstance(v, float) else v) for k, v in out["runs"][label].items()
-                                         if k not in ("betas",)}, default=str)[:900], flush=True)
+                                         if k not in ("betas", "history")}, default=str)[:900], flush=True)
     return out
 
 
@@ -142,6 +177,7 @@ def run_full(args):
     z_all = draw_population(11, rng)
     z_src, z_tgt = z_all[:8], z_all[8:]
     src_cells = [make_cell(z, templates, seed=1000 + j) for j, z in enumerate(z_src)]
+    b1 = population_rate(src_cells)
     tgt = {"in_family": [make_cell(z, templates, seed=2000 + j) for j, z in enumerate(z_tgt)],
            "omitted_reset": [make_cell(z, templates, seed=3000 + j, reset_offset_mv=8.0) for j, z in enumerate(z_tgt)]}
     st = F.Settings(n_particles=args.n, tempered=not args.untempered)
@@ -155,11 +191,27 @@ def run_full(args):
     with F.make_pool(sets) as pool:
         parts, weights = [], []
         for j in range(8):
-            res, sec = fit(pool, f"src{j}", F.WeakPrior(), st, ("src", j))
-            parts.append(res.particles); weights.append(res.weights)
-            out["source"].append({"truth": F.SPACE.as_dict(z_src[j]), "posterior_mean": res.mean_natural(),
-                                  "ess": res.ess, "rounds": res.rounds, "converged": res.converged, "seconds": sec})
+            res, sec = fit(pool, f"src{j}", F.WeakPrior(), st, ("src", j), getattr(args, "v12", False))
+            if res.converged:
+                parts.append(res.particles)
+                weights.append(res.weights)
+            out["source"].append({"truth": F.SPACE.as_dict(z_src[j]), "posterior_mean": res.mean_natural() if res.converged else None,
+                                  "ess": res.ess, "rounds": res.rounds, "history": getattr(res, "history", []), "converged": res.converged, "seconds": sec})
+            if res.converged and getattr(args, "v12", False):
+                w = res.weights
+                mu = w @ res.particles
+                sd = np.sqrt(w @ ((res.particles - mu) ** 2))
+                out["source"][-1]["truth_z_error_in_posterior_sd"] = {
+                    n: float((mu[d] - z_src[j, d]) / sd[d]) if sd[d] > 0 else None
+                    for d, n in enumerate(F.SPACE.names)}
+                calib = np.stack([sw.counts for sw in src_cells[j]["calibration"]])
+                out["source"][-1]["held_out"] = score(
+                    pool, res, src_cells[j], st, ("src", j, "pred"), calib,
+                    np.random.default_rng(F.seed_for("src", j, "check")), b1)
             print("source", j, round(sec), "s rounds", res.rounds, "ess", round(res.ess), flush=True)
+        if len(parts) != len(src_cells):
+            out["failure"] = "Source fits failed. Prior learning and target comparisons blocked."
+            return out
         S, info = F.learn_source_prior(parts, weights)
         priors = {"W": F.WeakPrior(), "S": S, "S-": F.mismatched(S, info["tau_z"]), "Sx3": F.widened(S)}
         out["source_prior"] = info
@@ -174,15 +226,15 @@ def run_full(args):
                     for name, prior in priors.items():
                         if k == 0:
                             draws = prior.sample(st.ensemble, prng)
-                            sc = _score(pool, draws, c, st, (kind, j, k, "pred"), calib)
+                            sc = _score(pool, draws, c, st, (kind, j, k, "pred"), calib, b1)
                             arms[name] = {"held_out": sc}
                         else:
-                            res, sec = fit(pool, f"{kind}{j}k{k}", prior, st, (kind, j, k))
-                            sc = score(pool, res, c, st, (kind, j, k, "pred"), calib, prng)
-                            arms[name] = {"held_out": sc, "ess": res.ess, "rounds": res.rounds,
+                            res, sec = fit(pool, f"{kind}{j}k{k}", prior, st, (kind, j, k), args.v12)
+                            sc = score(pool, res, c, st, (kind, j, k, "pred"), calib, prng, b1)
+                            arms[name] = {"held_out": sc, "ess": res.ess, "rounds": res.rounds, "history": getattr(res, "history", []),
                                           "converged": res.converged, "seconds": sec,
-                                          "posterior_mean": res.mean_natural()}
-                        print(kind, j, k, name, json.dumps({a: round(b, 4) for a, b in arms[name]["held_out"].items()}),
+                                          "posterior_mean": res.mean_natural() if res.converged else None}
+                        print(kind, j, k, name, sc["method_crps"] if sc is not None else "fit failed",
                               flush=True)
                     row["budgets"][str(k)] = arms
                 out["targets"][kind].append(row)
@@ -194,17 +246,29 @@ def main():
     ap.add_argument("mode", choices=["smoke", "full"])
     ap.add_argument("--untempered", action="store_true")
     ap.add_argument("--n", type=int, default=None)
+    ap.add_argument("--v12", action="store_true")
     args = ap.parse_args()
-    args.n = args.n or (300 if args.mode == "smoke" else 2000)
+    if args.v12 and args.untempered:
+        ap.error("--v12 requires staged tempering")
+    args.n = args.n or 1000
     t = time.perf_counter()
     out = run_smoke(args) if args.mode == "smoke" else run_full(args)
+    runs = (out["runs"].values() if args.mode == "smoke" else
+            [arm for rows in out["targets"].values() for row in rows
+             for arms in row["budgets"].values() for arm in arms.values()])
+    failed = bool(out.get("failure")) or any(not r.get("converged", True) for r in runs)
+    out["all_fits_converged"] = not failed
     out["status"] = ("E0b section 7 step 1, synthetic known truth; stimuli from the development cell "
                      "(inputs only); no cohort data")
-    out["tempering"] = "untempered (spec v1.0 as written)" if args.untempered else "adaptive tempering (proposed v1.1)"
+    out["tempering"] = "untempered diagnostic with v1.1 likelihood" if args.untempered else "adaptive tempering (adopted v1.1)"
+    if args.v12:
+        out["tempering"] = "v1.2 candidate B staged conditional ESS"
     out["elapsed_s"] = time.perf_counter() - t
-    path = ROOT / f"results/e0b_synthetic_{args.mode}{'_untempered' if args.untempered else ''}.json"
-    path.write_text(json.dumps(out, indent=2, default=float) + "\n", encoding="utf-8")
+    path = ROOT / f"results/e0b_synthetic_{args.mode}{'_v12' if args.v12 else ''}{'_untempered' if args.untempered else ''}.json"
+    path.write_text(json.dumps(out, indent=2, default=float) + "\n", encoding="utf-8", newline="\n")
     print("wrote", path.name, "elapsed", round(out["elapsed_s"]))
+    if failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
