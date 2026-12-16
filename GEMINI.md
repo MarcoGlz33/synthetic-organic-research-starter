@@ -9,3 +9,4 @@ Non-negotiable rules (details in `HANDOFF.md` §2):
 - **Disk.** No files on C:. Use F: for scratch, logs and caches.
 - **Memory.** Pooled scripts set single-threaded BLAS before importing numpy and use at most 20 workers.
 - **Tests and logging.** All tests must pass before a commit, and every download goes in `evidence/e0a_download_ledger.json`.
+- **v1.8 is the last synthetic round** (owner, 2026-12-16). After `v18-confirm-01`, draft a consolidated v2.0 fitting spec for owner adoption; no v1.9. See `HANDOFF.md`.
