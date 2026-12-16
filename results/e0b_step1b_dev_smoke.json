@@ -1,0 +1,181 @@
+{
+ "status": "v2.0 Step 1b on development cell 469803127; engineering check only; not blind; no cohort file opened; arms W and W_weak only (no source cells)",
+ "spec": "experiments/E0_cell_prior_transfer/e0b_fitting_spec_v2_0.md",
+ "mode": "smoke",
+ "n_final": 2048,
+ "calibration": [
+  55,
+  57
+ ],
+ "held_out": [
+  56,
+  58,
+  60
+ ],
+ "adapter": {
+  "55": {
+   "bias_pa": 0.8047044476079679,
+   "spikes_scored": 38,
+   "spikes_total": 38,
+   "samples_10khz": 210200,
+   "scored_start_10khz": 20200,
+   "n_bins": 950,
+   "starting_time_s_nwb": 1024.0,
+   "psd": null,
+   "mask_50ms": {
+    "masked_fraction": 0.09695528068506187,
+    "events": 38
+   },
+   "d2": {
+    "raw_sd": 0.02885736128629883,
+    "rho": 0.56504323674485,
+    "block_sd": 0.015813209326261585,
+    "block_sd_ar1": 0.015813209326261585,
+    "block_sd_white": 0.005422064261485863,
+    "se_rho": 0.05224011185047931,
+    "se_log_sd": 0.2095983891882731
+   },
+   "mask_100ms": {
+    "masked_fraction": 0.1596098953377736,
+    "events": 38
+   },
+   "spikes_10khz_detector": 38,
+   "spike_time_mae_ms": 0.05092105263166128,
+   "spike_count_matched": true
+  },
+  "57": {
+   "bias_pa": -5.756731463052445,
+   "spikes_scored": 18,
+   "spikes_total": 18,
+   "samples_10khz": 210200,
+   "scored_start_10khz": 20200,
+   "n_bins": 950,
+   "starting_time_s_nwb": 1024.0,
+   "psd": null,
+   "mask_50ms": {
+    "masked_fraction": 0.04609895337773551,
+    "events": 18
+   },
+   "d2": {
+    "raw_sd": 0.027788025147027034,
+    "rho": 0.5608886887822032,
+    "block_sd": 0.015155733569742372,
+    "block_sd_ar1": 0.015155733569742372,
+    "block_sd_white": 0.00525049414069805,
+    "se_rho": 0.035146945205624565,
+    "se_log_sd": 0.12687052044267913
+   },
+   "mask_100ms": {
+    "masked_fraction": 0.07526165556612752,
+    "events": 18
+   },
+   "spikes_10khz_detector": 18,
+   "spike_time_mae_ms": 0.061388888889130695,
+   "spike_count_matched": true
+  },
+  "56": {
+   "bias_pa": -0.6190033294967145,
+   "spikes_scored": 23,
+   "spikes_total": 23,
+   "samples_10khz": 210200,
+   "scored_start_10khz": 20200,
+   "n_bins": 950,
+   "starting_time_s_nwb": 1024.0,
+   "psd": null
+  },
+  "58": {
+   "bias_pa": -6.004332881587304,
+   "spikes_scored": 16,
+   "spikes_total": 16,
+   "samples_10khz": 210200,
+   "scored_start_10khz": 20200,
+   "n_bins": 950,
+   "starting_time_s_nwb": 1280.0,
+   "psd": null
+  },
+  "60": {
+   "bias_pa": -4.2092232477308755,
+   "spikes_scored": 14,
+   "spikes_total": 14,
+   "samples_10khz": 210200,
+   "scored_start_10khz": 20200,
+   "n_bins": 950,
+   "starting_time_s_nwb": 1280.0,
+   "psd": null
+  }
+ },
+ "fits": [
+  {
+   "budget": 1,
+   "mask_ms": 50,
+   "drift": "D0",
+   "drift_clock": null,
+   "diagnostics": {
+    "family": "mixture",
+    "period": 0,
+    "profile": {
+     "single": 37542.168355084934,
+     "mixture": 38019.18940703494,
+     "switching": 36351.613326312865
+    },
+    "silent": false,
+    "n_events": 38,
+    "mode": [
+     1.678057272703396,
+     2.8016858016553545,
+     -75.99548695512526,
+     38.706792368144214,
+     2.6989700043360187,
+     6.821531356168028,
+     4.892718192595504,
+     6.0682826641043714,
+     0.5440680443502757,
+     1.5563025007672873,
+     0.15000000000000002,
+     -0.045292062084603596,
+     0.5863350145080255,
+     -0.12645537431818696
+    ],
+    "optimizer_success": true,
+    "final_n": 2048,
+    "anchors_successful": 8,
+    "fast_anchors_successful": 4,
+    "reset_anchors_successful": 0,
+    "measurement_model": {
+     "sd_hat": 0.015813209326261585,
+     "rho_hat": 0.56504323674485,
+     "extra_rho": true,
+     "se_log_sd": 0.4191967783765462,
+     "se_rho": 0.10448022370095862,
+     "use_th": true,
+     "use_drift": false,
+     "tail_names": [
+      "log_sd",
+      "rho",
+      "log_th"
+     ]
+    },
+    "in_support": 918,
+    "block_sd": {},
+    "rho": {},
+    "thresh_sd": {},
+    "beta": {}
+   },
+   "arms": {
+    "W": {
+     "ess": 1.0014657749046196,
+     "converged": false,
+     "max_weight": 0.9992678135553226
+    },
+    "W_weak": {
+     "ess": 1.0014704353971693,
+     "converged": false,
+     "max_weight": 0.9992654865128415
+    }
+   },
+   "seconds": 16.468073199999708
+  }
+ ],
+ "budget_0": null,
+ "elapsed_s": 18.550199899999825
+}

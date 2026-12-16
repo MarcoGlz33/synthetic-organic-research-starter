@@ -1,0 +1,4375 @@
+{
+ "status": "v2.1 choice 3 synthetic check; engineering check, not a new synthetic round",
+ "namespace": "v21-jitter-01",
+ "rows": [
+  {
+   "panel": 1,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    18,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5486.4174468634,
+     "thresh_sd_mv": 0.18773706431924514,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.014174473684210525,
+        "skill_b2": 0.16360381947259484,
+        "predicted": 15.65,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014899763157894737,
+        "skill_b2": 0.15215624463151622,
+        "predicted": 15.735,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014189394736842106,
+        "skill_b2": 0.1627233697494841,
+        "predicted": 15.695,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014857657894736842,
+        "skill_b2": 0.1545521675772883,
+        "predicted": 15.785,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5493.523560383861,
+     "thresh_sd_mv": 0.17615422556351124,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.014430131578947368,
+        "skill_b2": 0.14851815975474802,
+        "predicted": 16.155,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014328815789473686,
+        "skill_b2": 0.184644959776184,
+        "predicted": 15.985,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014443842105263158,
+        "skill_b2": 0.1477091398151703,
+        "predicted": 16.08,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014221026315789474,
+        "skill_b2": 0.19077852251736038,
+        "predicted": 16.065,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 14.961309100001017
+  },
+  {
+   "panel": 0,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    40,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5579.172145381431,
+     "thresh_sd_mv": 0.18365912121557532,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03020168421052632,
+        "skill_b2": 0.12721627661691426,
+        "predicted": 38.12,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029351315789473687,
+        "skill_b2": 0.10933598661583976,
+        "predicted": 38.06,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03014673684210526,
+        "skill_b2": 0.1288041737840504,
+        "predicted": 38.21,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029105578947368423,
+        "skill_b2": 0.11679285715601218,
+        "predicted": 38.02,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5571.032158793395,
+     "thresh_sd_mv": 0.18509707170174172,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.029915789473684208,
+        "skill_b2": 0.13547820900377494,
+        "predicted": 38.25,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.02911205263157895,
+        "skill_b2": 0.11659641357570782,
+        "predicted": 37.96,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.029849236842105265,
+        "skill_b2": 0.13740148100362481,
+        "predicted": 38.275,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029091,
+        "skill_b2": 0.1172352544872669,
+        "predicted": 37.92,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 15.589577599999757
+  },
+  {
+   "panel": 0,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    32,
+    30
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2889.3932437757194,
+     "thresh_sd_mv": 1.1780425046231269,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.021717526315789472,
+        "skill_b2": 0.230534326261293,
+        "predicted": 31.69,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.018678631578947363,
+        "skill_b2": 0.30274934328667935,
+        "predicted": 31.71,
+        "observed": 30,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02149678947368421,
+        "skill_b2": 0.23835517199020984,
+        "predicted": 31.15,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.01845905263157895,
+        "skill_b2": 0.31094595900801547,
+        "predicted": 31.17,
+        "observed": 30,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 3942.0810816431554,
+     "thresh_sd_mv": 1.1755268485796277,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02225421052631579,
+        "skill_b2": 0.21151926572296087,
+        "predicted": 32.11,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.01827834210526316,
+        "skill_b2": 0.3176916637249879,
+        "predicted": 31.795,
+        "observed": 30,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.022355289473684207,
+        "skill_b2": 0.20793797477818643,
+        "predicted": 31.705,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.018474815789473683,
+        "skill_b2": 0.31035753944700406,
+        "predicted": 31.545,
+        "observed": 30,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 15.789862999999968
+  },
+  {
+   "panel": 1,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    7,
+    9
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2638.327729759155,
+     "thresh_sd_mv": 0.8301250932384506,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.004234526315789474,
+        "skill_b2": 0.4050012553251444,
+        "predicted": 10.46,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008914447368421051,
+        "skill_b2": 0.001116008279881342,
+        "predicted": 10.485,
+        "observed": 9,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.004363131578947368,
+        "skill_b2": 0.3869307642167995,
+        "predicted": 10.215,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008854631578947367,
+        "skill_b2": 0.007818502791097082,
+        "predicted": 10.36,
+        "observed": 9,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 1743.252835146904,
+     "thresh_sd_mv": 0.8059677985960172,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.004362526315789474,
+        "skill_b2": 0.3870158105224045,
+        "predicted": 10.12,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008626026315789471,
+        "skill_b2": 0.03343423962300729,
+        "predicted": 10.205,
+        "observed": 9,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.00446957894736842,
+        "skill_b2": 0.371973707426692,
+        "predicted": 10.0,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008742473684210527,
+        "skill_b2": 0.02038604859259341,
+        "predicted": 10.06,
+        "observed": 9,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 15.91469540000071
+  },
+  {
+   "panel": 1,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    17,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5253.691938455211,
+     "thresh_sd_mv": 1.4650546105051563,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.016728078947368424,
+        "skill_b2": -0.02497668296614819,
+        "predicted": 13.035,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.016367157894736844,
+        "skill_b2": 0.10133329085016052,
+        "predicted": 13.08,
+        "observed": 19,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.016450210526315793,
+        "skill_b2": -0.007950899347619167,
+        "predicted": 12.6,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.01637544736842105,
+        "skill_b2": 0.10087814316451593,
+        "predicted": 12.715,
+        "observed": 19,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5544.227642201024,
+     "thresh_sd_mv": 1.4580853581486704,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01648844736842105,
+        "skill_b2": -0.010293778748861726,
+        "predicted": 12.815,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.016624789473684207,
+        "skill_b2": 0.08718758976297569,
+        "predicted": 12.87,
+        "observed": 19,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.016321315789473687,
+        "skill_b2": -5.3154469926486314e-05,
+        "predicted": 12.28,
+        "observed": 17,
+        "covered": false
+       },
+       {
+        "crps": 0.016467315789473684,
+        "skill_b2": 0.09583395087694035,
+        "predicted": 12.55,
+        "observed": 19,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 16.03677400000015
+  },
+  {
+   "panel": 0,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    34,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 3962.4308726470167,
+     "thresh_sd_mv": 0.2636724360452385,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02680234210526316,
+        "skill_b2": 0.13243826840756967,
+        "predicted": 30.865,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.029997026315789467,
+        "skill_b2": 0.09034637290778391,
+        "predicted": 31.015,
+        "observed": 37,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02664815789473684,
+        "skill_b2": 0.13742903824936492,
+        "predicted": 30.87,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.029874815789473683,
+        "skill_b2": 0.094052381875529,
+        "predicted": 31.015,
+        "observed": 37,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 3621.0728822719902,
+     "thresh_sd_mv": 0.26337530456104924,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02627307894736842,
+        "skill_b2": 0.1495699227953804,
+        "predicted": 31.165,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.030673605263157887,
+        "skill_b2": 0.06982925607730783,
+        "predicted": 31.105,
+        "observed": 37,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02611686842105263,
+        "skill_b2": 0.15462628220498886,
+        "predicted": 31.115,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.030402236842105256,
+        "skill_b2": 0.07805844739414447,
+        "predicted": 31.145,
+        "observed": 37,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.15859459999956
+  },
+  {
+   "panel": 0,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    35,
+    38
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 8089.80044905712,
+     "thresh_sd_mv": 2.0734601375021846,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03172294736842105,
+        "skill_b2": -0.009095786861870847,
+        "predicted": 31.86,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026516342105263158,
+        "skill_b2": 0.20614695350147505,
+        "predicted": 31.825,
+        "observed": 38,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03106457894736842,
+        "skill_b2": 0.011846680815280064,
+        "predicted": 30.78,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.027070026315789475,
+        "skill_b2": 0.18957061368885808,
+        "predicted": 30.775,
+        "observed": 38,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 8142.4764590637415,
+     "thresh_sd_mv": 2.0581072167810754,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.030752131578947364,
+        "skill_b2": 0.02178552159914815,
+        "predicted": 32.035,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026436157894736845,
+        "skill_b2": 0.2085475289486729,
+        "predicted": 31.8,
+        "observed": 38,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030597052631578952,
+        "skill_b2": 0.026718528315170298,
+        "predicted": 30.94,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026706394736842106,
+        "skill_b2": 0.2004571091038173,
+        "predicted": 30.995,
+        "observed": 38,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.37698509999973
+  },
+  {
+   "panel": 0,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    40,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5362.4089154537305,
+     "thresh_sd_mv": 0.17592198710909585,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.030418605263157893,
+        "skill_b2": 0.12141980489947146,
+        "predicted": 38.255,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029106289473684217,
+        "skill_b2": 0.11683957808397993,
+        "predicted": 38.225,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030270973684210528,
+        "skill_b2": 0.12568384594647075,
+        "predicted": 38.225,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029333210526315795,
+        "skill_b2": 0.10995420395324695,
+        "predicted": 38.19,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5369.125297759254,
+     "thresh_sd_mv": 0.17717112691137143,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02998286842105263,
+        "skill_b2": 0.13400518665637273,
+        "predicted": 37.965,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028792157894736842,
+        "skill_b2": 0.126371146099585,
+        "predicted": 38.2,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.029900894736842105,
+        "skill_b2": 0.13637283155145352,
+        "predicted": 38.0,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028851763157894735,
+        "skill_b2": 0.12456256759951423,
+        "predicted": 38.115,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 26.845852500000547
+  },
+  {
+   "panel": 1,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    7,
+    9
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2145.3532903744995,
+     "thresh_sd_mv": 0.7990468599114979,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.0045445,
+        "skill_b2": 0.3614464538589697,
+        "predicted": 9.605,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008864368421052631,
+        "skill_b2": 0.006727467608892979,
+        "predicted": 9.58,
+        "observed": 9,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.004439263157894738,
+        "skill_b2": 0.37623341803786703,
+        "predicted": 9.31,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.00877684210526316,
+        "skill_b2": 0.016534989273786604,
+        "predicted": 9.45,
+        "observed": 9,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 1477.296011757768,
+     "thresh_sd_mv": 0.7779951482078661,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.004396552631578947,
+        "skill_b2": 0.3822347290812157,
+        "predicted": 9.635,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008471000000000001,
+        "skill_b2": 0.05080528896993697,
+        "predicted": 9.78,
+        "observed": 9,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.004317894736842106,
+        "skill_b2": 0.3932870511444124,
+        "predicted": 9.5,
+        "observed": 7,
+        "covered": true
+       },
+       {
+        "crps": 0.008474394736842103,
+        "skill_b2": 0.050424901028033764,
+        "predicted": 9.565,
+        "observed": 9,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 26.835806299999604
+  },
+  {
+   "panel": 1,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    18,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5391.248196198786,
+     "thresh_sd_mv": 0.1693417662095423,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.014479763157894735,
+        "skill_b2": 0.14663658401122504,
+        "predicted": 15.855,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.0142535,
+        "skill_b2": 0.19169480485436996,
+        "predicted": 15.855,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014606105263157894,
+        "skill_b2": 0.1391906244775707,
+        "predicted": 15.85,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014307763157894733,
+        "skill_b2": 0.18861758224719838,
+        "predicted": 15.785,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5348.853182366808,
+     "thresh_sd_mv": 0.16722151496003732,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.014556157894736842,
+        "skill_b2": 0.14213426771749482,
+        "predicted": 16.0,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.014595105263157895,
+        "skill_b2": 0.17232262897478834,
+        "predicted": 15.99,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014561763157894736,
+        "skill_b2": 0.14180392208519566,
+        "predicted": 15.975,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.0145715,
+        "skill_b2": 0.17366126557936323,
+        "predicted": 15.955,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 27.408435900000768
+  },
+  {
+   "panel": 2,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    14,
+    16
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 1546.704522556206,
+     "thresh_sd_mv": 0.7068037875609929,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.008200184210526314,
+        "skill_b2": 0.3894111400556298,
+        "predicted": 14.465,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.009979421052631578,
+        "skill_b2": 0.33731619679563285,
+        "predicted": 14.56,
+        "observed": 16,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.008264526315789474,
+        "skill_b2": 0.3846202022314986,
+        "predicted": 14.43,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.010055105263157893,
+        "skill_b2": 0.33229038415484125,
+        "predicted": 14.39,
+        "observed": 16,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 1547.1332670700833,
+     "thresh_sd_mv": 0.6887156004960507,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.0076927368421052635,
+        "skill_b2": 0.4271958656436533,
+        "predicted": 14.35,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.009798315789473683,
+        "skill_b2": 0.34934249811480145,
+        "predicted": 14.52,
+        "observed": 16,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.008111763157894736,
+        "skill_b2": 0.39599500553173606,
+        "predicted": 14.245,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.009905157894736843,
+        "skill_b2": 0.34224764438684085,
+        "predicted": 14.55,
+        "observed": 16,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 12.265853799999604
+  },
+  {
+   "panel": 1,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    18,
+    22
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2866.9148118838502,
+     "thresh_sd_mv": 0.21642641468173418,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.016686815789473685,
+        "skill_b2": 0.02578405098514802,
+        "predicted": 11.955,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020805578947368425,
+        "skill_b2": 0.010660127223799498,
+        "predicted": 12.16,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.016669473684210526,
+        "skill_b2": 0.026796524290421897,
+        "predicted": 11.94,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020808263157894732,
+        "skill_b2": 0.01053248855018607,
+        "predicted": 12.09,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 2335.115778695393,
+     "thresh_sd_mv": 0.2103900525672306,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01648134210526316,
+        "skill_b2": 0.03778009281758743,
+        "predicted": 12.195,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.02058223684210526,
+        "skill_b2": 0.02128041568419703,
+        "predicted": 12.265,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.016632473684210523,
+        "skill_b2": 0.02895667219211384,
+        "predicted": 12.18,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.02054236842105263,
+        "skill_b2": 0.023176225395225902,
+        "predicted": 12.26,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 13.430144399999335
+  },
+  {
+   "panel": 0,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    32,
+    30
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 3991.8965513752732,
+     "thresh_sd_mv": 1.3933251542851433,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.022096657894736846,
+        "skill_b2": 0.21651947651682868,
+        "predicted": 31.765,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.018051473684210523,
+        "skill_b2": 0.32592931223473476,
+        "predicted": 31.63,
+        "observed": 30,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.021813789473684207,
+        "skill_b2": 0.22654913347485983,
+        "predicted": 31.03,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.01841642105263158,
+        "skill_b2": 0.31230159806949853,
+        "predicted": 31.12,
+        "observed": 30,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4487.661727828755,
+     "thresh_sd_mv": 1.3762574023827914,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.021383210526315793,
+        "skill_b2": 0.24181615804898737,
+        "predicted": 31.41,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.018639342105263156,
+        "skill_b2": 0.30397737203159014,
+        "predicted": 31.575,
+        "observed": 30,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.021527842105263154,
+        "skill_b2": 0.23668796057560992,
+        "predicted": 30.93,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.018941000000000003,
+        "skill_b2": 0.29271298729867223,
+        "predicted": 31.14,
+        "observed": 30,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 30.102674199999456
+  },
+  {
+   "panel": 2,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    19,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5467.0460540372,
+     "thresh_sd_mv": 0.1939472595755556,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01440857894736842,
+        "skill_b2": 0.17592964148554713,
+        "predicted": 19.48,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.012295026315789473,
+        "skill_b2": 0.29681013089443053,
+        "predicted": 19.415,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014560789473684211,
+        "skill_b2": 0.16722425954268483,
+        "predicted": 19.45,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.0123135,
+        "skill_b2": 0.29575356482875115,
+        "predicted": 19.385,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5538.228775807682,
+     "thresh_sd_mv": 0.19164772379407236,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.014629552631578946,
+        "skill_b2": 0.1632914858537674,
+        "predicted": 19.205,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.011948,
+        "skill_b2": 0.31665761908262624,
+        "predicted": 19.4,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01469657894736842,
+        "skill_b2": 0.15945804743598202,
+        "predicted": 19.18,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.011836447368421052,
+        "skill_b2": 0.3230376526330746,
+        "predicted": 19.425,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 14.393508200000724
+  },
+  {
+   "panel": 1,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    17,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7409.3059077602775,
+     "thresh_sd_mv": 1.5091794964327385,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.016967368421052627,
+        "skill_b2": -0.04099147644577572,
+        "predicted": 13.49,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.01691707894736842,
+        "skill_b2": 0.06966369551240226,
+        "predicted": 13.415,
+        "observed": 19,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01652694736842105,
+        "skill_b2": -0.01397051771726221,
+        "predicted": 13.02,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.017094842105263155,
+        "skill_b2": 0.05988780453829523,
+        "predicted": 13.08,
+        "observed": 19,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7676.710915209262,
+     "thresh_sd_mv": 1.5061775653555713,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.016758000000000002,
+        "skill_b2": -0.028146187987120763,
+        "predicted": 13.42,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.01639197368421053,
+        "skill_b2": 0.09854128670371676,
+        "predicted": 13.575,
+        "observed": 19,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01662423684210526,
+        "skill_b2": -0.019939475916312954,
+        "predicted": 13.045,
+        "observed": 17,
+        "covered": true
+       },
+       {
+        "crps": 0.016133078947368422,
+        "skill_b2": 0.11277892036815274,
+        "predicted": 13.085,
+        "observed": 19,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 30.415490499999578
+  },
+  {
+   "panel": 0,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    34,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 3553.0695856418383,
+     "thresh_sd_mv": 0.23514967043045004,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.026603368421052626,
+        "skill_b2": 0.1389107318566103,
+        "predicted": 32.42,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.03051642105263157,
+        "skill_b2": 0.07364986921815142,
+        "predicted": 32.25,
+        "observed": 37,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.026687710526315786,
+        "skill_b2": 0.13618077373456838,
+        "predicted": 32.335,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.03071902631578947,
+        "skill_b2": 0.06749962598681991,
+        "predicted": 32.205,
+        "observed": 37,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 3568.156885683012,
+     "thresh_sd_mv": 0.2341223807485457,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.026112263157894732,
+        "skill_b2": 0.15480666897784146,
+        "predicted": 32.27,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.030487736842105265,
+        "skill_b2": 0.07452060114725245,
+        "predicted": 32.5,
+        "observed": 37,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.026315710526315792,
+        "skill_b2": 0.14822155002573323,
+        "predicted": 32.185,
+        "observed": 34,
+        "covered": true
+       },
+       {
+        "crps": 0.030577026315789478,
+        "skill_b2": 0.07181014845418743,
+        "predicted": 32.445,
+        "observed": 37,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.27179210000031
+  },
+  {
+   "panel": 0,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    35,
+    38
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 8187.62833459808,
+     "thresh_sd_mv": 2.597831898890232,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.030705368421052627,
+        "skill_b2": 0.023339533501828047,
+        "predicted": 32.72,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026865605263157892,
+        "skill_b2": 0.19616040616946295,
+        "predicted": 32.565,
+        "observed": 38,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03094860526315789,
+        "skill_b2": 0.015602781920720621,
+        "predicted": 30.775,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026854631578947366,
+        "skill_b2": 0.19648874724989673,
+        "predicted": 30.82,
+        "observed": 38,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 8114.667444744951,
+     "thresh_sd_mv": 2.537518210290897,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03128997368421053,
+        "skill_b2": 0.004744711866611628,
+        "predicted": 32.325,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.026589473684210524,
+        "skill_b2": 0.20442247561069116,
+        "predicted": 32.58,
+        "observed": 38,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03110860526315789,
+        "skill_b2": 0.010513584732239178,
+        "predicted": 31.015,
+        "observed": 35,
+        "covered": true
+       },
+       {
+        "crps": 0.02687771052631579,
+        "skill_b2": 0.19579820737569897,
+        "predicted": 31.315,
+        "observed": 38,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.332815899999332
+  },
+  {
+   "panel": 2,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    20,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7822.716347716612,
+     "thresh_sd_mv": 3.2419679426004366,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.015240026315789475,
+        "skill_b2": 0.1881552449667827,
+        "predicted": 17.935,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014712605263157897,
+        "skill_b2": 0.0892156070012895,
+        "predicted": 18.055,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01692255263157895,
+        "skill_b2": 0.098526123836995,
+        "predicted": 16.465,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014187236842105265,
+        "skill_b2": 0.12173855925280719,
+        "predicted": 16.225,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7882.945962561504,
+     "thresh_sd_mv": 3.292945884378265,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.015260552631578946,
+        "skill_b2": 0.1870617966046514,
+        "predicted": 17.825,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014989315789473686,
+        "skill_b2": 0.07208583125871748,
+        "predicted": 18.14,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01654247368421053,
+        "skill_b2": 0.11877314267579497,
+        "predicted": 16.37,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014677763157894739,
+        "skill_b2": 0.0913725088636923,
+        "predicted": 16.435,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.162522099999478
+  },
+  {
+   "panel": 1,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    18,
+    22
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2640.4709390072258,
+     "thresh_sd_mv": 0.18474912080911576,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.017142999999999995,
+        "skill_b2": -0.0002971744525368525,
+        "predicted": 13.07,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020388789473684214,
+        "skill_b2": 0.029381672664518965,
+        "predicted": 12.88,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.017134473684210526,
+        "skill_b2": 0.000200337627769831,
+        "predicted": 13.05,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020494105263157893,
+        "skill_b2": 0.024368062829913772,
+        "predicted": 12.83,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 2394.488216086086,
+     "thresh_sd_mv": 0.18893722239493943,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.017274052631578943,
+        "skill_b2": -0.007944119390586923,
+        "predicted": 13.1,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020517394736842106,
+        "skill_b2": 0.023259356007418464,
+        "predicted": 13.155,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01721155263157895,
+        "skill_b2": -0.004297232999448841,
+        "predicted": 13.115,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.020420342105263157,
+        "skill_b2": 0.027879594155850618,
+        "predicted": 13.215,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 25.482004499999675
+  },
+  {
+   "panel": 2,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    19,
+    19
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 6145.991032744389,
+     "thresh_sd_mv": 0.19024021515675846,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01432221052631579,
+        "skill_b2": 0.18151801219949137,
+        "predicted": 19.69,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.01243028947368421,
+        "skill_b2": 0.2896370278412661,
+        "predicted": 19.875,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014445315789473685,
+        "skill_b2": 0.1744828244180353,
+        "predicted": 19.69,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.012510999999999998,
+        "skill_b2": 0.2850246035305083,
+        "predicted": 19.87,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 6192.798994777125,
+     "thresh_sd_mv": 0.19497851415442302,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01484723684210526,
+        "skill_b2": 0.15151394391650097,
+        "predicted": 19.875,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.01250942105263158,
+        "skill_b2": 0.2851148368068842,
+        "predicted": 19.99,
+        "observed": 19,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.014752605263157893,
+        "skill_b2": 0.15692192494730806,
+        "predicted": 19.845,
+        "observed": 19,
+        "covered": true
+       },
+       {
+        "crps": 0.012510052631578948,
+        "skill_b2": 0.2850787434963338,
+        "predicted": 19.97,
+        "observed": 19,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 26.123787399999856
+  },
+  {
+   "panel": 3,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    40,
+    40
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5411.768466304323,
+     "thresh_sd_mv": 0.18631193703278007,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.031495605263157894,
+        "skill_b2": 0.12739719574856923,
+        "predicted": 40.175,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029216868421052634,
+        "skill_b2": 0.19593201170916363,
+        "predicted": 40.205,
+        "observed": 40,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03138402631578947,
+        "skill_b2": 0.13048855092512768,
+        "predicted": 40.165,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.029208631578947365,
+        "skill_b2": 0.19615869517728912,
+        "predicted": 40.2,
+        "observed": 40,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5409.160996115546,
+     "thresh_sd_mv": 0.18533906260051053,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.030390631578947367,
+        "skill_b2": 0.15801109020812487,
+        "predicted": 40.3,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028684131578947367,
+        "skill_b2": 0.21059329007571626,
+        "predicted": 40.145,
+        "observed": 40,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030420078947368416,
+        "skill_b2": 0.15719523491506615,
+        "predicted": 40.325,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028786342105263155,
+        "skill_b2": 0.20778038723162962,
+        "predicted": 40.125,
+        "observed": 40,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 15.134579499999745
+  },
+  {
+   "panel": 2,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    23,
+    22
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4364.607646395849,
+     "thresh_sd_mv": 0.39352784020857645,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01894607894736842,
+        "skill_b2": 0.11427247768205517,
+        "predicted": 14.615,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.014972736842105263,
+        "skill_b2": 0.2643030177586069,
+        "predicted": 14.65,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.018960763157894737,
+        "skill_b2": 0.11358599213310328,
+        "predicted": 14.635,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.015030026315789471,
+        "skill_b2": 0.2614880552472011,
+        "predicted": 14.615,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4826.150761400494,
+     "thresh_sd_mv": 0.3986927511121374,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.019081499999999998,
+        "skill_b2": 0.10794155539727734,
+        "predicted": 14.525,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.014744447368421053,
+        "skill_b2": 0.27552019726547206,
+        "predicted": 14.585,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.018981736842105263,
+        "skill_b2": 0.11260547424329226,
+        "predicted": 14.48,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.014704947368421052,
+        "skill_b2": 0.2774610602556513,
+        "predicted": 14.59,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 16.870821099999375
+  },
+  {
+   "panel": 3,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    44,
+    46
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4710.3775094726125,
+     "thresh_sd_mv": 1.0648465260391262,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.034777394736842104,
+        "skill_b2": 0.10176847948409651,
+        "predicted": 44.065,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.03259971052631579,
+        "skill_b2": 0.19301441210167591,
+        "predicted": 44.135,
+        "observed": 46,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.034746815789473695,
+        "skill_b2": 0.10255827338896906,
+        "predicted": 43.635,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.03223431578947368,
+        "skill_b2": 0.20205953188233938,
+        "predicted": 43.94,
+        "observed": 46,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5007.729267786392,
+     "thresh_sd_mv": 1.0560453961616585,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03505776315789473,
+        "skill_b2": 0.09452711609122699,
+        "predicted": 43.805,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.032473763157894735,
+        "skill_b2": 0.19613216098682218,
+        "predicted": 43.705,
+        "observed": 46,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.034367842105263155,
+        "skill_b2": 0.11234641626682906,
+        "predicted": 43.5,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.0326293947368421,
+        "skill_b2": 0.19227959790559468,
+        "predicted": 43.295,
+        "observed": 46,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 16.261165599999003
+  },
+  {
+   "panel": 2,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    14,
+    16
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 1839.496418145103,
+     "thresh_sd_mv": 0.7818128466830332,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.007719157894736842,
+        "skill_b2": 0.42522854393591203,
+        "predicted": 14.24,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.01000542105263158,
+        "skill_b2": 0.33558966588843453,
+        "predicted": 14.3,
+        "observed": 16,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.007828894736842104,
+        "skill_b2": 0.41705749660395863,
+        "predicted": 14.12,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.009920815789473684,
+        "skill_b2": 0.34120788134050184,
+        "predicted": 14.295,
+        "observed": 16,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 2732.584026213892,
+     "thresh_sd_mv": 0.7725767979890652,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.007616973684210526,
+        "skill_b2": 0.43283721942511477,
+        "predicted": 14.355,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.010104947368421054,
+        "skill_b2": 0.32898061741573825,
+        "predicted": 14.26,
+        "observed": 16,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.007832394736842104,
+        "skill_b2": 0.41679688526219605,
+        "predicted": 14.065,
+        "observed": 14,
+        "covered": true
+       },
+       {
+        "crps": 0.00986244736842105,
+        "skill_b2": 0.345083838377107,
+        "predicted": 14.315,
+        "observed": 16,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 29.286763699999938
+  },
+  {
+   "panel": 3,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    37,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7470.72919523978,
+     "thresh_sd_mv": 3.6036806277732345,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.029748736842105262,
+        "skill_b2": 0.11769791096596105,
+        "predicted": 38.34,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.02851771052631579,
+        "skill_b2": 0.16218578679149132,
+        "predicted": 38.495,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03062092105263158,
+        "skill_b2": 0.09183025967527803,
+        "predicted": 36.505,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.028164999999999996,
+        "skill_b2": 0.1725479752926663,
+        "predicted": 36.6,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7467.541346329814,
+     "thresh_sd_mv": 3.576731668879628,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02990015789473684,
+        "skill_b2": 0.1132069938635083,
+        "predicted": 38.14,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.029273657894736835,
+        "skill_b2": 0.13997701063057622,
+        "predicted": 38.065,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030555947368421058,
+        "skill_b2": 0.09375727989181515,
+        "predicted": 36.2,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.028715473684210523,
+        "skill_b2": 0.1563757557099179,
+        "predicted": 36.27,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 18.18667280000045
+  },
+  {
+   "panel": 3,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    43,
+    38
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5035.309686475246,
+     "thresh_sd_mv": 0.27775762259462616,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03531402631578947,
+        "skill_b2": 0.10997162752736156,
+        "predicted": 36.195,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.02877978947368421,
+        "skill_b2": 0.18089921687211652,
+        "predicted": 36.4,
+        "observed": 38,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03521071052631578,
+        "skill_b2": 0.11257552160428463,
+        "predicted": 36.205,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.02866647368421053,
+        "skill_b2": 0.18412429438644362,
+        "predicted": 36.38,
+        "observed": 38,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5138.436915703279,
+     "thresh_sd_mv": 0.24649751885586066,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03479265789473684,
+        "skill_b2": 0.12311180823342349,
+        "predicted": 36.385,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.02874378947368421,
+        "skill_b2": 0.18192381186505657,
+        "predicted": 36.3,
+        "observed": 38,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03511342105263157,
+        "skill_b2": 0.1150275329141126,
+        "predicted": 36.42,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.028834447368421053,
+        "skill_b2": 0.17934360005900507,
+        "predicted": 36.255,
+        "observed": 38,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.996595000000525
+  },
+  {
+   "panel": 4,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    18,
+    18
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5247.410052078073,
+     "thresh_sd_mv": 0.18165771696023575,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010194552631578948,
+        "skill_b2": 0.4026535893730838,
+        "predicted": 17.755,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.0038648157894736837,
+        "skill_b2": 0.7711993104792305,
+        "predicted": 17.835,
+        "observed": 18,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01016692105263158,
+        "skill_b2": 0.40427265252383315,
+        "predicted": 17.725,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.0037570789473684203,
+        "skill_b2": 0.7775774317412096,
+        "predicted": 17.805,
+        "observed": 18,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5248.0450538955665,
+     "thresh_sd_mv": 0.18110644896938732,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010872815789473684,
+        "skill_b2": 0.36291098589935533,
+        "predicted": 17.795,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.004050052631578947,
+        "skill_b2": 0.7602331171321199,
+        "predicted": 17.84,
+        "observed": 18,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010700131578947367,
+        "skill_b2": 0.37302935960908634,
+        "predicted": 17.775,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.004020789473684211,
+        "skill_b2": 0.7619655232980508,
+        "predicted": 17.81,
+        "observed": 18,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 14.748483100000158
+  },
+  {
+   "panel": 3,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    40,
+    40
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5231.128372130062,
+     "thresh_sd_mv": 0.17713051767044607,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03186057894736842,
+        "skill_b2": 0.11669125140428327,
+        "predicted": 40.49,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.02869981578947368,
+        "skill_b2": 0.209906679344657,
+        "predicted": 40.405,
+        "observed": 40,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03186228947368421,
+        "skill_b2": 0.11664382844747079,
+        "predicted": 40.415,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028789394736842104,
+        "skill_b2": 0.20744061027625949,
+        "predicted": 40.345,
+        "observed": 40,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5239.956267105562,
+     "thresh_sd_mv": 0.1737593602529413,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03062157894736842,
+        "skill_b2": 0.15104152298340312,
+        "predicted": 40.47,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028789263157894738,
+        "skill_b2": 0.20744423258687694,
+        "predicted": 40.4,
+        "observed": 40,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030417263157894732,
+        "skill_b2": 0.15670601277866014,
+        "predicted": 40.45,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.028767131578947367,
+        "skill_b2": 0.20805350523274135,
+        "predicted": 40.365,
+        "observed": 40,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 27.566068100000848
+  },
+  {
+   "panel": 2,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    20,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 8112.3949576348605,
+     "thresh_sd_mv": 3.0528607540030146,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.015831473684210527,
+        "skill_b2": 0.15671856335448664,
+        "predicted": 17.37,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.015108473684210528,
+        "skill_b2": 0.06591103773904139,
+        "predicted": 17.66,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01614586842105263,
+        "skill_b2": 0.13997197041902176,
+        "predicted": 16.455,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014828868421052632,
+        "skill_b2": 0.0831977733527659,
+        "predicted": 16.505,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 8056.007759448049,
+     "thresh_sd_mv": 2.996557420063901,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.015456578947368424,
+        "skill_b2": 0.17668775754203425,
+        "predicted": 17.61,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.015061710526315789,
+        "skill_b2": 0.06880219342709692,
+        "predicted": 17.765,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.016245342105263155,
+        "skill_b2": 0.13467339158784608,
+        "predicted": 16.295,
+        "observed": 20,
+        "covered": true
+       },
+       {
+        "crps": 0.014753157894736843,
+        "skill_b2": 0.08787861461024216,
+        "predicted": 16.26,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.29781059999914
+  },
+  {
+   "panel": 2,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    23,
+    22
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4221.779318992428,
+     "thresh_sd_mv": 0.5182602323840979,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.018834210526315787,
+        "skill_b2": 0.11866386518948124,
+        "predicted": 15.72,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.013978289473684213,
+        "skill_b2": 0.3127137628236082,
+        "predicted": 15.875,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.019119973684210523,
+        "skill_b2": 0.10529174127176799,
+        "predicted": 15.715,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.014095263157894736,
+        "skill_b2": 0.30696238648953944,
+        "predicted": 15.79,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4897.659336270796,
+     "thresh_sd_mv": 0.5016984589645213,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01894460526315789,
+        "skill_b2": 0.11349800647000374,
+        "predicted": 15.825,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.013897078947368424,
+        "skill_b2": 0.3167067318600394,
+        "predicted": 15.855,
+        "observed": 22,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01902321052631579,
+        "skill_b2": 0.10981971803255908,
+        "predicted": 15.74,
+        "observed": 23,
+        "covered": false
+       },
+       {
+        "crps": 0.013787947368421054,
+        "skill_b2": 0.3220725266086072,
+        "predicted": 15.79,
+        "observed": 22,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.27855830000044
+  },
+  {
+   "panel": 4,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    11,
+    12
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2215.8614678878325,
+     "thresh_sd_mv": 0.7610610405615696,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.006390315789473684,
+        "skill_b2": 0.40515793884910856,
+        "predicted": 13.13,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.006711184210526316,
+        "skill_b2": 0.42441365730577896,
+        "predicted": 13.085,
+        "observed": 12,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.0061937105263157885,
+        "skill_b2": 0.4234589248759021,
+        "predicted": 12.775,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.00671378947368421,
+        "skill_b2": 0.4241902162787161,
+        "predicted": 12.77,
+        "observed": 12,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 3127.739648214045,
+     "thresh_sd_mv": 0.7262952990001333,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.006490026315789475,
+        "skill_b2": 0.39587639206079095,
+        "predicted": 12.955,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.006476184210526316,
+        "skill_b2": 0.4445684893428711,
+        "predicted": 12.995,
+        "observed": 12,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.00650457894736842,
+        "skill_b2": 0.394521761452731,
+        "predicted": 12.66,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.0064733684210526304,
+        "skill_b2": 0.4448099862105048,
+        "predicted": 12.79,
+        "observed": 12,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.8864698999987
+  },
+  {
+   "panel": 3,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    44,
+    46
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5201.713917866188,
+     "thresh_sd_mv": 1.0599154178025691,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03420913157894737,
+        "skill_b2": 0.116253673317542,
+        "predicted": 43.825,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.03246431578947369,
+        "skill_b2": 0.19619871987274418,
+        "predicted": 44.06,
+        "observed": 46,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03395765789473685,
+        "skill_b2": 0.1227501534800236,
+        "predicted": 43.445,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.032980368421052626,
+        "skill_b2": 0.18342149799731244,
+        "predicted": 43.71,
+        "observed": 46,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5343.603406412571,
+     "thresh_sd_mv": 1.0845725277039953,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03366315789473684,
+        "skill_b2": 0.13035815991559663,
+        "predicted": 43.94,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.03366821052631579,
+        "skill_b2": 0.16639084907431168,
+        "predicted": 43.99,
+        "observed": 46,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.033084,
+        "skill_b2": 0.14531991540072586,
+        "predicted": 43.91,
+        "observed": 44,
+        "covered": true
+       },
+       {
+        "crps": 0.033966789473684214,
+        "skill_b2": 0.1589981739392452,
+        "predicted": 43.64,
+        "observed": 46,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.73225900000034
+  },
+  {
+   "panel": 3,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    37,
+    37
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7395.50075645309,
+     "thresh_sd_mv": 3.6057123530407305,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.029537473684210527,
+        "skill_b2": 0.12354510799775575,
+        "predicted": 38.17,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.02956378947368421,
+        "skill_b2": 0.13086447718163619,
+        "predicted": 38.13,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030223842105263167,
+        "skill_b2": 0.10317874333235055,
+        "predicted": 36.28,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.028829999999999998,
+        "skill_b2": 0.15243689767315793,
+        "predicted": 36.15,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7390.207961508901,
+     "thresh_sd_mv": 3.562276766222844,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.030112894736842106,
+        "skill_b2": 0.10647084491310943,
+        "predicted": 38.08,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.028775263157894738,
+        "skill_b2": 0.15404608697965494,
+        "predicted": 37.95,
+        "observed": 37,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.030279710526315794,
+        "skill_b2": 0.10152097965684048,
+        "predicted": 36.425,
+        "observed": 37,
+        "covered": true
+       },
+       {
+        "crps": 0.02824686842105263,
+        "skill_b2": 0.16958017932828728,
+        "predicted": 36.345,
+        "observed": 37,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 32.50297630000023
+  },
+  {
+   "panel": 4,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    18,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7325.289719698621,
+     "thresh_sd_mv": 2.049503102658546,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.009744131578947367,
+        "skill_b2": 0.4290458606952047,
+        "predicted": 15.805,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.010941815789473683,
+        "skill_b2": 0.316724478947881,
+        "predicted": 15.745,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.009865921052631578,
+        "skill_b2": 0.42190964711266354,
+        "predicted": 15.125,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.010792578947368422,
+        "skill_b2": 0.32604376223793086,
+        "predicted": 15.13,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7296.423686525051,
+     "thresh_sd_mv": 2.0514055552461605,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.009638605263157893,
+        "skill_b2": 0.43522913996616197,
+        "predicted": 15.795,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.011103868421052631,
+        "skill_b2": 0.30660489748074515,
+        "predicted": 15.745,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.00978771052631579,
+        "skill_b2": 0.4264923668117371,
+        "predicted": 14.935,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.01088771052631579,
+        "skill_b2": 0.32010315051274474,
+        "predicted": 15.025,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 17.756606900000406
+  },
+  {
+   "panel": 3,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    43,
+    38
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5496.981904368797,
+     "thresh_sd_mv": 0.24590780226177,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.034567,
+        "skill_b2": 0.1279702864111174,
+        "predicted": 36.49,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.028483394736842103,
+        "skill_b2": 0.18851416928469933,
+        "predicted": 36.415,
+        "observed": 38,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03477921052631579,
+        "skill_b2": 0.12261680232271799,
+        "predicted": 36.38,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.02856594736842105,
+        "skill_b2": 0.1861622624479793,
+        "predicted": 36.4,
+        "observed": 38,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5487.07832317244,
+     "thresh_sd_mv": 0.2542956619516791,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03498823684210526,
+        "skill_b2": 0.11734364705062517,
+        "predicted": 36.325,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.02988231578947369,
+        "skill_b2": 0.14865920736783456,
+        "predicted": 36.41,
+        "observed": 38,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.034678578947368414,
+        "skill_b2": 0.12515545846781229,
+        "predicted": 36.31,
+        "observed": 43,
+        "covered": false
+       },
+       {
+        "crps": 0.030032210526315786,
+        "skill_b2": 0.1443887383394773,
+        "predicted": 36.36,
+        "observed": 38,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 32.14764389999982
+  },
+  {
+   "panel": 4,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    18,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5555.611844934899,
+     "thresh_sd_mv": 0.5729883303678673,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010814657894736842,
+        "skill_b2": 0.3626690288491271,
+        "predicted": 14.645,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.012948447368421056,
+        "skill_b2": 0.19464297650256213,
+        "predicted": 14.515,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010962052631578949,
+        "skill_b2": 0.35398274106374783,
+        "predicted": 14.55,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.012765131578947368,
+        "skill_b2": 0.20604470324013735,
+        "predicted": 14.515,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 6022.302428587766,
+     "thresh_sd_mv": 0.5732946429914767,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.01108765789473684,
+        "skill_b2": 0.346580553668709,
+        "predicted": 14.495,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.013448842105263158,
+        "skill_b2": 0.1635198306634883,
+        "predicted": 14.5,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010974184210526317,
+        "skill_b2": 0.3532678011121214,
+        "predicted": 14.345,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.013312500000000001,
+        "skill_b2": 0.17199992630336425,
+        "predicted": 14.465,
+        "observed": 17,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 18.143684399999984
+  },
+  {
+   "panel": 4,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    18,
+    18
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5118.259473589037,
+     "thresh_sd_mv": 0.1713958978973189,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010269526315789474,
+        "skill_b2": 0.39642834571584484,
+        "predicted": 17.31,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.004085710526315789,
+        "skill_b2": 0.7571930701395642,
+        "predicted": 17.515,
+        "observed": 18,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010314236842105263,
+        "skill_b2": 0.39380057053882966,
+        "predicted": 17.305,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.004013552631578947,
+        "skill_b2": 0.761481292903609,
+        "predicted": 17.505,
+        "observed": 18,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5110.165866113578,
+     "thresh_sd_mv": 0.17141367475290342,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.009882473684210526,
+        "skill_b2": 0.41917661958490915,
+        "predicted": 17.39,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.003836368421052632,
+        "skill_b2": 0.7720110536148832,
+        "predicted": 17.41,
+        "observed": 18,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.009646,
+        "skill_b2": 0.43307490548288374,
+        "predicted": 17.45,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.003755105263157895,
+        "skill_b2": 0.7768403869100585,
+        "predicted": 17.4,
+        "observed": 18,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 26.85354819999884
+  },
+  {
+   "panel": 5,
+   "condition": "continuous",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    40,
+    43
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4642.636106970055,
+     "thresh_sd_mv": 0.17325327952198397,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02574584210526316,
+        "skill_b2": 0.2693068076664886,
+        "predicted": 37.31,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.03397160526315789,
+        "skill_b2": 0.10074313939069124,
+        "predicted": 36.885,
+        "observed": 43,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.026091578947368427,
+        "skill_b2": 0.2594944443407009,
+        "predicted": 37.29,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.0337188947368421,
+        "skill_b2": 0.10743259880178702,
+        "predicted": 36.95,
+        "observed": 43,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4665.958216811283,
+     "thresh_sd_mv": 0.1657407985918869,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02532007894736842,
+        "skill_b2": 0.2813903992518074,
+        "predicted": 37.145,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.03377434210526316,
+        "skill_b2": 0.10596486049301068,
+        "predicted": 37.035,
+        "observed": 43,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.025140947368421054,
+        "skill_b2": 0.28647433570778513,
+        "predicted": 37.11,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.03362281578947368,
+        "skill_b2": 0.10997588905586497,
+        "predicted": 37.025,
+        "observed": 43,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 14.284610999999131
+  },
+  {
+   "panel": 5,
+   "condition": "glif_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    30,
+    31
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2801.470191355485,
+     "thresh_sd_mv": 1.61553419343919,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.023713657894736843,
+        "skill_b2": 0.12414576104293695,
+        "predicted": 27.635,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.025426578947368425,
+        "skill_b2": 0.10107759893386958,
+        "predicted": 27.48,
+        "observed": 31,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02367313157894737,
+        "skill_b2": 0.12564258391316152,
+        "predicted": 26.285,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.024623526315789474,
+        "skill_b2": 0.1294684414949424,
+        "predicted": 26.19,
+        "observed": 31,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 2947.6273027698408,
+     "thresh_sd_mv": 1.6415822100347313,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02329805263157895,
+        "skill_b2": 0.13949597116596058,
+        "predicted": 27.45,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.025478921052631578,
+        "skill_b2": 0.09922711440595089,
+        "predicted": 27.485,
+        "observed": 31,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02353468421052632,
+        "skill_b2": 0.13075608074449352,
+        "predicted": 26.0,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.025523052631578943,
+        "skill_b2": 0.09766690196084293,
+        "predicted": 25.9,
+        "observed": 31,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 14.941856600000392
+  },
+  {
+   "panel": 4,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    11,
+    12
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 3885.3871224951795,
+     "thresh_sd_mv": 0.6578937603171529,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.005823368421052631,
+        "skill_b2": 0.45844288413618584,
+        "predicted": 13.14,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.0068453421052631575,
+        "skill_b2": 0.4137475786004833,
+        "predicted": 13.375,
+        "observed": 12,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.006162473684210526,
+        "skill_b2": 0.42690703494860627,
+        "predicted": 13.11,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.006841657894736842,
+        "skill_b2": 0.4140631037135871,
+        "predicted": 13.065,
+        "observed": 12,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4257.62699193321,
+     "thresh_sd_mv": 0.6765460352034243,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.006415342105263158,
+        "skill_b2": 0.40339097295547777,
+        "predicted": 13.295,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.006813815789473684,
+        "skill_b2": 0.4164475720683297,
+        "predicted": 13.205,
+        "observed": 12,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.0064979999999999994,
+        "skill_b2": 0.39570401794242593,
+        "predicted": 13.12,
+        "observed": 11,
+        "covered": true
+       },
+       {
+        "crps": 0.0064549210526315785,
+        "skill_b2": 0.4471842255862678,
+        "predicted": 12.985,
+        "observed": 12,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.584563999998863
+  },
+  {
+   "panel": 4,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    18,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7646.388389728113,
+     "thresh_sd_mv": 2.3079667907370394,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.009821342105263158,
+        "skill_b2": 0.42452173566253915,
+        "predicted": 15.615,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.011670526315789473,
+        "skill_b2": 0.27121922880068083,
+        "predicted": 15.74,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010048894736842107,
+        "skill_b2": 0.41118836512489143,
+        "predicted": 14.71,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.010793999999999998,
+        "skill_b2": 0.32595502280967104,
+        "predicted": 14.75,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7670.908275577297,
+     "thresh_sd_mv": 2.2855645680893097,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.009492947368421052,
+        "skill_b2": 0.44376391571796947,
+        "predicted": 15.69,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.011961052631578945,
+        "skill_b2": 0.25307694568973904,
+        "predicted": 15.64,
+        "observed": 17,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.009538263157894737,
+        "skill_b2": 0.44110865215074035,
+        "predicted": 14.62,
+        "observed": 18,
+        "covered": true
+       },
+       {
+        "crps": 0.010920473684210525,
+        "skill_b2": 0.3180572136945272,
+        "predicted": 14.72,
+        "observed": 17,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 31.251487100000304
+  },
+  {
+   "panel": 5,
+   "condition": "escape_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    40,
+    42
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 8018.335324530064,
+     "thresh_sd_mv": 2.989090623993851,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.031940263157894735,
+        "skill_b2": 0.1050046081207382,
+        "predicted": 35.22,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.03209557894736842,
+        "skill_b2": 0.15075090998897134,
+        "predicted": 34.9,
+        "observed": 42,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.032534789473684204,
+        "skill_b2": 0.08834543689374685,
+        "predicted": 31.34,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.03349597368421052,
+        "skill_b2": 0.11369646215147877,
+        "predicted": 31.325,
+        "observed": 42,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 8044.256398054032,
+     "thresh_sd_mv": 2.9578987631625653,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.03163155263157895,
+        "skill_b2": 0.1136549594691727,
+        "predicted": 35.085,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.032433263157894736,
+        "skill_b2": 0.14181578503076964,
+        "predicted": 35.02,
+        "observed": 42,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03291723684210526,
+        "skill_b2": 0.07762891177680853,
+        "predicted": 31.245,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.03368786842105263,
+        "skill_b2": 0.10861892698975739,
+        "predicted": 31.275,
+        "observed": 42,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 16.687607100000605
+  },
+  {
+   "panel": 5,
+   "condition": "adex_full",
+   "budget": 1,
+   "sampler": "is",
+   "observed": [
+    32,
+    35
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4960.964533989078,
+     "thresh_sd_mv": 0.2852288893030993,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.020478973684210526,
+        "skill_b2": 0.300347897713203,
+        "predicted": 30.975,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.030633763157894744,
+        "skill_b2": 0.030858749299234933,
+        "predicted": 30.685,
+        "observed": 35,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.020586263157894736,
+        "skill_b2": 0.29668241588906863,
+        "predicted": 30.93,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.03074247368421052,
+        "skill_b2": 0.02741954220949605,
+        "predicted": 30.6,
+        "observed": 35,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4422.128693713371,
+     "thresh_sd_mv": 0.25658896641702456,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02095660526315789,
+        "skill_b2": 0.28402989547919755,
+        "predicted": 31.055,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.031219789473684208,
+        "skill_b2": 0.012319000405165537,
+        "predicted": 31.11,
+        "observed": 35,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02090721052631579,
+        "skill_b2": 0.285717437638604,
+        "predicted": 31.06,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.031243789473684207,
+        "skill_b2": 0.011559727380270335,
+        "predicted": 31.1,
+        "observed": 35,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 16.020825399999012
+  },
+  {
+   "panel": 4,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    18,
+    17
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5907.527544688648,
+     "thresh_sd_mv": 0.48946218249366935,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010185947368421053,
+        "skill_b2": 0.39829886220984767,
+        "predicted": 14.47,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.013349078947368422,
+        "skill_b2": 0.16798508892182973,
+        "predicted": 14.675,
+        "observed": 17,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.01016486842105263,
+        "skill_b2": 0.39954403128016114,
+        "predicted": 14.495,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.013176157894736843,
+        "skill_b2": 0.17876282832962376,
+        "predicted": 14.58,
+        "observed": 17,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 6625.545442741907,
+     "thresh_sd_mv": 0.46811835467913965,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.010166421052631578,
+        "skill_b2": 0.3994523147069421,
+        "predicted": 14.54,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.013605578947368422,
+        "skill_b2": 0.15199808146363936,
+        "predicted": 14.53,
+        "observed": 17,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.010089736842105264,
+        "skill_b2": 0.4039821807130507,
+        "predicted": 14.42,
+        "observed": 18,
+        "covered": false
+       },
+       {
+        "crps": 0.01338092105263158,
+        "skill_b2": 0.1660004496457026,
+        "predicted": 14.495,
+        "observed": 17,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 32.02228550000109
+  },
+  {
+   "panel": 5,
+   "condition": "continuous",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    40,
+    43
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 5281.499449588466,
+     "thresh_sd_mv": 0.1638729151720729,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.026308736842105263,
+        "skill_b2": 0.25457153934683174,
+        "predicted": 35.33,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.034395526315789474,
+        "skill_b2": 0.09202770223924617,
+        "predicted": 35.41,
+        "observed": 43,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02591047368421053,
+        "skill_b2": 0.26585587787308174,
+        "predicted": 35.38,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.03456426315789474,
+        "skill_b2": 0.08757339103503359,
+        "predicted": 35.44,
+        "observed": 43,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 5276.660172492909,
+     "thresh_sd_mv": 0.16842946005289816,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02539257894736842,
+        "skill_b2": 0.28052984260128333,
+        "predicted": 35.65,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.034248578947368415,
+        "skill_b2": 0.09590681542769353,
+        "predicted": 35.48,
+        "observed": 43,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.025498684210526312,
+        "skill_b2": 0.2775234693398958,
+        "predicted": 35.67,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.033916999999999996,
+        "skill_b2": 0.1046598287110806,
+        "predicted": 35.4,
+        "observed": 43,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 25.42085380000026
+  },
+  {
+   "panel": 5,
+   "condition": "glif_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    30,
+    31
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 3782.6089731071006,
+     "thresh_sd_mv": 1.5334250151436597,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.023327921052631578,
+        "skill_b2": 0.13861022444705517,
+        "predicted": 27.365,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.024815000000000004,
+        "skill_b2": 0.12314527966560429,
+        "predicted": 27.4,
+        "observed": 31,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.02326865789473684,
+        "skill_b2": 0.140798532533418,
+        "predicted": 26.105,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.02438397368421053,
+        "skill_b2": 0.1383758845250984,
+        "predicted": 25.985,
+        "observed": 31,
+        "covered": true
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4349.706417334066,
+     "thresh_sd_mv": 1.5338298569540285,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.023800131578947368,
+        "skill_b2": 0.12117372342498867,
+        "predicted": 27.775,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.024591973684210528,
+        "skill_b2": 0.13102606458435473,
+        "predicted": 27.555,
+        "observed": 31,
+        "covered": true
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.023580999999999994,
+        "skill_b2": 0.12926521606936847,
+        "predicted": 26.2,
+        "observed": 30,
+        "covered": true
+       },
+       {
+        "crps": 0.02452234210526316,
+        "skill_b2": 0.13348654327403187,
+        "predicted": 25.915,
+        "observed": 31,
+        "covered": true
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 27.98244650000015
+  },
+  {
+   "panel": 5,
+   "condition": "escape_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    40,
+    42
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 7822.061362921134,
+     "thresh_sd_mv": 3.234473784306137,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.031114052631578945,
+        "skill_b2": 0.12867840702972866,
+        "predicted": 35.67,
+        "observed": 40,
+        "covered": true
+       },
+       {
+        "crps": 0.03281618421052632,
+        "skill_b2": 0.13217522379939295,
+        "predicted": 35.725,
+        "observed": 42,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03227205263157895,
+        "skill_b2": 0.09624963869771419,
+        "predicted": 31.32,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.03435226315789474,
+        "skill_b2": 0.09155357930305119,
+        "predicted": 31.56,
+        "observed": 42,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 7830.936717980639,
+     "thresh_sd_mv": 3.246400283481835,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.031454763157894736,
+        "skill_b2": 0.11913710933873256,
+        "predicted": 35.685,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.03206136842105263,
+        "skill_b2": 0.15213634540239063,
+        "predicted": 35.6,
+        "observed": 42,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.03256084210526316,
+        "skill_b2": 0.08816234427730874,
+        "predicted": 31.07,
+        "observed": 40,
+        "covered": false
+       },
+       {
+        "crps": 0.033314368421052634,
+        "skill_b2": 0.11900073043864456,
+        "predicted": 30.93,
+        "observed": 42,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 29.353086099999928
+  },
+  {
+   "panel": 5,
+   "condition": "adex_full",
+   "budget": 2,
+   "sampler": "is",
+   "observed": [
+    32,
+    35
+   ],
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 4778.921240663624,
+     "thresh_sd_mv": 0.2735522455176127,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.020350973684210523,
+        "skill_b2": 0.30441013195959676,
+        "predicted": 31.265,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.03145071052631579,
+        "skill_b2": 0.004436221545365715,
+        "predicted": 31.335,
+        "observed": 35,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.020011894736842107,
+        "skill_b2": 0.31599974353863736,
+        "predicted": 31.3,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.0313342105263158,
+        "skill_b2": 0.00812399769569816,
+        "predicted": 31.31,
+        "observed": 35,
+        "covered": false
+       }
+      ]
+     }
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 4284.347428362049,
+     "thresh_sd_mv": 0.26782566792269846,
+     "forecasts": {
+      "hard": [
+       {
+        "crps": 0.02022528947368421,
+        "skill_b2": 0.30870597867294536,
+        "predicted": 31.435,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.03157755263157895,
+        "skill_b2": 0.0004210688359452819,
+        "predicted": 31.495,
+        "observed": 35,
+        "covered": false
+       }
+      ],
+      "jitter": [
+       {
+        "crps": 0.020494631578947372,
+        "skill_b2": 0.2994999503833464,
+        "predicted": 31.42,
+        "observed": 32,
+        "covered": true
+       },
+       {
+        "crps": 0.03146657894736842,
+        "skill_b2": 0.003933910947070962,
+        "predicted": 31.47,
+        "observed": 35,
+        "covered": false
+       }
+      ]
+     }
+    }
+   },
+   "seconds": 27.507684199999858
+  }
+ ],
+ "elapsed_s": 93.92026269999951
+}

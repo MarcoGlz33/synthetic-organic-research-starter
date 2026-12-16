@@ -100,3 +100,15 @@ v13-confirm-01 and v13-factorial-01 results separate.
 ## 2026-12-16 · E0b fitting specification v2.0 adopted
 
 [Adopted spec](experiments/E0_cell_prior_transfer/e0b_fitting_spec_v2_0.md). The owner adopted v2.0 with the four recommended §9 choices (flexible OU primary, 50 ms mask primary, W primary co-reported with W_weak, Step 1b first). It supersedes `e0b_fitting_spec.md` v1.1. Next: Step 1b on development cell 469803127. Cohort responses remain closed.
+
+## 2026-12-16 · v2.0 Step 1b on development cell 469803127: fails the ESS gate
+
+[Report](experiments/E0_cell_prior_transfer/e0b_step1b_dev_report.md). The adapter works. Only 1 of 12 arm fits reached ESS ≥ 200. The real-cell likelihood is far sharper than the LIF model's accuracy, and the one passing fit is overconfident. Recording noise is roughly 1/f, and NWB starting_time is too coarse for D1. A v2.1 direction is pending owner choice. Cohort stays closed.
+
+## 2026-12-16 · v2.1 candidate: Step 1b passes
+
+[v2.1 draft](experiments/E0_cell_prior_transfer/e0b_fitting_spec_v2_1_draft.md). Wider recording-noise bounds plus a tempered SMC fallback sampler (`src/e0b_v21.py`). Development cell 469803127: 12/12 arm fits pass (v2.0: 1/12). Synthetic: identical to v1.8 where v1.8 works (192 arm fits), and SMC matches IS (84 arm fits). Open: overconfident spike-count forecasts (5/18 inside 90%). Awaiting owner adoption. Cohort closed.
+
+## 2026-12-16 · E0 closed; repository public
+
+[E0 closing report](experiments/E0_cell_prior_transfer/E0_closing_report.md). Closed by the owner before the real-data test; cohort never opened. v2.1 remains a draft. The repository is public for non-commercial research (NOTICE.md).

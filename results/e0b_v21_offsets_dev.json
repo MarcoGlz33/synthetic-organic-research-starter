@@ -1,0 +1,397 @@
+{
+ "status": "exploratory, development cell 469803127 only; not adopted",
+ "fits": [
+  {
+   "mask_ms": 50,
+   "sweep_offsets": true,
+   "sampler": "smc",
+   "mixing_ess": 2916.2723211275033,
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 2911.9148947188187,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 15.72,
+       "interval90": [
+        11.950000000000001,
+        19.0
+       ],
+       "covered": false,
+       "crps": 0.018483473684210525,
+       "skill_b2": 0.1528054237592027
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 10.255,
+       "interval90": [
+        7.0,
+        13.049999999999983
+       ],
+       "covered": false,
+       "crps": 0.009441552631578946,
+       "skill_b2": 0.3966807089198823
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 11.87,
+       "interval90": [
+        9.0,
+        15.0
+       ],
+       "covered": true,
+       "crps": 0.008612052631578947,
+       "skill_b2": 0.3810730189050796
+      }
+     ],
+     "tau_off_mv": [
+      0.10973978152139197,
+      0.2598242118609436,
+      1.2102583564513731
+     ]
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 2912.9833226168817,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 15.925,
+       "interval90": [
+        12.950000000000001,
+        19.0
+       ],
+       "covered": false,
+       "crps": 0.017982552631578944,
+       "skill_b2": 0.1757652637852054
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 10.315,
+       "interval90": [
+        7.950000000000001,
+        13.049999999999983
+       ],
+       "covered": false,
+       "crps": 0.009272973684210527,
+       "skill_b2": 0.40745297646803647
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 12.115,
+       "interval90": [
+        9.0,
+        15.0
+       ],
+       "covered": true,
+       "crps": 0.008716131578947368,
+       "skill_b2": 0.37359312166733327
+      }
+     ],
+     "tau_off_mv": [
+      0.10973978152139197,
+      0.2598242118609436,
+      1.2102583564513731
+     ]
+    }
+   },
+   "seconds": 693.8474613000017
+  },
+  {
+   "mask_ms": 100,
+   "sweep_offsets": true,
+   "sampler": "smc",
+   "mixing_ess": 406.7125698145264,
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 402.83011067725295,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 18.71,
+       "interval90": [
+        15.0,
+        22.0
+       ],
+       "covered": false,
+       "crps": 0.02108805263157895,
+       "skill_b2": 0.033423905149610134
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 13.02,
+       "interval90": [
+        9.0,
+        17.0
+       ],
+       "covered": true,
+       "crps": 0.009410526315789473,
+       "skill_b2": 0.39866330389947546
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 14.975,
+       "interval90": [
+        11.950000000000001,
+        19.0
+       ],
+       "covered": true,
+       "crps": 0.011407552631578945,
+       "skill_b2": 0.18016732897623988
+      }
+     ],
+     "tau_off_mv": [
+      0.10521950427501855,
+      0.1736247859246146,
+      0.5279895958672647
+     ]
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 402.90558822837124,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 18.3,
+       "interval90": [
+        15.0,
+        21.0
+       ],
+       "covered": false,
+       "crps": 0.021686105263157895,
+       "skill_b2": 0.006012015239920676
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 12.84,
+       "interval90": [
+        9.0,
+        16.0
+       ],
+       "covered": true,
+       "crps": 0.009362210526315789,
+       "skill_b2": 0.4017507037150251
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 14.585,
+       "interval90": [
+        11.0,
+        18.0
+       ],
+       "covered": true,
+       "crps": 0.01101286842105263,
+       "skill_b2": 0.2085323097023385
+      }
+     ],
+     "tau_off_mv": [
+      0.10521950427501855,
+      0.1736247859246146,
+      0.5279895958672647
+     ]
+    }
+   },
+   "seconds": 1040.097135599999
+  },
+  {
+   "mask_ms": 50,
+   "sweep_offsets": false,
+   "sampler": "is",
+   "mixing_ess": null,
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 209.00534042699516,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 16.005,
+       "interval90": [
+        14.0,
+        18.049999999999983
+       ],
+       "covered": false,
+       "crps": 0.01889665789473684,
+       "skill_b2": 0.13386702353602065
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 10.4,
+       "interval90": [
+        8.0,
+        13.0
+       ],
+       "covered": false,
+       "crps": 0.009234999999999998,
+       "skill_b2": 0.4098795112903886
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 12.05,
+       "interval90": [
+        10.0,
+        15.0
+       ],
+       "covered": true,
+       "crps": 0.008549999999999999,
+       "skill_b2": 0.38553258848449967
+      }
+     ]
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 215.26799921824104,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 16.09,
+       "interval90": [
+        14.0,
+        19.0
+       ],
+       "covered": false,
+       "crps": 0.01831163157894737,
+       "skill_b2": 0.16068184904787064
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 10.475,
+       "interval90": [
+        8.0,
+        13.0
+       ],
+       "covered": false,
+       "crps": 0.009199131578947368,
+       "skill_b2": 0.4121715188876619
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 12.045,
+       "interval90": [
+        10.0,
+        15.0
+       ],
+       "covered": true,
+       "crps": 0.008525921052631578,
+       "skill_b2": 0.3872630830413992
+      }
+     ]
+    }
+   },
+   "seconds": 32.34809169999971
+  },
+  {
+   "mask_ms": 100,
+   "sweep_offsets": false,
+   "sampler": "smc",
+   "mixing_ess": 321.8041388858698,
+   "arms": {
+    "W": {
+     "converged": true,
+     "ess": 318.68229279299817,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 18.78,
+       "interval90": [
+        15.950000000000001,
+        21.049999999999983
+       ],
+       "covered": false,
+       "crps": 0.02139052631578947,
+       "skill_b2": 0.019559949212711092
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 13.05,
+       "interval90": [
+        10.0,
+        16.049999999999983
+       ],
+       "covered": true,
+       "crps": 0.009489473684210527,
+       "skill_b2": 0.3936185329590347
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 14.9,
+       "interval90": [
+        11.0,
+        18.0
+       ],
+       "covered": true,
+       "crps": 0.011170789473684214,
+       "skill_b2": 0.19718291316031133
+      }
+     ]
+    },
+    "W_weak": {
+     "converged": true,
+     "ess": 318.87344276976796,
+     "forecasts": [
+      {
+       "sweep": 56,
+       "observed": 23,
+       "predicted": 18.68,
+       "interval90": [
+        16.0,
+        21.0
+       ],
+       "covered": false,
+       "crps": 0.02155294736842105,
+       "skill_b2": 0.012115340195611668
+      },
+      {
+       "sweep": 58,
+       "observed": 16,
+       "predicted": 13.32,
+       "interval90": [
+        10.0,
+        17.0
+       ],
+       "covered": true,
+       "crps": 0.009425736842105263,
+       "skill_b2": 0.3976913446982838
+      },
+      {
+       "sweep": 60,
+       "observed": 14,
+       "predicted": 15.09,
+       "interval90": [
+        12.0,
+        18.0
+       ],
+       "covered": true,
+       "crps": 0.011754421052631577,
+       "skill_b2": 0.1552387511024762
+      }
+     ]
+    }
+   },
+   "seconds": 991.6700076999987
+  }
+ ]
+}

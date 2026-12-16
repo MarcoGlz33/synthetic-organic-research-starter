@@ -1,5 +1,7 @@
 # Synthetic–organic research starter
 
+> **Status, 16 December 2026: experiment E0 is closed before its real-data test.** Read the [E0 closing report](experiments/E0_cell_prior_transfer/E0_closing_report.md) first. It covers what was asked, what was built, and what was learned, including how a fitting method that passed every synthetic test failed on a real neuron and was fixed. No cohort recording was ever opened.
+
 A research brief, evidence audit and small tested code base for asking whether knowledge from other biological systems improves prediction of a new one with less calibration. Prepared 8 October 2026. This is an execution starting point, not a working brain emulator or trained neural decoder.
 
 ## What the idea means
